@@ -1,0 +1,130 @@
+{
+  "id": "felissimo-mail-legacy-systems-2026",
+  "company": "フェリシモ",
+  "geography": "日本",
+  "title": "メール配信・旧ウェブサービス関連システムで漏えいのおそれ",
+  "announcementDate": "2026-11-28",
+  "updatedDate": "2026-11-28",
+  "statusAsOfDate": "2026-11-28",
+  "lastVerifiedDate": "2026-11-29",
+  "occurredDate": "2026-11-23",
+  "occurredDateLabel": "2026-11-23〜24（公表された不正アクセス対象期間）",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（侵入手法は未確認）",
+    "status": "unknown"
+  },
+  "summary": "メール配信と過去のウェブサービスに関連するシステムへの不正アクセスを11月24日に確認し、遮断。顧客・協力会社従業員・自社従業員の一部情報に漏えいのおそれがある。",
+  "affectedData": [
+    "メール配信システムに登録されたアドレス",
+    "旧サービスの顧客情報、一部のカード情報、ギフト配送先情報",
+    "従業員等の氏名・従業員番号"
+  ],
+  "counts": [
+    {
+      "value": 1662210,
+      "unit": "件",
+      "status": "possible",
+      "label": "メールアドレス（最大）",
+      "approximate": false
+    },
+    {
+      "value": 6818,
+      "unit": "件",
+      "status": "possible",
+      "label": "旧サービスの対象範囲（最大）",
+      "approximate": false
+    },
+    {
+      "value": 1014,
+      "unit": "件",
+      "status": "possible",
+      "label": "旧サービス6,818件のうち暗号化された番号等を含む範囲（最大）",
+      "approximate": false
+    },
+    {
+      "value": 197,
+      "unit": "件",
+      "status": "possible",
+      "label": "旧サービス6,818件のうちギフト配送先情報を含む範囲（最大）",
+      "approximate": false
+    },
+    {
+      "value": 660,
+      "unit": "件",
+      "status": "possible",
+      "label": "別の旧サービスの対象範囲（最大）",
+      "approximate": false
+    },
+    {
+      "value": 135,
+      "unit": "件",
+      "status": "possible",
+      "label": "旧サービス660件のうち暗号化されていないカード番号等を含む範囲（最大）",
+      "approximate": false
+    },
+    {
+      "value": 2664,
+      "unit": "件",
+      "status": "possible",
+      "label": "従業員等の情報（最大）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "各数はおそれの上限。内数や区分横断の合計を人数としない。現在のウェブサイトの決済は非保持化しており、現在のサイトへの不正アクセスは未確認。",
+    "メール配信データの対象期間末尾は公表日の後の日付を含むため、攻撃期間とはせず期間の解釈も保留。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/",
+      "title": "フェリシモ：メール配信等に関連するシステムへの不正アクセス",
+      "publishedDate": "2026-11-28"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-23",
+      "label": "公表された不正アクセス対象期間の開始",
+      "kind": "occurrence",
+      "summary": "24日16時頃までと発表。",
+      "sourceUrl": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
+    },
+    {
+      "date": "2026-11-24",
+      "label": "不正アクセスを確認",
+      "kind": "update",
+      "summary": "関連システムを遮断。",
+      "sourceUrl": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "漏えいのおそれを公表",
+      "kind": "disclosure",
+      "summary": "個人情報保護委員会へ報告。",
+      "sourceUrl": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-11-23〜2026-11-24",
+      "note": "対象期間は23日0時頃から24日16時頃。",
+      "sourceUrl": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/",
+      "reviewedDate": "2026-11-29",
+      "startDate": "2026-11-23",
+      "endDate": "2026-11-24"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えい自体の初確認日は特定できない。検知・公表・可能性判明とは区別。",
+      "sourceUrl": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/",
+      "reviewedDate": "2026-11-29"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "nssol-crossmeetz-2026",
+  "company": "日鉄ソリューションズ",
+  "geography": "日本",
+  "title": "CrossMeetz利用金融機関1行の環境で情報漏えい",
+  "announcementDate": "2026-11-27",
+  "updatedDate": "2026-11-27",
+  "statusAsOfDate": "2026-11-27",
+  "lastVerifiedDate": "2026-11-29",
+  "occurredDate": "2026-11-24",
+  "occurredDateLabel": "2026-11-24（確認された開始日）",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "外為サービスのアプリケーションの脆弱性を悪用",
+    "status": "confirmed"
+  },
+  "summary": "11月24日夜間に金融機関1行の外為サービス環境へ不正アクセスがあり、25日午前に一部情報の外部読み取りを確認。同日に通信遮断・脆弱性修正・当該サービスの一時停止を実施した。",
+  "affectedData": [
+    "当該金融機関の関連情報",
+    "法人顧客の外国送金依頼に関する情報"
+  ],
+  "counts": [
+    {
+      "value": 22,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "外国送金依頼に関する情報。顧客数ではない",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "当該金融機関向けの環境に限定。他の利用金融機関の環境への不正アクセスや二次被害は公表時点で未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html",
+      "title": "日鉄ソリューションズ：利用金融機関の環境における不正アクセス",
+      "publishedDate": "2026-11-27"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "label": "不正アクセス",
+      "kind": "occurrence",
+      "summary": "金融機関1行の外為サービス環境。",
+      "sourceUrl": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html"
+    },
+    {
+      "date": "2026-11-25",
+      "label": "外部読み取りを確認",
+      "kind": "update",
+      "summary": "当該サービスの一時停止と修正。",
+      "sourceUrl": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "影響範囲を公表",
+      "kind": "disclosure",
+      "summary": "外国送金依頼の情報は22件。",
+      "sourceUrl": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-24",
+      "note": "発表本文における不正アクセス開始日。",
+      "sourceUrl": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html",
+      "reviewedDate": "2026-11-29",
+      "startDate": "2026-11-24"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-11-25",
+      "note": "発表本文における被害確認日。",
+      "sourceUrl": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html",
+      "reviewedDate": "2026-11-29",
+      "startDate": "2026-11-25"
+    }
+  }
+}

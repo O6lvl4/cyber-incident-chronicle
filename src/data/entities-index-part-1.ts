@@ -77,29 +77,29 @@ import record73 from './entities/estore.json' with { type: 'json' };
 import record74 from './entities/evergreen-marketing.json' with { type: 'json' };
 import record75 from './entities/fancl.json' with { type: 'json' };
 import record76 from './entities/fdma.json' with { type: 'json' };
-import record77 from './entities/fines.json' with { type: 'json' };
-import record78 from './entities/flex-gallery.json' with { type: 'json' };
-import record79 from './entities/fuji-television.json' with { type: 'json' };
-import record80 from './entities/fujicco.json' with { type: 'json' };
-import record81 from './entities/fujikura.json' with { type: 'json' };
-import record82 from './entities/fujitsu.json' with { type: 'json' };
-import record83 from './entities/furuno-electric.json' with { type: 'json' };
-import record84 from './entities/furuno-systems.json' with { type: 'json' };
-import record85 from './entities/future-shop.json' with { type: 'json' };
-import record86 from './entities/gallery2.json' with { type: 'json' };
-import record87 from './entities/giftee.json' with { type: 'json' };
-import record88 from './entities/giken-business-server.json' with { type: 'json' };
-import record89 from './entities/ginpo-pack.json' with { type: 'json' };
-import record90 from './entities/glory.json' with { type: 'json' };
-import record91 from './entities/gmo-internet.json' with { type: 'json' };
-import record92 from './entities/gmo-payment-gateway.json' with { type: 'json' };
-import record93 from './entities/gmo-pepabo.json' with { type: 'json' };
-import record94 from './entities/gmo-research-ai.json' with { type: 'json' };
-import record95 from './entities/gmo-trustlogin-unidentified.json' with { type: 'json' };
-import record96 from './entities/golf-digest-online.json' with { type: 'json' };
-import record97 from './entities/goodsmile-official-shop.json' with { type: 'json' };
-import record98 from './entities/goqsystem.json' with { type: 'json' };
-import record99 from './entities/greenmonster.json' with { type: 'json' };
+import record77 from './entities/felissimo.json' with { type: 'json' };
+import record78 from './entities/fines.json' with { type: 'json' };
+import record79 from './entities/flex-gallery.json' with { type: 'json' };
+import record80 from './entities/fuji-television.json' with { type: 'json' };
+import record81 from './entities/fujicco.json' with { type: 'json' };
+import record82 from './entities/fujikura.json' with { type: 'json' };
+import record83 from './entities/fujitsu.json' with { type: 'json' };
+import record84 from './entities/furuno-electric.json' with { type: 'json' };
+import record85 from './entities/furuno-systems.json' with { type: 'json' };
+import record86 from './entities/future-shop.json' with { type: 'json' };
+import record87 from './entities/gallery2.json' with { type: 'json' };
+import record88 from './entities/giftee.json' with { type: 'json' };
+import record89 from './entities/giken-business-server.json' with { type: 'json' };
+import record90 from './entities/ginpo-pack.json' with { type: 'json' };
+import record91 from './entities/glory.json' with { type: 'json' };
+import record92 from './entities/gmo-internet.json' with { type: 'json' };
+import record93 from './entities/gmo-payment-gateway.json' with { type: 'json' };
+import record94 from './entities/gmo-pepabo.json' with { type: 'json' };
+import record95 from './entities/gmo-research-ai.json' with { type: 'json' };
+import record96 from './entities/gmo-trustlogin-unidentified.json' with { type: 'json' };
+import record97 from './entities/golf-digest-online.json' with { type: 'json' };
+import record98 from './entities/goodsmile-official-shop.json' with { type: 'json' };
+import record99 from './entities/goqsystem.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -179,27 +179,27 @@ export const ENTITIES_PART_1 = {
   "evergreen-marketing": record74,
   "fancl": record75,
   "fdma": record76,
-  "fines": record77,
-  "flex-gallery": record78,
-  "fuji-television": record79,
-  "fujicco": record80,
-  "fujikura": record81,
-  "fujitsu": record82,
-  "furuno-electric": record83,
-  "furuno-systems": record84,
-  "future-shop": record85,
-  "gallery2": record86,
-  "giftee": record87,
-  "giken-business-server": record88,
-  "ginpo-pack": record89,
-  "glory": record90,
-  "gmo-internet": record91,
-  "gmo-payment-gateway": record92,
-  "gmo-pepabo": record93,
-  "gmo-research-ai": record94,
-  "gmo-trustlogin-unidentified": record95,
-  "golf-digest-online": record96,
-  "goodsmile-official-shop": record97,
-  "goqsystem": record98,
-  "greenmonster": record99,
+  "felissimo": record77,
+  "fines": record78,
+  "flex-gallery": record79,
+  "fuji-television": record80,
+  "fujicco": record81,
+  "fujikura": record82,
+  "fujitsu": record83,
+  "furuno-electric": record84,
+  "furuno-systems": record85,
+  "future-shop": record86,
+  "gallery2": record87,
+  "giftee": record88,
+  "giken-business-server": record89,
+  "ginpo-pack": record90,
+  "glory": record91,
+  "gmo-internet": record92,
+  "gmo-payment-gateway": record93,
+  "gmo-pepabo": record94,
+  "gmo-research-ai": record95,
+  "gmo-trustlogin-unidentified": record96,
+  "golf-digest-online": record97,
+  "goodsmile-official-shop": record98,
+  "goqsystem": record99,
 } as Record<string, EntityClassification>;

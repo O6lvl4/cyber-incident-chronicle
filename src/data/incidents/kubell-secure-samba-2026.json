@@ -1,0 +1,87 @@
+{
+  "id": "kubell-secure-samba-2026",
+  "company": "kubellストレージ",
+  "geography": "日本",
+  "title": "セキュアSAMBAの管理用ページで認証情報の漏えいのおそれ",
+  "announcementDate": "2026-11-20",
+  "updatedDate": "2026-11-27",
+  "statusAsOfDate": "2026-11-27",
+  "lastVerifiedDate": "2026-11-29",
+  "occurredDate": null,
+  "occurredDateLabel": "発生日時は未公表",
+  "impactTypes": [
+    "leak"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "管理用ページの設定不備。第三者の侵入は未確認",
+    "status": "unknown"
+  },
+  "summary": "一部環境の管理用ページが設定不備でインターネットから閲覧可能だったと公表。11月19日判明、20日に修正。27日追記でログの確認範囲と不正ログインに関する表現を明確化した。",
+  "affectedData": [
+    "一部環境のユーザーID、パスワード、ログイン状態を識別する情報"
+  ],
+  "counts": [],
+  "caveats": [
+    "確認可能な2026年7月22日以降のログにおいて、取得元等からのログイン成功を確認していない。すべての不正利用がなかったとは言えない。",
+    "管理用ページへの露出と、保存ファイル自体の外部流出を区別。エス・エム・エスの公表は利用企業側の部分範囲。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.kubell-storage.com/news/2026/11/samba.html",
+      "title": "kubellストレージ：セキュアSAMBAの公表・11月27日追記",
+      "publishedDate": "2026-11-20"
+    },
+    {
+      "url": "https://www.bm-sms.co.jp/news-info/info_20261125/",
+      "title": "エス・エム・エス：利用環境の第一報",
+      "publishedDate": "2026-11-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-19",
+      "label": "管理用ページの閲覧可能状態が判明",
+      "kind": "update",
+      "summary": "設定不備。第三者によるアカウント侵入の確認ではない。",
+      "sourceUrl": "https://www.kubell-storage.com/news/2026/11/samba.html"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "設定修正と公表",
+      "kind": "disclosure",
+      "summary": "認証情報の漏えいのおそれを公表。",
+      "sourceUrl": "https://www.kubell-storage.com/news/2026/11/samba.html"
+    },
+    {
+      "date": "2026-11-25",
+      "label": "利用企業が通知受領と調査を公表",
+      "kind": "update",
+      "summary": "対象者への個別連絡準備。",
+      "sourceUrl": "https://www.bm-sms.co.jp/news-info/info_20261125/"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "提供元が調査状況を追記",
+      "kind": "update",
+      "summary": "確認方法・範囲を明確化。",
+      "sourceUrl": "https://www.kubell-storage.com/news/2026/11/samba.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "検知日を攻撃日として代用しない。",
+      "sourceUrl": "https://www.kubell-storage.com/news/2026/11/samba.html",
+      "reviewedDate": "2026-11-29"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えい自体の初確認日は特定できない。検知・公表・可能性判明とは区別。",
+      "sourceUrl": "https://www.kubell-storage.com/news/2026/11/samba.html",
+      "reviewedDate": "2026-11-29"
+    }
+  }
+}
