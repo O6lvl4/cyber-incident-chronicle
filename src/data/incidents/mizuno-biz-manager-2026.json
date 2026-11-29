@@ -1,0 +1,99 @@
+{
+  "id": "mizuno-biz-manager-2026",
+  "company": "ミズノ／ミズノスポーツサービス",
+  "geography": "日本",
+  "title": "施設運営管理BIZ MANAGERから2施設の個人登録情報が流出",
+  "announcementDate": "2026-11-27",
+  "announcementDateLabel": "収録した公式公表日",
+  "occurredDate": "2026-11-25",
+  "occurredDateLabel": "11月25日に不正アクセスを確認（初期侵入日不明）",
+  "updatedDate": "2026-11-27",
+  "statusAsOfDate": "2026-11-27",
+  "lastVerifiedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "管理画面への不正ログインと会員情報の閲覧・持ち出し。最初の侵入経路は未公表。",
+    "status": "confirmed"
+  },
+  "summary": "施設運営で利用するBIZ MANAGERで11月25日に不正アクセスと会員情報の持ち出しが確認された。施設発表で日環アリーナ栃木と沼津市総合体育館の個人登録情報が対象。",
+  "affectedData": [
+    "氏名、生年月日、住所、電話番号、メールアドレス",
+    "保護者・学校、施設利用履歴、料金・契約に関する情報など"
+  ],
+  "counts": [
+    {
+      "value": 13015,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "日環アリーナ栃木：個人登録者の対象範囲",
+      "approximate": false
+    },
+    {
+      "value": 8202,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "沼津市総合体育館：市公表の個人登録件数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "登録状況で項目は異なる。カード番号・セキュリティコード等は対象外。",
+    "沼津市の団体登録情報は漏えい未確認。個人登録件数を新たな名寄せ済み人数として合算しない。",
+    "原因と全体の対象範囲は調査中。11月27日時点で施設は会員情報改ざんの形跡は未確認と公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.gsz-eastarea.com/news/574",
+      "title": "日環アリーナ栃木：BIZ MANAGERへの不正アクセス",
+      "publishedDate": "2026-11-27"
+    },
+    {
+      "url": "https://city.numazu-sougoutaiikukan.jp/news/page/61449",
+      "title": "香陵アリーナ：BIZ MANAGERへの不正アクセス",
+      "publishedDate": "2026-11-27"
+    },
+    {
+      "url": "https://www.city.numazu.shizuoka.jp/kurashi/sports/sports/topics/1127/index.htm",
+      "title": "沼津市：総合体育館の個人情報漏えい",
+      "publishedDate": "2026-11-27"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "label": "会員情報の持ち出しを確認",
+      "kind": "update",
+      "summary": "施設運営管理システムへの不正アクセスと会員情報の持ち出しを確認。",
+      "sourceUrl": "https://city.numazu-sougoutaiikukan.jp/news/page/61449"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "2施設の影響を公表",
+      "kind": "disclosure",
+      "summary": "施設ごとの対象範囲と個別連絡方針を公表。",
+      "sourceUrl": "https://www.gsz-eastarea.com/news/574"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-25",
+      "note": "沼津市が同日の不正アクセスを記載。初期侵入日や経路は不明。",
+      "sourceUrl": "https://www.city.numazu.shizuoka.jp/kurashi/sports/sports/topics/1127/index.htm",
+      "reviewedDate": "2026-11-30",
+      "startDate": "2026-11-25"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-11-25",
+      "note": "香陵アリーナは同日の会員情報の閲覧と持ち出し確認を記載。",
+      "sourceUrl": "https://city.numazu-sougoutaiikukan.jp/news/page/61449",
+      "reviewedDate": "2026-11-30",
+      "startDate": "2026-11-25"
+    }
+  }
+}

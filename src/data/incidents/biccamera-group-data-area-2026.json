@@ -1,0 +1,122 @@
+{
+  "id": "biccamera-group-data-area-2026",
+  "company": "ビックカメラ／コジマ／ソフマップ",
+  "geography": "日本",
+  "title": "ビックカメラの一部システムに侵入、3社の顧客情報に漏えいのおそれ",
+  "announcementDate": "2026-11-27",
+  "announcementDateLabel": "収録した公式公表日",
+  "occurredDate": null,
+  "occurredDateLabel": "侵入開始日未公表（11月1日に侵入の痕跡発見）",
+  "updatedDate": "2026-11-27",
+  "statusAsOfDate": "2026-11-27",
+  "lastVerifiedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "不正アクセスを確認。使用された可能性のある経路は閉鎖したが、具体的な初期侵入経路は未公表。",
+    "status": "unknown"
+  },
+  "summary": "3社の配送・法人顧客情報を保存した領域に第三者の侵入痕跡があり、閲覧・取得を否定できない。持ち出しの形跡は確認されていない。",
+  "affectedData": [
+    "配送情報：氏名、住所、電話番号、商品・配送日",
+    "法人顧客情報：メールアドレス、担当者氏名"
+  ],
+  "counts": [
+    {
+      "value": 921,
+      "unit": "件",
+      "status": "possible",
+      "label": "配送情報：ビックカメラ",
+      "approximate": false
+    },
+    {
+      "value": 199,
+      "unit": "件",
+      "status": "possible",
+      "label": "配送情報：コジマ",
+      "approximate": false
+    },
+    {
+      "value": 40,
+      "unit": "件",
+      "status": "possible",
+      "label": "配送情報：ソフマップ",
+      "approximate": false
+    },
+    {
+      "value": 87851,
+      "unit": "件",
+      "status": "possible",
+      "label": "法人顧客：ビックカメラ",
+      "approximate": false
+    },
+    {
+      "value": 42838,
+      "unit": "件",
+      "status": "possible",
+      "label": "法人顧客：コジマ",
+      "approximate": false
+    },
+    {
+      "value": 22185,
+      "unit": "件",
+      "status": "possible",
+      "label": "法人顧客：ソフマップ",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "件数は対象範囲で、漏えいを確認した件数・人数ではない。",
+    "配送情報に決済情報、法人顧客情報に取引履歴・口座情報は含まれない。",
+    "11月2日・6日の業務委託先事案と11月10日の法人フォーム事案とは公式発表上別。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf",
+      "title": "ビックカメラ・コジマ・ソフマップ：一部システムへの不正アクセス",
+      "publishedDate": "2026-11-27"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-01",
+      "label": "侵入痕跡発見",
+      "kind": "update",
+      "summary": "当該システムの利用を止め、影響を調査。",
+      "sourceUrl": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf"
+    },
+    {
+      "date": "2026-11-18",
+      "label": "対象領域内の情報を確認",
+      "kind": "update",
+      "summary": "個人情報が含まれることを確認。",
+      "sourceUrl": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "漏えいのおそれを公表",
+      "kind": "disclosure",
+      "summary": "搬出の形跡は未確認で、関係機関への速報は11月24〜26日に実施。",
+      "sourceUrl": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "侵入の痕跡を発見した11月1日から攻撃時期を推定しない。",
+      "sourceUrl": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf",
+      "reviewedDate": "2026-11-30"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "情報の持ち出しを示す形跡は未確認。",
+      "sourceUrl": "https://www.biccamera.co.jp/pdf/news/2026/20261127.pdf",
+      "reviewedDate": "2026-11-30"
+    }
+  }
+}

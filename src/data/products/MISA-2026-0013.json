@@ -19,7 +19,7 @@
   "listedNote": "開発元のCritical評価で収録。",
   "modifiedAt": null,
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-11-27T22:01:05Z",
+  "lastVerifiedAt": "2026-11-29T21:41:02Z",
   "affected": [
     {
       "name": "OpenScape 4000",
@@ -73,23 +73,37 @@
     "status": "unknown",
     "sourceUrl": null
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "issuer": "Canadian Centre for Cyber Security",
+      "title": "Mitel security advisory (AV26-1212)",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212",
+      "publishedDate": "2026-11-27"
+    }
+  ],
   "alertChecks": [
     {
       "issuer": "JPCERT/CC",
       "url": "https://www.jpcert.or.jp/at/2026.html",
-      "checkedAt": "2026-11-27T22:01:05Z",
+      "checkedAt": "2026-11-29T21:41:02Z",
       "result": "notFound"
     },
     {
       "issuer": "IPA",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/index.html",
-      "checkedAt": "2026-11-27T22:01:05Z",
+      "checkedAt": "2026-11-29T21:41:02Z",
       "result": "notFound"
+    },
+    {
+      "issuer": "Canadian Centre for Cyber Security",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212",
+      "checkedAt": "2026-11-29T21:41:02Z",
+      "result": "found"
     }
   ],
   "inclusion": [
-    "critical"
+    "critical",
+    "alert"
   ],
   "mitigations": [
     {
@@ -127,10 +141,17 @@
       "publishedDate": "2026-11-27",
       "publishedAt": "2026-11-27T05:29:05.374Z",
       "modifiedAt": "2026-11-27T05:29:05.374Z"
+    },
+    {
+      "type": "alert",
+      "title": "Mitel security advisory (AV26-1212)",
+      "url": "https://www.cyber.gc.ca/en/alerts-advisories/mitel-security-advisory-av26-1212",
+      "publishedDate": "2026-11-27"
     }
   ],
   "caveats": [
     "開発元告知の影響範囲はV10系を含むが、CNAの構造化欄はV11系の範囲を記載。開発元の製品別案内を優先。",
-    "CNAの更新時刻は各出典に保持。告知本文の改訂時刻とは区別。"
+    "CNAの更新時刻は各出典に保持。告知本文の改訂時刻とは区別。",
+    "カナダ当局は両製品をV11 R2.14未満と案内。既存の製品別版範囲・過去系列向け対処は開発元の詳細を維持。"
   ]
 }
