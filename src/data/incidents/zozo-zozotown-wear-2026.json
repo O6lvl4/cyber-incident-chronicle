@@ -1,0 +1,103 @@
+{
+  "id": "zozo-zozotown-wear-2026",
+  "company": "ZOZO",
+  "geography": "日本",
+  "title": "ZOZOTOWNとWEARのシステムで情報の漏えい・おそれ",
+  "announcementDate": "2026-11-27",
+  "announcementDateLabel": "収録した公式公表日",
+  "occurredDate": null,
+  "occurredDateLabel": "侵入開始日未公表（10月21日に異常検知）",
+  "updatedDate": "2026-11-27",
+  "statusAsOfDate": "2026-11-27",
+  "lastVerifiedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "ZOZOTOWNの開発環境で脆弱性の悪用を確認。WEARの侵入経路の詳細は未公表。",
+    "status": "confirmed"
+  },
+  "summary": "10月21日に監視システムが異常を検知。ZOZOTOWN本番の自社データベースで1人の漏えいを確認し、本番画像領域・開発環境とWEARの検証環境は別々の漏えいのおそれとして11月27日に公表した。",
+  "affectedData": [
+    "確定した1人：ログイン名、メールアドレス、郵便番号、電話番号、登録年",
+    "本番画像領域：ギフトメッセージカード添付画像のみ",
+    "開発環境：注文・ポイントその他の会員情報。氏名や連絡先をマスク済み",
+    "WEAR検証環境：プロフィール、投稿、設定、ランキング情報、内部会員IDなど"
+  ],
+  "counts": [
+    {
+      "value": 1,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "ZOZOTOWN本番自社データベース",
+      "approximate": false
+    },
+    {
+      "value": 456000,
+      "unit": "人",
+      "status": "possible",
+      "label": "ZOZOTOWN本番画像領域の最大",
+      "approximate": true
+    },
+    {
+      "value": 5940000,
+      "unit": "人",
+      "status": "possible",
+      "label": "ZOZOTOWN開発環境の最大",
+      "approximate": true
+    },
+    {
+      "value": 2020,
+      "unit": "人",
+      "status": "possible",
+      "label": "WEAR検証環境の最大",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "画像領域の最大45.6万人は概数。登録情報・画像の撮影情報・メッセージ本文を含まない。",
+    "対象区分を合算せず、確認済みの1人と漏えいのおそれを区別する。",
+    "カード情報・口座情報・パスワードは対象外。公表時点で二次被害は未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.zozo.com/information/20261127-029115/",
+      "title": "ZOZO：不正アクセスと情報漏えいの公表",
+      "publishedDate": "2026-11-27"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-21",
+      "label": "異常を検知",
+      "kind": "update",
+      "summary": "調査開始、対象の認証情報を無効化し、関連通信を遮断。",
+      "sourceUrl": "https://corp.zozo.com/information/20261127-029115/"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "情報漏えいとおそれを公表",
+      "kind": "disclosure",
+      "summary": "本番データベースの確認済み範囲と、別環境の可能性範囲を区別。",
+      "sourceUrl": "https://corp.zozo.com/information/20261127-029115/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "異常検知は10月21日。攻撃開始日とはしない。",
+      "sourceUrl": "https://corp.zozo.com/information/20261127-029115/",
+      "reviewedDate": "2026-11-30"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えい確認1人の最初の確認日は公表資料から特定できない。",
+      "sourceUrl": "https://corp.zozo.com/information/20261127-029115/",
+      "reviewedDate": "2026-11-30"
+    }
+  }
+}

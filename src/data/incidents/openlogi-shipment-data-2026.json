@@ -1,0 +1,111 @@
+{
+  "id": "openlogi-shipment-data-2026",
+  "company": "オープンロジ／テレ東オンラインくじ等",
+  "geography": "日本",
+  "title": "物流受託システムの出荷情報が漏えい、利用企業の続報を統合",
+  "announcementDate": "2026-11-11",
+  "announcementDateLabel": "収録した公式公表日",
+  "occurredDate": "2026-11-08",
+  "occurredDateLabel": "11月8〜9日の不正アクセスを会社が確認",
+  "updatedDate": "2026-11-26",
+  "statusAsOfDate": "2026-11-26",
+  "lastVerifiedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "受託事業者のシステムへの不正アクセス。具体的な初期侵入経路・手法は未公表。",
+    "status": "unknown"
+  },
+  "summary": "オープンロジは11月8〜9日の不正アクセスと出荷データの流出を公表し、第2報で対象となる出荷依頼期間を追加。利用企業側のテレ東オンラインくじは11月26日時点で2,350件の漏えいと公表した。",
+  "affectedData": [
+    "お届け先の氏名・住所・電話番号、登録がある場合のメールアドレス、商品・金額・その他注文配送情報",
+    "利用企業ごとに対象期間・項目が異なる。トレバは景品配送に関する一部の氏名、住所、電話番号を公表。"
+  ],
+  "counts": [
+    {
+      "value": 2350,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "テレ東オンラインくじの部分範囲（11月26日時点、変動可能性）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "全体の漏えい件数は調査中。利用企業の数値を全体規模としない。",
+    "出荷依頼の対象は2017年10月27日〜2024年11月25日、2026年4月8日〜11月8日、11月9日の各期間の一部。出荷依頼期間を攻撃時期と混同しない。",
+    "受託事業者はカード番号を保有せず、漏えい対象に含めていない。テレ東マートの11月2日公表事案と混同しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.openlogi.com/news/notice/notice-20261111/",
+      "title": "オープンロジ：出荷データの漏えいに関する初報",
+      "publishedDate": "2026-11-11"
+    },
+    {
+      "url": "https://corp.openlogi.com/news/notice/notice-20261117/",
+      "title": "オープンロジ：対象期間を追加した第2報",
+      "publishedDate": "2026-11-17"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/kaisha/pdf/20261126.pdf",
+      "title": "テレビ東京：オンラインくじ物流委託先に関する続報",
+      "publishedDate": "2026-11-26"
+    },
+    {
+      "url": "https://pdf.irpocket.com/C3810/xoA3/Bj3y/os4e/KVFi.pdf",
+      "title": "サイバーステップホールディングス：トレバの物流委託先に関する公表",
+      "publishedDate": "2026-11-26"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-08",
+      "label": "不正アクセスの観測期間",
+      "kind": "occurrence",
+      "summary": "11月8〜9日に受託事業者のシステムへの不正アクセスを確認。",
+      "sourceUrl": "https://corp.openlogi.com/news/notice/notice-20261111/"
+    },
+    {
+      "date": "2026-11-11",
+      "label": "出荷データの漏えいを公表",
+      "kind": "disclosure",
+      "summary": "一部のお届け先情報などを確認。",
+      "sourceUrl": "https://corp.openlogi.com/news/notice/notice-20261111/"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "対象期間を追加",
+      "kind": "update",
+      "summary": "調査により出荷依頼期間を追加。",
+      "sourceUrl": "https://corp.openlogi.com/news/notice/notice-20261117/"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "利用企業の影響範囲を公表",
+      "kind": "update",
+      "summary": "テレ東オンラインくじが2,350件を公表し、個別連絡を開始。トレバの親会社も別途部分範囲を公表。",
+      "sourceUrl": "https://www.tv-tokyo.co.jp/kaisha/pdf/20261126.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-11-08〜2026-11-09",
+      "note": "受託事業者の初報で確認対象となった攻撃時期。",
+      "sourceUrl": "https://corp.openlogi.com/news/notice/notice-20261111/",
+      "reviewedDate": "2026-11-30",
+      "startDate": "2026-11-08",
+      "endDate": "2026-11-09"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "初報に外部持ち出しの確認はあるが、漏えいを最初に確認した具体的な日は記載されていない。",
+      "sourceUrl": "https://corp.openlogi.com/news/notice/notice-20261111/",
+      "reviewedDate": "2026-11-30"
+    }
+  }
+}

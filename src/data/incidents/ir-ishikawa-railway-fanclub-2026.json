@@ -1,0 +1,109 @@
+{
+  "id": "ir-ishikawa-railway-fanclub-2026",
+  "company": "IRいしかわ鉄道",
+  "geography": "日本",
+  "title": "ファンクラブアプリ休止、9,418件の情報漏えいのおそれ",
+  "announcementDate": "2026-11-20",
+  "announcementDateLabel": "収録した公式公表日",
+  "occurredDate": null,
+  "occurredDateLabel": "11月19日とみられる（17日は探索と推定）",
+  "updatedDate": "2026-11-26",
+  "statusAsOfDate": "2026-11-26",
+  "lastVerifiedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "委託先管理サーバーへの不正アクセス。具体的な初期侵入経路は調査中。",
+    "status": "unknown"
+  },
+  "summary": "11月20日に利用者の照会を受けて委託先に確認し、サーバーの不正アクセスが判明。第2報で会員・退会者・登録未完了者の計9,418件（アカウント単位）に漏えいのおそれ、アプリ休止継続を公表した。",
+  "affectedData": [
+    "会員・退会者：会員番号、メール・パスワード、氏名・連絡先等。一部は任意項目。",
+    "登録未完了者：メールアドレスのみ"
+  ],
+  "counts": [
+    {
+      "value": 9418,
+      "unit": "件",
+      "status": "possible",
+      "label": "可能性対象のアカウント件数、以下3内数を含む",
+      "approximate": false
+    },
+    {
+      "value": 8071,
+      "unit": "件",
+      "status": "possible",
+      "label": "会員（内数）",
+      "approximate": false
+    },
+    {
+      "value": 446,
+      "unit": "件",
+      "status": "possible",
+      "label": "退会者（内数）",
+      "approximate": false
+    },
+    {
+      "value": 901,
+      "unit": "件",
+      "status": "possible",
+      "label": "登録未完了者（内数）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "同一人物の複数アカウントは別件。人数または漏えい確定数とはしない。",
+    "決済情報は外部決済サービスで管理し、当該システムで保有していない。",
+    "第2報時点でアプリ再開時期は未定。鉄道自体の運行停止とはしない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.ishikawa-railway.jp/news/1306",
+      "title": "IRいしかわ鉄道：ファンクラブアプリへの不正アクセス初報",
+      "publishedDate": "2026-11-20"
+    },
+    {
+      "url": "https://www.ishikawa-railway.jp/news/1310",
+      "title": "IRいしかわ鉄道：ファンクラブアプリ第2報",
+      "publishedDate": "2026-11-26"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "label": "アプリの利用不能と不正アクセスを公表",
+      "kind": "disclosure",
+      "summary": "ユーザーからの照会を受け、アプリ提供を停止。",
+      "sourceUrl": "https://www.ishikawa-railway.jp/news/1306"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "個人情報への影響可能性を公表",
+      "kind": "update",
+      "summary": "アカウント単位で9,418件、アプリの休止を継続。",
+      "sourceUrl": "https://www.ishikawa-railway.jp/news/1310"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "approximate",
+      "label": "2026-11-19とみられる",
+      "note": "11月19日に不正アクセスでプログラムが改ざんされたとみられる。11月17日は事前探索と推定。",
+      "sourceUrl": "https://www.ishikawa-railway.jp/news/1310",
+      "reviewedDate": "2026-11-30",
+      "startDate": "2026-11-19"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-11-20",
+      "note": "アプリが閲覧できないという利用者の照会を確認。流出の初確認日ではない。",
+      "sourceUrl": "https://www.ishikawa-railway.jp/news/1310",
+      "reviewedDate": "2026-11-30",
+      "startDate": "2026-11-20"
+    }
+  }
+}

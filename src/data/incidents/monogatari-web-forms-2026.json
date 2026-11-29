@@ -1,0 +1,96 @@
+{
+  "id": "monogatari-web-forms-2026",
+  "company": "物語コーポレーション",
+  "geography": "日本",
+  "title": "委託先運用システムで問い合わせ・社内フォームの個人情報漏えい",
+  "announcementDate": "2026-11-26",
+  "announcementDateLabel": "収録した公式公表日",
+  "occurredDate": null,
+  "occurredDateLabel": "侵入開始日未公表（11月11日に不正アクセス確認）",
+  "updatedDate": "2026-11-26",
+  "statusAsOfDate": "2026-11-26",
+  "lastVerifiedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "委託先が運用する同社システムへの不正アクセス。具体的な初期侵入経路は未公表。",
+    "status": "unknown"
+  },
+  "summary": "委託先運用システムで11月11日に不正アクセスと漏えいを確認。問い合わせフォーム2種と社内コンテスト応募フォームの対象件数を公表し、サービス提供は防御措置後も継続。",
+  "affectedData": [
+    "国内対象ブランドの問い合わせ情報、一部でレシート画像など",
+    "SNS撮影の問い合わせ情報、アカウント名やURLなど",
+    "グループ従業員・内定者向け応募情報、所属・添付資料など"
+  ],
+  "counts": [
+    {
+      "value": 76507,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "対象ブランドサイトの問い合わせ",
+      "approximate": false
+    },
+    {
+      "value": 302,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "SNS撮影の問い合わせ",
+      "approximate": false
+    },
+    {
+      "value": 2990,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "社内コンテスト応募",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "件数はフォーム別で、人数や重複を除いた値ではない。対象期間は記録の入力期間。",
+    "10月に公表された焼肉きんぐの公式アプリ会員管理事案とは、対象システム・確認日・対象情報が異なる。共通の侵入の有無は未確認。",
+    "11月26日公表時点で情報の公開・不正利用は未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.monogatari.co.jp/news/261126_news/",
+      "title": "物語コーポレーション：委託先運用システムの漏えい公表",
+      "publishedDate": "2026-11-26"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-11",
+      "label": "不正アクセスと漏えいを確認",
+      "kind": "update",
+      "summary": "通信遮断と防御措置を実施。",
+      "sourceUrl": "https://www.monogatari.co.jp/news/261126_news/"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "対象フォームと件数を公表",
+      "kind": "disclosure",
+      "summary": "確認した3区分の対象と対応状況を公表。",
+      "sourceUrl": "https://www.monogatari.co.jp/news/261126_news/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "11月11日は不正アクセスの確認日。開始日としない。",
+      "sourceUrl": "https://www.monogatari.co.jp/news/261126_news/",
+      "reviewedDate": "2026-11-30"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-11-11",
+      "note": "会社発表は同日に個人情報の漏えいを確認したと明記。",
+      "sourceUrl": "https://www.monogatari.co.jp/news/261126_news/",
+      "reviewedDate": "2026-11-30",
+      "startDate": "2026-11-11"
+    }
+  }
+}
