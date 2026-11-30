@@ -8,26 +8,42 @@
   "occurredDate": null,
   "occurredDateLabel": "不正アクセスの開始時期は未公表",
   "detectedDate": null,
-  "updatedDate": "2026-11-24",
-  "statusAsOfDate": "2026-11-24",
-  "lastVerifiedDate": "2026-11-25",
+  "updatedDate": "2026-11-30",
+  "statusAsOfDate": "2026-11-30",
+  "lastVerifiedDate": "2026-12-01",
   "impactTypes": [
     "unauthorizedAccess",
     "outage"
   ],
-  "disclosureStatus": "investigating",
+  "disclosureStatus": "possible",
   "attackMethod": {
     "label": "共用サーバーの一部への不正アクセス。侵入手法は調査中",
     "status": "unknown"
   },
-  "summary": "infoCMS共用サーバーの一部への不正アクセスを確認し、11月21日20時頃に対象顧客サイトを予防のため一時停止。11月24日の第2報では閲覧機能を中心とした段階的な再開を検討中とした。",
+  "summary": "infoCMSの一部共用サーバーに不正アクセスがあり、11月21日に対象顧客サイトを予防停止。11月30日のグループ第3報では、確認できた記録の範囲で調査を完了し、外部流出のおそれを顧客11企業・団体、延べ96,663名と公表した。",
   "affectedData": [
     "情報への影響は調査中。漏えいの有無と件数は公表されていない。"
   ],
-  "counts": [],
+  "counts": [
+    {
+      "value": 11,
+      "unit": "者",
+      "status": "possible",
+      "label": "外部流出のおそれが確認された顧客企業・団体",
+      "approximate": false
+    },
+    {
+      "value": 96663,
+      "unit": "名",
+      "status": "possible",
+      "label": "集計対象ごとに重複を除いて合算した延べ人数",
+      "approximate": false
+    }
+  ],
   "caveats": [
     "11月21日はサイトの停止日で、侵入・検知の日付ではない。",
-    "第2報では具体的な再開方法・日時は未定。"
+    "第2報では具体的な再開方法・日時は未定。",
+    "第3報の延べ人数は流出確定人数ではない。個人別に流出範囲を特定できない部分がある。同日の第3報はインフォネットグループによる適時開示で、子会社サイトの報番号とは別。"
   ],
   "sources": [
     {
@@ -39,6 +55,11 @@
       "url": "https://www.e-infonet.jp/news/detail.html?dispmid=594&itemid=1068",
       "title": "インフォネット公式第2報",
       "publishedDate": "2026-11-24"
+    },
+    {
+      "url": "https://www.infonet-group.co.jp/fileManager/public/images/ir/ir-news/20261130/%E5%BD%93%E7%A4%BE%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8C%E9%81%8B%E7%94%A8%E3%81%99%E3%82%8BinfoCMS%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_%E7%AC%AC3%E5%A0%B1.pdf",
+      "title": "インフォネットグループ：infoCMSへの不正アクセス 第3報",
+      "publishedDate": "2026-11-30"
     }
   ],
   "timeline": [
@@ -62,6 +83,13 @@
       "kind": "update",
       "summary": "調査を続けながら段階的な公開再開を検討。",
       "sourceUrl": "https://www.e-infonet.jp/news/detail.html?dispmid=594&itemid=1068"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "確認可能な記録の調査結果を公表",
+      "kind": "update",
+      "summary": "個人データの外部流出のおそれが確認された顧客は11企業・団体、影響を受けた可能性は延べ96,663名。",
+      "sourceUrl": "https://www.infonet-group.co.jp/fileManager/public/images/ir/ir-news/20261130/%E5%BD%93%E7%A4%BE%E5%AD%90%E4%BC%9A%E7%A4%BE%E3%81%8C%E9%81%8B%E7%94%A8%E3%81%99%E3%82%8BinfoCMS%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_%E7%AC%AC3%E5%A0%B1.pdf"
     }
   ],
   "eventDates": {
