@@ -1,0 +1,91 @@
+{
+  "id": "valuehr-booking-2026",
+  "company": "株式会社バリューHR",
+  "geography": "日本",
+  "title": "健診予約システム管理者版に不正アクセス、一部利用企業で漏えい確認",
+  "announcementDate": "2026-11-25",
+  "updatedDate": "2026-12-01",
+  "statusAsOfDate": "2026-12-01",
+  "lastVerifiedDate": "2026-12-02",
+  "occurredDate": "2026-11-21",
+  "occurredDateLabel": "2026-11-21",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "バリューHRの健診予約システム管理者版への不正アクセス。利用企業のヒューマンホールディングスはグループ6社の75名分の情報が不正にダウンロードされたと公表。提供元の全体影響と区別する。",
+  "affectedData": [
+    "対象企業では氏名・連絡先、所属・保険情報、2020年1月11日から2021年11月27日までの受診予定分の予約情報。検査数値等の健診結果は含まれない。"
+  ],
+  "counts": [
+    {
+      "value": 75,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "ヒューマンホールディングスの合併前6社の従業員等。提供元の全体人数ではない。",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "管理者版に関する事案。他サービスは提供元初報時点で通常稼働。対象者への個別通知は12月1日時点の予定。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.valuehr.com/news/news_20261125.html",
+      "title": "バリューHR：健診予約システム管理者版への不正アクセス",
+      "publishedDate": "2026-11-25"
+    },
+    {
+      "url": "https://www.athuman.com/news/2026/29487/",
+      "title": "ヒューマンホールディングス：健診予約情報の漏えい第2報",
+      "publishedDate": "2026-12-01"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-21",
+      "label": "不正アクセスを検知し遮断",
+      "kind": "occurrence",
+      "summary": "管理者版を対象とする不正アクセスを同日検知、遮断。",
+      "sourceUrl": "https://www.valuehr.com/news/news_20261125.html"
+    },
+    {
+      "date": "2026-11-25",
+      "label": "提供元が初報を公表",
+      "kind": "disclosure",
+      "summary": "健診予約情報が閲覧または取得された可能性を公表。管理者版へのログイン停止。",
+      "sourceUrl": "https://www.valuehr.com/news/news_20261125.html"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "利用企業グループが75名分を確認",
+      "kind": "update",
+      "summary": "ヒューマンホールディングスの合併前6社に関する従業員等75名の健診予約情報が流出。",
+      "sourceUrl": "https://www.athuman.com/news/2026/29487/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-21",
+      "startDate": "2026-11-21",
+      "sourceUrl": "https://www.valuehr.com/news/news_20261125.html",
+      "reviewedDate": "2026-12-02",
+      "note": "公表元が確認した不正アクセス日。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.athuman.com/news/2026/29487/",
+      "reviewedDate": "2026-12-02",
+      "note": "漏えい初確認日は不明。発生・検知・公表日とは区別する。"
+    }
+  },
+  "detectedDate": "2026-11-21"
+}
