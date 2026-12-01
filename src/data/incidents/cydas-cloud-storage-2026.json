@@ -1,0 +1,96 @@
+{
+  "id": "cydas-cloud-storage-2026",
+  "company": "株式会社サイダス",
+  "geography": "日本",
+  "title": "導入支援のクラウドストレージから顧客10社の2,222ファイルが取得される",
+  "announcementDate": "2026-11-25",
+  "updatedDate": "2026-12-01",
+  "statusAsOfDate": "2026-12-01",
+  "lastVerifiedDate": "2026-12-02",
+  "occurredDate": "2026-11-15",
+  "occurredDateLabel": "2026-11-15",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "WHI Holdings子会社サイダスが人材管理システムの導入支援用に使う外部保管サービスで、第三者が1アカウントを不正利用。10社分2,222ファイルのダウンロードと、一部情報の外部掲載を公表元が確認した。",
+  "affectedData": [
+    "導入支援用ストレージ上の顧客企業のファイル。"
+  ],
+  "counts": [
+    {
+      "value": 10,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "ダウンロードされたファイルに関係する顧客企業",
+      "approximate": false
+    },
+    {
+      "value": 2222,
+      "unit": "ファイル",
+      "status": "confirmed",
+      "label": "ダウンロード確認対象。外部掲載数・人数ではない。",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "人数とファイルの外部掲載範囲は確定していない。人材管理システム本体の侵入とは区別する。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.whi-holdings.co.jp/ja/news/news-20261125.html",
+      "title": "WHI Holdings：サイダスの不正アクセス第1報",
+      "publishedDate": "2026-11-25"
+    },
+    {
+      "url": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html",
+      "title": "WHI Holdings：サイダスの不正アクセス第2報",
+      "publishedDate": "2026-12-01"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-15",
+      "label": "クラウドストレージへの不正ログイン",
+      "kind": "occurrence",
+      "summary": "従業員1人が使用するアカウントに不正ログイン。",
+      "sourceUrl": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html"
+    },
+    {
+      "date": "2026-11-25",
+      "label": "漏えいを公表",
+      "kind": "disclosure",
+      "summary": "対象アカウントは無効化。",
+      "sourceUrl": "https://www.whi-holdings.co.jp/ja/news/news-20261125.html"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "第2報で対象ファイルを公表",
+      "kind": "update",
+      "summary": "10社に関する2,222ファイルの取得を確認。調査は継続。",
+      "sourceUrl": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-15",
+      "startDate": "2026-11-15",
+      "sourceUrl": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html",
+      "reviewedDate": "2026-12-02",
+      "note": "公表元が確認した不正アクセス日。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.whi-holdings.co.jp/ja/news/news-20261201.html",
+      "reviewedDate": "2026-12-02",
+      "note": "漏えい初確認日は不明。発生・検知・公表日とは区別する。"
+    }
+  }
+}

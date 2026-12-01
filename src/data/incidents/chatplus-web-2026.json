@@ -1,0 +1,90 @@
+{
+  "id": "chatplus-web-2026",
+  "company": "チャットプラス株式会社",
+  "geography": "日本",
+  "title": "チャットプラスの一部Webサーバーへの不正アクセス",
+  "announcementDate": "2026-11-17",
+  "updatedDate": "2026-12-01",
+  "statusAsOfDate": "2026-12-01",
+  "lastVerifiedDate": "2026-12-02",
+  "occurredDate": "2026-11-13",
+  "occurredDateLabel": "2026-11-13",
+  "detectedDate": "2026-11-17",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "11月13日に一部のWebサーバーへ第三者が不正アクセスし、17日に検知・遮断。利用企業のツムラは、チャット利用者の内部ID等2,238 IDが影響範囲と公表。",
+  "affectedData": [
+    "利用企業から預かった個人データに閲覧や取得の可能性。ツムラ分には内部ID・利用環境や利用履歴の一部が含まれる可能性。"
+  ],
+  "counts": [
+    {
+      "value": 2238,
+      "unit": "ID",
+      "status": "possible",
+      "label": "ツムラのK-Chatに関する部分範囲。KARTEと合算しない。",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "初報時点で各サービスは通常稼働。提供元全体の漏えい件数ではない。"
+  ],
+  "sources": [
+    {
+      "url": "https://chatplus.jp/news/news20261117/",
+      "title": "チャットプラスの一部Webサーバーへの不正アクセス",
+      "publishedDate": "2026-11-17"
+    },
+    {
+      "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html",
+      "title": "ツムラ：医療関係者向けサイト（ChatPlus分）",
+      "publishedDate": "2026-12-01"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-13",
+      "label": "不正アクセスの発生",
+      "kind": "occurrence",
+      "summary": "提供元の公表に基づく。",
+      "sourceUrl": "https://chatplus.jp/news/news20261117/"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "検知、遮断と公表",
+      "kind": "disclosure",
+      "summary": "漏えいの有無と範囲は調査中。",
+      "sourceUrl": "https://chatplus.jp/news/news20261117/"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "ツムラが利用者別の影響範囲を公表",
+      "kind": "update",
+      "summary": "ツムラはKARTEとは別事案と明記。",
+      "sourceUrl": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-13",
+      "sourceUrl": "https://chatplus.jp/news/news20261117/",
+      "reviewedDate": "2026-12-02",
+      "note": "提供元の初報による発生日。",
+      "startDate": "2026-11-13"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://chatplus.jp/news/news20261117/",
+      "reviewedDate": "2026-12-02",
+      "note": "漏えいの確認日は未公表。"
+    }
+  }
+}
