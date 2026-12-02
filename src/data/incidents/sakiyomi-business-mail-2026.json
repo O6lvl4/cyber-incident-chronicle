@@ -1,0 +1,102 @@
+{
+  "id": "sakiyomi-business-mail-2026",
+  "company": "株式会社SAKIYOMI",
+  "geography": "日本",
+  "title": "SAKIYOMIの業務用メール約720名分に漏えいのおそれ",
+  "announcementDate": "2026-12-02",
+  "updatedDate": "2026-12-02",
+  "statusAsOfDate": "2026-12-02",
+  "lastVerifiedDate": "2026-12-03",
+  "occurredDate": "2026-11-12",
+  "occurredDateLabel": "2026-11-12（確認された不正ログイン日）",
+  "detectedDate": "2026-11-16",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正ログイン",
+    "status": "confirmed"
+  },
+  "summary": "運用を停止していたサイトを残したサーバーに不正アクセスがあり、同じサーバーに保管された一部の業務メールが第三者に閲覧可能だった。実際の閲覧・取得は確認されていない。",
+  "affectedData": [
+    "資料取得者・問い合わせ者・取引先との一部のメール。氏名・所属・連絡先やメール本文など。",
+    "スクール決済の結果通知メールの一部。カード名義・決済日時等が含まれるが、カード番号・有効期限・セキュリティコードは含まれない。"
+  ],
+  "counts": [
+    {
+      "value": 720,
+      "unit": "名",
+      "status": "possible",
+      "label": "漏えいのおそれがある個人情報の対象（同一人物が重複する可能性あり）",
+      "approximate": true
+    },
+    {
+      "value": 34,
+      "unit": "名",
+      "status": "possible",
+      "label": "約720名のうち、退職者・契約終了者を含む従業員",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "閲覧・取得のおそれの期間は少なくとも11月12日〜17日。継続した攻撃や外部持ち出しの確認ではない。",
+    "同社は漏えいしたものとして対応するが、公表時点で外部持ち出しの記録や二次被害は確認していない。",
+    "10月に公表された外部サービス「ブラストメール」事案とは対象システムが異なる。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.sns-sakiyomi.com/news/303/",
+      "title": "SAKIYOMI：不正アクセスによる個人情報漏えいのおそれについて",
+      "publishedDate": "2026-12-02"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-12",
+      "label": "運用停止中のサイトで不正ログイン",
+      "kind": "occurrence",
+      "summary": "同社の調査で確認された不正アクセス日。",
+      "sourceUrl": "https://corp.sns-sakiyomi.com/news/303/"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "ウェブサイトの表示異常を検知",
+      "kind": "update",
+      "summary": "翌17日に対象サイトを公開停止。",
+      "sourceUrl": "https://corp.sns-sakiyomi.com/news/303/"
+    },
+    {
+      "date": "2026-11-24",
+      "label": "業務用メールの閲覧・取得のおそれを把握",
+      "kind": "update",
+      "summary": "実際に閲覧・取得されたかは確認されていない。",
+      "sourceUrl": "https://corp.sns-sakiyomi.com/news/303/"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "影響の可能性を公表",
+      "kind": "disclosure",
+      "summary": "対象は約720名分で、従業員34名は内数。",
+      "sourceUrl": "https://corp.sns-sakiyomi.com/news/303/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "startDate": "2026-11-12",
+      "label": "2026-11-12",
+      "note": "不正ログインを確認した発生日。",
+      "sourceUrl": "https://corp.sns-sakiyomi.com/news/303/",
+      "reviewedDate": "2026-12-03"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "閲覧・取得のおそれの判明日は漏えい初確認日ではない。",
+      "sourceUrl": "https://corp.sns-sakiyomi.com/news/303/",
+      "reviewedDate": "2026-12-03"
+    }
+  }
+}
