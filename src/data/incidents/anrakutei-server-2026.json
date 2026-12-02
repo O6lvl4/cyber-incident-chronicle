@@ -1,0 +1,99 @@
+{
+  "id": "anrakutei-server-2026",
+  "company": "株式会社安楽亭",
+  "geography": "日本",
+  "title": "安楽亭のサーバーへの不正アクセスで個人情報約56万件が漏えい",
+  "announcementDate": "2026-12-02",
+  "updatedDate": "2026-12-02",
+  "statusAsOfDate": "2026-12-02",
+  "lastVerifiedDate": "2026-12-03",
+  "occurredDate": "2026-11-27",
+  "occurredDateLabel": "2026-11-27",
+  "detectedDate": "2026-11-28",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（侵入手法は不明）",
+    "status": "unknown"
+  },
+  "summary": "サーバーへの不正アクセス後、顧客とグループ従業員の個人情報の外部持ち出しを確認。公表した約56万件は情報の件数で、人数ではない。",
+  "affectedData": [
+    "アプリの店舗チェックイン利用者、店舗予約者、テイクアウト購入者、問い合わせ・意見の連絡者の情報。対象区分によって氏名・連絡先、予約内容、支払額等が異なる。",
+    "子会社アークミールのメールマガジン会員のメールアドレス。",
+    "グループの現・元従業員の氏名、生年月日、入退社情報や連絡先等。"
+  ],
+  "counts": [
+    {
+      "value": 560000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "公表された漏えい個人情報の件数",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "公表資料は対象別件数や重複を除いた人数を示していない。",
+    "銀行口座・クレジットカード情報の漏えいはなく、公表時点で二次被害は確認されていないと同社が説明。",
+    "対象顧客への順次連絡は公表時点での予定。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261202590749.pdf",
+      "title": "安楽亭：不正アクセスによる個人情報漏えいについて（適時開示）",
+      "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://anrakutei.jp/information/20261202/",
+      "title": "安楽亭：お客様の個人情報に関するお知らせ",
+      "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://www.arcmeal.co.jp/info_20261202.html",
+      "title": "アークミール：安楽亭グループ事案の対象範囲",
+      "publishedDate": "2026-12-02"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "label": "第三者による不正アクセス",
+      "kind": "occurrence",
+      "summary": "同社が調査結果としてアクセス日を公表。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+    },
+    {
+      "date": "2026-11-28",
+      "label": "不審な通信記録を確認",
+      "kind": "update",
+      "summary": "サーバーの記録をきっかけに調査。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "漏えいと対象範囲を公表",
+      "kind": "disclosure",
+      "summary": "個人情報約56万件。銀行口座・クレジットカード情報の漏えいはないと発表。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261202590749.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-27",
+      "startDate": "2026-11-27",
+      "note": "同社の調査で不正アクセスがあったとされた日。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261202590749.pdf",
+      "reviewedDate": "2026-12-03"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えいを最初に確認した日は明記されず、不審な通信記録の確認日とは区別。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261202590749.pdf",
+      "reviewedDate": "2026-12-03"
+    }
+  }
+}
