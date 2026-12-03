@@ -15,91 +15,91 @@ import record11 from './entities/ainokaze-toyama.json' with { type: 'json' };
 import record12 from './entities/aioi-nissay-dowa.json' with { type: 'json' };
 import record13 from './entities/aiphone-australia.json' with { type: 'json' };
 import record14 from './entities/aizawa-am.json' with { type: 'json' };
-import record15 from './entities/ana-amadeus-reservations.json' with { type: 'json' };
-import record16 from './entities/ana-trading-egift.json' with { type: 'json' };
-import record17 from './entities/anrakutei-server-2026.json' with { type: 'json' };
-import record18 from './entities/applabo.json' with { type: 'json' };
-import record19 from './entities/applynow.json' with { type: 'json' };
-import record20 from './entities/arara-paydon-mail.json' with { type: 'json' };
-import record21 from './entities/arcadia.json' with { type: 'json' };
-import record22 from './entities/asahi-kasei-therapeutics.json' with { type: 'json' };
-import record23 from './entities/asahi.json' with { type: 'json' };
-import record24 from './entities/askul.json' with { type: 'json' };
-import record25 from './entities/astemo.json' with { type: 'json' };
-import record26 from './entities/atex.json' with { type: 'json' };
-import record27 from './entities/atlas-confit.json' with { type: 'json' };
-import record28 from './entities/attenir.json' with { type: 'json' };
-import record29 from './entities/bandai-logipal.json' with { type: 'json' };
-import record30 from './entities/bestco.json' with { type: 'json' };
-import record31 from './entities/biccamera.json' with { type: 'json' };
-import record32 from './entities/bilcom.json' with { type: 'json' };
-import record33 from './entities/bk-japan.json' with { type: 'json' };
-import record34 from './entities/bookoff-corporation.json' with { type: 'json' };
-import record35 from './entities/capcom.json' with { type: 'json' };
-import record36 from './entities/carry.json' with { type: 'json' };
-import record37 from './entities/casio.json' with { type: 'json' };
-import record38 from './entities/cbcloud.json' with { type: 'json' };
-import record39 from './entities/ceres.json' with { type: 'json' };
-import record40 from './entities/chariloto.json' with { type: 'json' };
-import record41 from './entities/charm.json' with { type: 'json' };
-import record42 from './entities/chatplus.json' with { type: 'json' };
-import record43 from './entities/chuden.json' with { type: 'json' };
-import record44 from './entities/citizen-watch.json' with { type: 'json' };
-import record45 from './entities/club-tourism-reservation.json' with { type: 'json' };
-import record46 from './entities/coconala.json' with { type: 'json' };
-import record47 from './entities/commune.json' with { type: 'json' };
-import record48 from './entities/consortium-osaka.json' with { type: 'json' };
-import record49 from './entities/core-concept-technologies.json' with { type: 'json' };
-import record50 from './entities/cosmos-hotel.json' with { type: 'json' };
-import record51 from './entities/cotta.json' with { type: 'json' };
-import record52 from './entities/credit-saison.json' with { type: 'json' };
-import record53 from './entities/cress-tech.json' with { type: 'json' };
-import record54 from './entities/ctc.json' with { type: 'json' };
-import record55 from './entities/cyber-security-cloud.json' with { type: 'json' };
-import record56 from './entities/cydas.json' with { type: 'json' };
-import record57 from './entities/dai-ichi-life-group.json' with { type: 'json' };
-import record58 from './entities/dai-ichi-life.json' with { type: 'json' };
-import record59 from './entities/daiichikosho.json' with { type: 'json' };
-import record60 from './entities/daiki-suisan.json' with { type: 'json' };
-import record61 from './entities/daiwa-institute-research.json' with { type: 'json' };
-import record62 from './entities/daiwa-securities.json' with { type: 'json' };
-import record63 from './entities/dennys-japan.json' with { type: 'json' };
-import record64 from './entities/dentsu-digital.json' with { type: 'json' };
-import record65 from './entities/dentsu-soken.json' with { type: 'json' };
-import record66 from './entities/dhc.json' with { type: 'json' };
-import record67 from './entities/digital-agency.json' with { type: 'json' };
-import record68 from './entities/digital-arts.json' with { type: 'json' };
-import record69 from './entities/dip.json' with { type: 'json' };
-import record70 from './entities/dirigio.json' with { type: 'json' };
-import record71 from './entities/doutor-coffee.json' with { type: 'json' };
-import record72 from './entities/dwango.json' with { type: 'json' };
-import record73 from './entities/enecom.json' with { type: 'json' };
-import record74 from './entities/ensapia-tokyo.json' with { type: 'json' };
-import record75 from './entities/epark-relax.json' with { type: 'json' };
-import record76 from './entities/eplus.json' with { type: 'json' };
-import record77 from './entities/estore.json' with { type: 'json' };
-import record78 from './entities/evergreen-marketing.json' with { type: 'json' };
-import record79 from './entities/fancl.json' with { type: 'json' };
-import record80 from './entities/fdma.json' with { type: 'json' };
-import record81 from './entities/felissimo.json' with { type: 'json' };
-import record82 from './entities/fines.json' with { type: 'json' };
-import record83 from './entities/flex-gallery.json' with { type: 'json' };
-import record84 from './entities/fuji-television.json' with { type: 'json' };
-import record85 from './entities/fujicco.json' with { type: 'json' };
-import record86 from './entities/fujikura.json' with { type: 'json' };
-import record87 from './entities/fujitsu.json' with { type: 'json' };
-import record88 from './entities/furuno-electric.json' with { type: 'json' };
-import record89 from './entities/furuno-systems.json' with { type: 'json' };
-import record90 from './entities/future-shop.json' with { type: 'json' };
-import record91 from './entities/gallery2.json' with { type: 'json' };
-import record92 from './entities/giftee.json' with { type: 'json' };
-import record93 from './entities/giken-business-server.json' with { type: 'json' };
-import record94 from './entities/ginpo-pack.json' with { type: 'json' };
-import record95 from './entities/glory.json' with { type: 'json' };
-import record96 from './entities/gmo-internet.json' with { type: 'json' };
-import record97 from './entities/gmo-payment-gateway.json' with { type: 'json' };
-import record98 from './entities/gmo-pepabo.json' with { type: 'json' };
-import record99 from './entities/gmo-research-ai.json' with { type: 'json' };
+import record15 from './entities/akuru-data-analytics-2026.json' with { type: 'json' };
+import record16 from './entities/ana-amadeus-reservations.json' with { type: 'json' };
+import record17 from './entities/ana-trading-egift.json' with { type: 'json' };
+import record18 from './entities/anrakutei-server-2026.json' with { type: 'json' };
+import record19 from './entities/applabo.json' with { type: 'json' };
+import record20 from './entities/applynow.json' with { type: 'json' };
+import record21 from './entities/arara-paydon-mail.json' with { type: 'json' };
+import record22 from './entities/arcadia.json' with { type: 'json' };
+import record23 from './entities/asahi-kasei-therapeutics.json' with { type: 'json' };
+import record24 from './entities/asahi.json' with { type: 'json' };
+import record25 from './entities/askul.json' with { type: 'json' };
+import record26 from './entities/astemo.json' with { type: 'json' };
+import record27 from './entities/atex.json' with { type: 'json' };
+import record28 from './entities/atlas-confit.json' with { type: 'json' };
+import record29 from './entities/attenir.json' with { type: 'json' };
+import record30 from './entities/bandai-logipal.json' with { type: 'json' };
+import record31 from './entities/bestco.json' with { type: 'json' };
+import record32 from './entities/biccamera.json' with { type: 'json' };
+import record33 from './entities/bilcom.json' with { type: 'json' };
+import record34 from './entities/bk-japan.json' with { type: 'json' };
+import record35 from './entities/bookoff-corporation.json' with { type: 'json' };
+import record36 from './entities/capcom.json' with { type: 'json' };
+import record37 from './entities/carry.json' with { type: 'json' };
+import record38 from './entities/casio.json' with { type: 'json' };
+import record39 from './entities/cbcloud.json' with { type: 'json' };
+import record40 from './entities/ceres.json' with { type: 'json' };
+import record41 from './entities/chariloto.json' with { type: 'json' };
+import record42 from './entities/charm.json' with { type: 'json' };
+import record43 from './entities/chatplus.json' with { type: 'json' };
+import record44 from './entities/chuden.json' with { type: 'json' };
+import record45 from './entities/citizen-watch.json' with { type: 'json' };
+import record46 from './entities/club-tourism-reservation.json' with { type: 'json' };
+import record47 from './entities/coconala.json' with { type: 'json' };
+import record48 from './entities/commune.json' with { type: 'json' };
+import record49 from './entities/consortium-osaka.json' with { type: 'json' };
+import record50 from './entities/core-concept-technologies.json' with { type: 'json' };
+import record51 from './entities/cosmos-hotel.json' with { type: 'json' };
+import record52 from './entities/cotta.json' with { type: 'json' };
+import record53 from './entities/credit-saison.json' with { type: 'json' };
+import record54 from './entities/cress-tech.json' with { type: 'json' };
+import record55 from './entities/ctc.json' with { type: 'json' };
+import record56 from './entities/cyber-security-cloud.json' with { type: 'json' };
+import record57 from './entities/cydas.json' with { type: 'json' };
+import record58 from './entities/dai-ichi-life-group.json' with { type: 'json' };
+import record59 from './entities/dai-ichi-life.json' with { type: 'json' };
+import record60 from './entities/daiichikosho.json' with { type: 'json' };
+import record61 from './entities/daiki-suisan.json' with { type: 'json' };
+import record62 from './entities/daiwa-institute-research.json' with { type: 'json' };
+import record63 from './entities/daiwa-securities.json' with { type: 'json' };
+import record64 from './entities/dennys-japan.json' with { type: 'json' };
+import record65 from './entities/dentsu-digital.json' with { type: 'json' };
+import record66 from './entities/dentsu-soken.json' with { type: 'json' };
+import record67 from './entities/dhc.json' with { type: 'json' };
+import record68 from './entities/digital-agency.json' with { type: 'json' };
+import record69 from './entities/digital-arts.json' with { type: 'json' };
+import record70 from './entities/dip.json' with { type: 'json' };
+import record71 from './entities/dirigio.json' with { type: 'json' };
+import record72 from './entities/doutor-coffee.json' with { type: 'json' };
+import record73 from './entities/dwango.json' with { type: 'json' };
+import record74 from './entities/enecom.json' with { type: 'json' };
+import record75 from './entities/ensapia-tokyo.json' with { type: 'json' };
+import record76 from './entities/epark-relax.json' with { type: 'json' };
+import record77 from './entities/eplus.json' with { type: 'json' };
+import record78 from './entities/estore.json' with { type: 'json' };
+import record79 from './entities/evergreen-marketing.json' with { type: 'json' };
+import record80 from './entities/fancl.json' with { type: 'json' };
+import record81 from './entities/fdma.json' with { type: 'json' };
+import record82 from './entities/felissimo.json' with { type: 'json' };
+import record83 from './entities/fines.json' with { type: 'json' };
+import record84 from './entities/flex-gallery.json' with { type: 'json' };
+import record85 from './entities/fuji-television.json' with { type: 'json' };
+import record86 from './entities/fujicco.json' with { type: 'json' };
+import record87 from './entities/fujikura.json' with { type: 'json' };
+import record88 from './entities/fujitsu.json' with { type: 'json' };
+import record89 from './entities/furuno-electric.json' with { type: 'json' };
+import record90 from './entities/furuno-systems.json' with { type: 'json' };
+import record91 from './entities/future-shop.json' with { type: 'json' };
+import record92 from './entities/gallery2.json' with { type: 'json' };
+import record93 from './entities/giftee.json' with { type: 'json' };
+import record94 from './entities/giken-business-server.json' with { type: 'json' };
+import record95 from './entities/ginpo-pack.json' with { type: 'json' };
+import record96 from './entities/glory.json' with { type: 'json' };
+import record97 from './entities/gmo-internet.json' with { type: 'json' };
+import record98 from './entities/gmo-payment-gateway.json' with { type: 'json' };
+import record99 from './entities/gmo-pepabo.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -117,89 +117,89 @@ export const ENTITIES_PART_1 = {
   "aioi-nissay-dowa": record12,
   "aiphone-australia": record13,
   "aizawa-am": record14,
-  "ana-amadeus-reservations": record15,
-  "ana-trading-egift": record16,
-  "anrakutei-server-2026": record17,
-  "applabo": record18,
-  "applynow": record19,
-  "arara-paydon-mail": record20,
-  "arcadia": record21,
-  "asahi-kasei-therapeutics": record22,
-  "asahi": record23,
-  "askul": record24,
-  "astemo": record25,
-  "atex": record26,
-  "atlas-confit": record27,
-  "attenir": record28,
-  "bandai-logipal": record29,
-  "bestco": record30,
-  "biccamera": record31,
-  "bilcom": record32,
-  "bk-japan": record33,
-  "bookoff-corporation": record34,
-  "capcom": record35,
-  "carry": record36,
-  "casio": record37,
-  "cbcloud": record38,
-  "ceres": record39,
-  "chariloto": record40,
-  "charm": record41,
-  "chatplus": record42,
-  "chuden": record43,
-  "citizen-watch": record44,
-  "club-tourism-reservation": record45,
-  "coconala": record46,
-  "commune": record47,
-  "consortium-osaka": record48,
-  "core-concept-technologies": record49,
-  "cosmos-hotel": record50,
-  "cotta": record51,
-  "credit-saison": record52,
-  "cress-tech": record53,
-  "ctc": record54,
-  "cyber-security-cloud": record55,
-  "cydas": record56,
-  "dai-ichi-life-group": record57,
-  "dai-ichi-life": record58,
-  "daiichikosho": record59,
-  "daiki-suisan": record60,
-  "daiwa-institute-research": record61,
-  "daiwa-securities": record62,
-  "dennys-japan": record63,
-  "dentsu-digital": record64,
-  "dentsu-soken": record65,
-  "dhc": record66,
-  "digital-agency": record67,
-  "digital-arts": record68,
-  "dip": record69,
-  "dirigio": record70,
-  "doutor-coffee": record71,
-  "dwango": record72,
-  "enecom": record73,
-  "ensapia-tokyo": record74,
-  "epark-relax": record75,
-  "eplus": record76,
-  "estore": record77,
-  "evergreen-marketing": record78,
-  "fancl": record79,
-  "fdma": record80,
-  "felissimo": record81,
-  "fines": record82,
-  "flex-gallery": record83,
-  "fuji-television": record84,
-  "fujicco": record85,
-  "fujikura": record86,
-  "fujitsu": record87,
-  "furuno-electric": record88,
-  "furuno-systems": record89,
-  "future-shop": record90,
-  "gallery2": record91,
-  "giftee": record92,
-  "giken-business-server": record93,
-  "ginpo-pack": record94,
-  "glory": record95,
-  "gmo-internet": record96,
-  "gmo-payment-gateway": record97,
-  "gmo-pepabo": record98,
-  "gmo-research-ai": record99,
+  "akuru-data-analytics-2026": record15,
+  "ana-amadeus-reservations": record16,
+  "ana-trading-egift": record17,
+  "anrakutei-server-2026": record18,
+  "applabo": record19,
+  "applynow": record20,
+  "arara-paydon-mail": record21,
+  "arcadia": record22,
+  "asahi-kasei-therapeutics": record23,
+  "asahi": record24,
+  "askul": record25,
+  "astemo": record26,
+  "atex": record27,
+  "atlas-confit": record28,
+  "attenir": record29,
+  "bandai-logipal": record30,
+  "bestco": record31,
+  "biccamera": record32,
+  "bilcom": record33,
+  "bk-japan": record34,
+  "bookoff-corporation": record35,
+  "capcom": record36,
+  "carry": record37,
+  "casio": record38,
+  "cbcloud": record39,
+  "ceres": record40,
+  "chariloto": record41,
+  "charm": record42,
+  "chatplus": record43,
+  "chuden": record44,
+  "citizen-watch": record45,
+  "club-tourism-reservation": record46,
+  "coconala": record47,
+  "commune": record48,
+  "consortium-osaka": record49,
+  "core-concept-technologies": record50,
+  "cosmos-hotel": record51,
+  "cotta": record52,
+  "credit-saison": record53,
+  "cress-tech": record54,
+  "ctc": record55,
+  "cyber-security-cloud": record56,
+  "cydas": record57,
+  "dai-ichi-life-group": record58,
+  "dai-ichi-life": record59,
+  "daiichikosho": record60,
+  "daiki-suisan": record61,
+  "daiwa-institute-research": record62,
+  "daiwa-securities": record63,
+  "dennys-japan": record64,
+  "dentsu-digital": record65,
+  "dentsu-soken": record66,
+  "dhc": record67,
+  "digital-agency": record68,
+  "digital-arts": record69,
+  "dip": record70,
+  "dirigio": record71,
+  "doutor-coffee": record72,
+  "dwango": record73,
+  "enecom": record74,
+  "ensapia-tokyo": record75,
+  "epark-relax": record76,
+  "eplus": record77,
+  "estore": record78,
+  "evergreen-marketing": record79,
+  "fancl": record80,
+  "fdma": record81,
+  "felissimo": record82,
+  "fines": record83,
+  "flex-gallery": record84,
+  "fuji-television": record85,
+  "fujicco": record86,
+  "fujikura": record87,
+  "fujitsu": record88,
+  "furuno-electric": record89,
+  "furuno-systems": record90,
+  "future-shop": record91,
+  "gallery2": record92,
+  "giftee": record93,
+  "giken-business-server": record94,
+  "ginpo-pack": record95,
+  "glory": record96,
+  "gmo-internet": record97,
+  "gmo-payment-gateway": record98,
+  "gmo-pepabo": record99,
 } as Record<string, EntityClassification>;

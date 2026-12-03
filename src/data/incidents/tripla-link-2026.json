@@ -1,0 +1,93 @@
+{
+  "id": "tripla-link-2026",
+  "company": "tripla株式会社（連結子会社の共同事案）",
+  "geography": "インドネシア・シンガポールの運営子会社／国内外の宿泊施設",
+  "title": "triplaの連結子会社が運営する予約連携サービスで予約情報が漏えい",
+  "announcementDate": "2026-12-03",
+  "updatedDate": "2026-12-03",
+  "statusAsOfDate": "2026-12-03",
+  "lastVerifiedDate": "2026-12-04",
+  "detectedDate": "2026-11-26",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "既存のログイン状態が不正利用されたとみられる。",
+    "status": "confirmed"
+  },
+  "summary": "連結子会社が運営するチャネルマネージャーで宿泊予約情報の一部が取得された。影響を受けたのは約2,000施設で、うち日本国内は38施設。",
+  "affectedData": [
+    "宿泊者名、メールアドレス・電話番号、予約番号、宿泊施設・宿泊日など。"
+  ],
+  "counts": [
+    {
+      "value": 2000,
+      "unit": "施設",
+      "status": "confirmed",
+      "label": "影響を受けた宿泊施設（宿泊者人数ではない）",
+      "approximate": true
+    },
+    {
+      "value": 38,
+      "unit": "施設",
+      "status": "confirmed",
+      "label": "上記のうち日本国内の施設",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "国内施設の予約情報にカード情報は含まれない。海外分の一部に末尾4桁等を含むが、全桁・セキュリティコードは含まれない。",
+    "決済システムへのアクセスや予約情報の改ざんは公表時点で未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://tdnet-pdf.kabutan.jp/20261203/140120261203591509.pdf",
+      "title": "tripla：連結子会社のチャネルマネージャーに関する適時開示（写し）",
+      "publishedDate": "2026-12-03"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-21",
+      "label": "公表された不正アクセス時期の起点",
+      "kind": "occurrence",
+      "summary": "調査によりこの日以降にアクセスがあったと判明。",
+      "sourceUrl": "https://tdnet-pdf.kabutan.jp/20261203/140120261203591509.pdf"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "検知・封じ込め",
+      "kind": "update",
+      "summary": "利用されたアカウントを停止し、システム上の不備を修正。",
+      "sourceUrl": "https://tdnet-pdf.kabutan.jp/20261203/140120261203591509.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "予約情報の漏えいと施設数を公表",
+      "kind": "disclosure",
+      "summary": "約2,000施設が影響を受け、日本国内38施設はその内数。",
+      "sourceUrl": "https://tdnet-pdf.kabutan.jp/20261203/140120261203591509.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月21日以降",
+      "note": "適時開示の調査結果。終了日は特定しない。",
+      "sourceUrl": "https://tdnet-pdf.kabutan.jp/20261203/140120261203591509.pdf",
+      "reviewedDate": "2026-12-04",
+      "startDate": "2026-11-21"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "11月26日は不正アクセスの発覚。漏えいを最初に確認した日とは区別。",
+      "sourceUrl": "https://tdnet-pdf.kabutan.jp/20261203/140120261203591509.pdf",
+      "reviewedDate": "2026-12-04"
+    }
+  },
+  "occurredDate": "2026-11-21",
+  "occurredDateLabel": "11月21日以降（調査で確認）"
+}

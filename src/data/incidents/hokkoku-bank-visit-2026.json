@@ -1,0 +1,88 @@
+{
+  "id": "hokkoku-bank-visit-2026",
+  "company": "株式会社北國銀行",
+  "geography": "日本",
+  "title": "北國銀行の来店予約システムで延べ10,368名分の情報漏えい",
+  "announcementDate": "2026-12-03",
+  "updatedDate": "2026-12-03",
+  "statusAsOfDate": "2026-12-03",
+  "lastVerifiedDate": "2026-12-04",
+  "detectedDate": "2026-12-02",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（初期侵入経路は不明）",
+    "status": "unknown"
+  },
+  "summary": "来店予約システムへの不正アクセス後、登録情報の漏えいを確認。対象は指定期間を来店日とした予約者で、来店予約システムは停止。",
+  "affectedData": [
+    "氏名・住所・電話番号・メールアドレス、来店予約日時、手続き内容。口座番号は登録されていた場合のみ。"
+  ],
+  "counts": [
+    {
+      "value": 10368,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "漏えい対象の来店予約者（延べ、重複除外の記載なし）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "対象の来店日は2026年10月21日～2027年2月28日。攻撃時期とは異なる。",
+    "公表時点で二次被害は未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf",
+      "title": "北國銀行：来店予約システムに関する公表",
+      "publishedDate": "2026-12-03"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "label": "不審なアクセスが始まった時期",
+      "kind": "occurrence",
+      "summary": "12月1日夜から2日朝にかけてのアクセスを調査で確認。",
+      "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "異常を検知し予約システムを停止",
+      "kind": "update",
+      "summary": "通常と異なる予約状況を確認して調査を開始。14時50分からシステムを停止。",
+      "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "漏えいを公表",
+      "kind": "disclosure",
+      "summary": "対象は延べ10,368名。",
+      "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年12月1日夜～12月2日朝",
+      "note": "公表資料の調査結果。",
+      "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf",
+      "reviewedDate": "2026-12-04",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-02"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "12月2日に漏えいのおそれを認識したが、確定日は記載されていない。",
+      "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf",
+      "reviewedDate": "2026-12-04"
+    }
+  },
+  "occurredDate": "2026-12-01",
+  "occurredDateLabel": "12月1日夜～12月2日朝（調査で確認）"
+}

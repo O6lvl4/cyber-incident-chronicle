@@ -2,14 +2,14 @@
   "id": "mizuno-biz-manager-2026",
   "company": "ミズノ／ミズノスポーツサービス",
   "geography": "日本",
-  "title": "施設運営管理BIZ MANAGERから2施設の個人登録情報が流出",
+  "title": "施設運営管理BIZ MANAGERの漏えい・可能性は80施設、約5万5千件",
   "announcementDate": "2026-11-27",
   "announcementDateLabel": "収録した公式公表日",
   "occurredDate": "2026-11-25",
   "occurredDateLabel": "11月25日に不正アクセスを確認（初期侵入日不明）",
-  "updatedDate": "2026-11-27",
-  "statusAsOfDate": "2026-11-27",
-  "lastVerifiedDate": "2026-11-30",
+  "updatedDate": "2026-12-03",
+  "statusAsOfDate": "2026-12-03",
+  "lastVerifiedDate": "2026-12-04",
   "impactTypes": [
     "leak",
     "unauthorizedAccess"
@@ -19,7 +19,7 @@
     "label": "管理画面への不正ログインと会員情報の閲覧・持ち出し。最初の侵入経路は未公表。",
     "status": "confirmed"
   },
-  "summary": "施設運営で利用するBIZ MANAGERで11月25日に不正アクセスと会員情報の持ち出しが確認された。施設発表で日環アリーナ栃木と沼津市総合体育館の個人登録情報が対象。",
+  "summary": "施設運営管理システムへの不正アクセス。第二報の対象は80施設・約5万5千件で、漏えい確認と可能性を含む。",
   "affectedData": [
     "氏名、生年月日、住所、電話番号、メールアドレス",
     "保護者・学校、施設利用履歴、料金・契約に関する情報など"
@@ -38,12 +38,40 @@
       "status": "confirmed",
       "label": "沼津市総合体育館：市公表の個人登録件数",
       "approximate": false
+    },
+    {
+      "value": 55000,
+      "unit": "件",
+      "status": "possible",
+      "label": "第二報：漏えい確認・可能性を含む80施設の対象全体",
+      "approximate": true
+    },
+    {
+      "value": 2730,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "沼津：第二報で新たに閲覧を確認（団体1,817件・個人913件）",
+      "approximate": false
+    },
+    {
+      "value": 24,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "淡路佐野：兵庫県発表の当該教室の対象件数",
+      "approximate": false
+    },
+    {
+      "value": 65,
+      "unit": "件",
+      "status": "possible",
+      "label": "府中：確認・可能性を含む施設別対象件数",
+      "approximate": false
     }
   ],
   "caveats": [
     "登録状況で項目は異なる。カード番号・セキュリティコード等は対象外。",
-    "沼津市の団体登録情報は漏えい未確認。個人登録件数を新たな名寄せ済み人数として合算しない。",
-    "原因と全体の対象範囲は調査中。11月27日時点で施設は会員情報改ざんの形跡は未確認と公表。"
+    "原因と全体の対象範囲は調査中。11月27日時点で施設は会員情報改ざんの形跡は未確認と公表。",
+    "全体と施設別の件数は合算しない。沼津の新たな閲覧2,730件に団体1,817件・個人913件を含む。"
   ],
   "sources": [
     {
@@ -53,13 +81,23 @@
     },
     {
       "url": "https://city.numazu-sougoutaiikukan.jp/news/page/61449",
-      "title": "香陵アリーナ：BIZ MANAGERへの不正アクセス",
-      "publishedDate": "2026-11-27"
+      "title": "香陵アリーナ：BIZ MANAGERへの不正アクセス（第二報）",
+      "publishedDate": "2026-12-02"
     },
     {
       "url": "https://www.city.numazu.shizuoka.jp/kurashi/sports/sports/topics/1127/index.htm",
       "title": "沼津市：総合体育館の個人情報漏えい",
       "publishedDate": "2026-11-27"
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/ks24/press/20261203.html",
+      "title": "兵庫県：県立淡路佐野運動公園の対象範囲と第二報の概要",
+      "publishedDate": "2026-12-03"
+    },
+    {
+      "url": "https://fuchu.shogaigakushu.jp/index.php/news/page/61554",
+      "title": "府中市生涯学習センター：対象範囲",
+      "publishedDate": "2026-12-03"
     }
   ],
   "timeline": [
@@ -76,6 +114,20 @@
       "kind": "disclosure",
       "summary": "施設ごとの対象範囲と個別連絡方針を公表。",
       "sourceUrl": "https://www.gsz-eastarea.com/news/574"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "第二報で対象を拡大",
+      "kind": "update",
+      "summary": "80施設・約5万5千件は確認済みと可能性の混合。沼津では別途2,730件の閲覧を新たに確認。",
+      "sourceUrl": "https://city.numazu-sougoutaiikukan.jp/news/page/61449"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "施設別の対象範囲を公表",
+      "kind": "update",
+      "summary": "淡路佐野24件、府中65件を各施設の対象範囲として公表。",
+      "sourceUrl": "https://web.pref.hyogo.lg.jp/ks24/press/20261203.html"
     }
   ],
   "eventDates": {

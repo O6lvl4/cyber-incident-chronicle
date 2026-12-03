@@ -1,0 +1,98 @@
+{
+  "id": "gdo-account-nov-2026",
+  "occurredDate": "2026-11-03",
+  "company": "株式会社ゴルフダイジェスト・オンライン",
+  "geography": "日本",
+  "title": "ゴルフダイジェスト・オンラインの会員情報、不正閲覧の対象が1,025件に",
+  "announcementDate": "2026-11-25",
+  "updatedDate": "2026-12-03",
+  "statusAsOfDate": "2026-12-03",
+  "lastVerifiedDate": "2026-12-04",
+  "detectedDate": "2026-11-21",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "会員システムの脆弱性の悪用を第二報で確認。",
+    "status": "confirmed"
+  },
+  "summary": "会員サービスで不正ログインと登録情報の閲覧を確認。続報で24件が追加され、対象は1,025件。初報の手法の見解は、自社会員システムの脆弱性を悪用したとの調査結果に訂正された。",
+  "affectedData": [
+    "メールアドレス・会員ID、氏名・住所等の登録情報。一部会員で決済画面に表示されるカード情報の一部。"
+  ],
+  "counts": [
+    {
+      "value": 1025,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "第二報時点の対象件数（初報の1,001件を含む）",
+      "approximate": false
+    },
+    {
+      "value": 24,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "うち第二報で新たに閲覧を確認",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "カードの全番号・セキュリティコードは閲覧されていないと公表。",
+    "10月公表の自社システム事案や11月17日公表のKARTE事案と集約しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://company.golfdigest.co.jp/brand/news/2026112501.html",
+      "title": "GDO：不正ログインによる顧客情報流出（初報）",
+      "publishedDate": "2026-11-25"
+    },
+    {
+      "url": "https://company.golfdigest.co.jp/brand/news/2026120301.html",
+      "title": "GDO：不正ログインによる顧客情報流出（第二報）",
+      "publishedDate": "2026-12-03"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-21",
+      "label": "不正ログインの確認",
+      "kind": "update",
+      "summary": "初報は11月21日分を記載。",
+      "sourceUrl": "https://company.golfdigest.co.jp/brand/news/2026112501.html"
+    },
+    {
+      "date": "2026-11-25",
+      "label": "閲覧された可能性がある対象1,001件を公表",
+      "kind": "disclosure",
+      "summary": "初報の対象件数。攻撃手法の当初の見解は第二報で訂正。",
+      "sourceUrl": "https://company.golfdigest.co.jp/brand/news/2026112501.html"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "対象件数と原因を更新",
+      "kind": "update",
+      "summary": "11月3・4日にも不正ログイン。新たに24件の閲覧を確認。12月2日に修正済み。",
+      "sourceUrl": "https://company.golfdigest.co.jp/brand/news/2026120301.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月3日・4日・21日",
+      "note": "個別の日に確認された不正ログインであり、連続期間ではない。",
+      "sourceUrl": "https://company.golfdigest.co.jp/brand/news/2026120301.html",
+      "reviewedDate": "2026-12-04",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-21"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "11月21日は不正ログイン確認日であり、すべての閲覧を初めて確認した日ではない。",
+      "sourceUrl": "https://company.golfdigest.co.jp/brand/news/2026112501.html",
+      "reviewedDate": "2026-12-04"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "open-cloud-bizrobo-2026",
+  "occurredDate": "2026-11-12",
+  "company": "オープン株式会社",
+  "geography": "日本",
+  "title": "オープンのクラウド環境から延べ8,868件の情報が流出",
+  "announcementDate": "2026-11-18",
+  "updatedDate": "2026-12-03",
+  "statusAsOfDate": "2026-12-03",
+  "lastVerifiedDate": "2026-12-04",
+  "detectedDate": "2026-11-16",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（初期侵入経路は不明）",
+    "status": "unknown"
+  },
+  "summary": "クラウド環境への不正アクセス後、認証情報や会員情報などが外部へ送信された。第二報の延べ8,868件はサービス間の重複を含む。",
+  "affectedData": [
+    "ログインID・ハッシュ化済みパスワード、会員の連絡先、診断の回答・評価結果、操作ログなど。"
+  ],
+  "counts": [
+    {
+      "value": 8868,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "第二報の顧客・法人情報（延べ、重複あり）",
+      "approximate": false
+    },
+    {
+      "value": 1050,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "内訳：BizRobo! miniの認証情報",
+      "approximate": false
+    },
+    {
+      "value": 3306,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "内訳：ROBOT-HUBの会員情報",
+      "approximate": false
+    },
+    {
+      "value": 2818,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "内訳：DX Passのユーザー情報",
+      "approximate": false
+    },
+    {
+      "value": 148,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "内訳：DX Passの管理者情報",
+      "approximate": false
+    },
+    {
+      "value": 1546,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "内訳：その他ユーザー情報",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "延べ件数であり人数の合計ではない。公表時点で二次被害は未確認。",
+    "ROBOT-HUBとDX Passは第二報時点で停止。"
+  ],
+  "sources": [
+    {
+      "url": "https://open.co.jp/blog/202611181500/",
+      "title": "オープン：クラウド環境への不正アクセス（初報）",
+      "publishedDate": "2026-11-18"
+    },
+    {
+      "url": "https://open.co.jp/blog/202612031500/",
+      "title": "オープン：クラウド環境への不正アクセス（第二報）",
+      "publishedDate": "2026-12-03"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-12",
+      "label": "不正アクセスと外部送信があった期間の起点",
+      "kind": "occurrence",
+      "summary": "初報と第二報の調査結果による。外部送信は11月14日まで。",
+      "sourceUrl": "https://open.co.jp/blog/202612031500/"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "担当者が警告を確認して調査",
+      "kind": "update",
+      "summary": "会社担当者がセキュリティアラートを確認。",
+      "sourceUrl": "https://open.co.jp/blog/202611181500/"
+    },
+    {
+      "date": "2026-11-18",
+      "label": "初報を公表",
+      "kind": "disclosure",
+      "summary": "BizRobo! miniの認証情報への不正アクセスを確認。",
+      "sourceUrl": "https://open.co.jp/blog/202611181500/"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "外部流出の内訳を公表",
+      "kind": "update",
+      "summary": "複数サービスの情報の流出が確認された。",
+      "sourceUrl": "https://open.co.jp/blog/202612031500/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月12日～14日（外部送信）",
+      "note": "外部送信の時期。初期侵入から封じ込めまでの全期間とは限らない。",
+      "sourceUrl": "https://open.co.jp/blog/202612031500/",
+      "reviewedDate": "2026-12-04",
+      "startDate": "2026-11-12",
+      "endDate": "2026-11-14"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "調査で外部送信を確認した日は公表されていない。",
+      "sourceUrl": "https://open.co.jp/blog/202612031500/",
+      "reviewedDate": "2026-12-04"
+    }
+  }
+}

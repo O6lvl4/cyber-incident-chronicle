@@ -1,0 +1,90 @@
+{
+  "id": "ntt-data-kyoto-ldpf-2026",
+  "occurredDate": null,
+  "company": "株式会社NTTデータ／株式会社京都銀行",
+  "geography": "日本",
+  "title": "NTTデータのローン申込システムで京都銀行の顧客情報が漏えい",
+  "announcementDate": "2026-12-02",
+  "updatedDate": "2026-12-02",
+  "statusAsOfDate": "2026-12-02",
+  "lastVerifiedDate": "2026-12-04",
+  "detectedDate": "2026-11-30",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（初期侵入経路は不明）",
+    "status": "unknown"
+  },
+  "summary": "京都銀行の個人ローン申込サイトから申込内容などが漏えい。安全確認のため他の利用金融機関でもサービスを停止した。",
+  "affectedData": [
+    "氏名、住所、電話番号、ローン申込内容など。別区分で本人確認書類の画像。"
+  ],
+  "counts": [
+    {
+      "value": 10638,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "京都銀行：申込内容等の対象",
+      "approximate": false
+    },
+    {
+      "value": 26,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "京都銀行：本人確認書類画像の対象",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "2区分の重複は公表されていないため合算しない。",
+    "提供元によれば、他の利用金融機関での漏えいは公表時点で確認されていない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nttdata.com/global/ja/news/release/2026/120200/",
+      "title": "NTTデータ：ローンデジタルプラットフォームにおける個人情報漏えい",
+      "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf",
+      "title": "京都銀行：外部システムへの不正アクセスによる情報漏えい",
+      "publishedDate": "2026-12-02"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "label": "不審なアクセスを検知して停止",
+      "kind": "update",
+      "summary": "提供元が京都銀行向けサイトで検知しアクセスを遮断。",
+      "sourceUrl": "https://www.nttdata.com/global/ja/news/release/2026/120200/"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "漏えいと対象範囲を公表",
+      "kind": "disclosure",
+      "summary": "申込内容等10,638名分と画像26名分を区別。",
+      "sourceUrl": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "11月30日は検知日で、不正アクセス開始日は公表されていない。",
+      "sourceUrl": "https://www.nttdata.com/global/ja/news/release/2026/120200/",
+      "reviewedDate": "2026-12-04"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "調査で漏えいが判明した日付の個別記載なし。",
+      "sourceUrl": "https://www.nttdata.com/global/ja/news/release/2026/120200/",
+      "reviewedDate": "2026-12-04"
+    }
+  }
+}
