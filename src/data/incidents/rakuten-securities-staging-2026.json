@@ -1,0 +1,131 @@
+{
+  "id": "rakuten-securities-staging-2026",
+  "company": "楽天証券株式会社",
+  "geography": "日本",
+  "title": "楽天証券の検証環境で顧客情報の漏えいを確認",
+  "announcementDate": "2026-11-17",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
+  "occurredDate": "2026-10-27",
+  "occurredDateLabel": "2026-10-27（不正アクセス開始）",
+  "detectedDate": "2026-11-16",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "検証環境への不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "11月17日に漏えいのおそれを公表し、24日に外部持ち出しの確認範囲を発表。12月4日に、検証環境で使用したマスキングされていない顧客データの漏えい経緯と対策を公表した。",
+  "affectedData": [
+    "顧客コード・ログインIDのほか、一部範囲で氏名・連絡先・口座・申告情報など。"
+  ],
+  "counts": [
+    {
+      "value": 4410000,
+      "unit": "件",
+      "label": "個人情報を含む範囲。重複の可能性あり。",
+      "status": "confirmed",
+      "approximate": true
+    },
+    {
+      "value": 3220000,
+      "unit": "口座",
+      "label": "約441万件のうち口座保有者",
+      "status": "confirmed",
+      "approximate": true
+    },
+    {
+      "value": 1190000,
+      "unit": "件",
+      "label": "約441万件のうち口座未開設者",
+      "status": "confirmed",
+      "approximate": true
+    },
+    {
+      "value": 11980000,
+      "unit": "口座",
+      "label": "顧客コード・ログインIDに限る範囲。別集計。",
+      "status": "confirmed",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "件数、口座数、人数を同一視せず合算しない。ログインIDは楽天IDとは別。",
+    "第3報の時点でログインパスワードと取引暗証番号の漏えい、顧客口座の不正アクセス・取引、本番基幹DBの侵入・持ち出しは未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html",
+      "title": "楽天証券：情報漏えい初報",
+      "publishedDate": "2026-11-17"
+    },
+    {
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html",
+      "title": "楽天証券：情報漏えい第2報",
+      "publishedDate": "2026-11-24"
+    },
+    {
+      "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "title": "楽天証券：情報漏えい第3報",
+      "publishedDate": "2026-12-04"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-27",
+      "label": "不正アクセスが始まったと事後確認",
+      "summary": "第3報で公表された検証環境へのアクセス開始日。",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "不正アクセスを検知",
+      "summary": "検証環境へのアクセスを遮断。",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "kind": "update"
+    },
+    {
+      "date": "2026-11-17",
+      "label": "初報",
+      "summary": "顧客情報の漏えいのおそれを公表。",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html",
+      "kind": "disclosure"
+    },
+    {
+      "date": "2026-11-24",
+      "label": "第2報",
+      "summary": "漏えいの確認と対象範囲を公表。",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "第3報",
+      "summary": "検証環境の管理不備、漏えい経緯と再発防止対応を発表。",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "kind": "update"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-10-27",
+      "startDate": "2026-10-27",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "reviewedDate": "2026-12-05",
+      "note": "第3報で示された不正アクセスの開始日。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html",
+      "reviewedDate": "2026-12-05",
+      "note": "漏えい判明の公表日は11月24日。内部の初確認日は公表されていない。"
+    }
+  }
+}

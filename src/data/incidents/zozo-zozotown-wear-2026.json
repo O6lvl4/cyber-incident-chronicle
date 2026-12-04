@@ -7,9 +7,9 @@
   "announcementDateLabel": "収録した公式公表日",
   "occurredDate": null,
   "occurredDateLabel": "侵入開始日未公表（10月21日に異常検知）",
-  "updatedDate": "2026-11-27",
-  "statusAsOfDate": "2026-11-27",
-  "lastVerifiedDate": "2026-11-30",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
   "impactTypes": [
     "leak",
     "unauthorizedAccess"
@@ -19,12 +19,13 @@
     "label": "ZOZOTOWNの開発環境で脆弱性の悪用を確認。WEARの侵入経路の詳細は未公表。",
     "status": "confirmed"
   },
-  "summary": "10月21日に監視システムが異常を検知。ZOZOTOWN本番の自社データベースで1人の漏えいを確認し、本番画像領域・開発環境とWEARの検証環境は別々の漏えいのおそれとして11月27日に公表した。",
+  "summary": "10月21日の検知を起点とする事案の第2報。顧客1人に加え、ZOZOTOWN開発環境で取引先3,324社の情報漏えいを確認。取引先担当者と従業員の別範囲でも漏えいのおそれを公表した。",
   "affectedData": [
     "確定した1人：ログイン名、メールアドレス、郵便番号、電話番号、登録年",
     "本番画像領域：ギフトメッセージカード添付画像のみ",
     "開発環境：注文・ポイントその他の会員情報。氏名や連絡先をマスク済み",
-    "WEAR検証環境：プロフィール、投稿、設定、ランキング情報、内部会員IDなど"
+    "WEAR検証環境：プロフィール、投稿、設定、ランキング情報、内部会員IDなど",
+    "取引先の会社情報、取引条件、内数の振込先情報。取引先担当者名と従業員の氏名・社員番号は可能性範囲。"
   ],
   "counts": [
     {
@@ -54,18 +55,51 @@
       "status": "possible",
       "label": "WEAR検証環境の最大",
       "approximate": false
+    },
+    {
+      "value": 3324,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "開発環境に複製された取引先情報",
+      "approximate": false
+    },
+    {
+      "value": 1506,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "3,324社のうち支払先口座情報も対象",
+      "approximate": false
+    },
+    {
+      "value": 28000,
+      "unit": "人",
+      "status": "possible",
+      "label": "取引先の管理画面利用者名の最大概数",
+      "approximate": true
+    },
+    {
+      "value": 38000,
+      "unit": "人",
+      "status": "possible",
+      "label": "従業員・一部の派遣・委託等の氏名・社員番号の最大概数",
+      "approximate": true
     }
   ],
   "caveats": [
     "画像領域の最大45.6万人は概数。登録情報・画像の撮影情報・メッセージ本文を含まない。",
-    "対象区分を合算せず、確認済みの1人と漏えいのおそれを区別する。",
-    "カード情報・口座情報・パスワードは対象外。公表時点で二次被害は未確認。"
+    "環境と対象区分を合算せず、確認済みとおそれ、会社数・人数・内数を区別する。",
+    "顧客のクレジットカードやパスワードは対象外。第2報で開発環境の取引先の一部について振込口座情報の漏えいを確認した。"
   ],
   "sources": [
     {
       "url": "https://corp.zozo.com/information/20261127-029115/",
       "title": "ZOZO：不正アクセスと情報漏えいの公表",
       "publishedDate": "2026-11-27"
+    },
+    {
+      "url": "https://corp.zozo.com/information/20261204-742162/",
+      "title": "ZOZO：不正アクセスと情報漏えい第2報",
+      "publishedDate": "2026-12-04"
     }
   ],
   "timeline": [
@@ -82,6 +116,13 @@
       "kind": "disclosure",
       "summary": "本番データベースの確認済み範囲と、別環境の可能性範囲を区別。",
       "sourceUrl": "https://corp.zozo.com/information/20261127-029115/"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "続報を公表",
+      "kind": "update",
+      "summary": "取引先3,324社の漏えいを確認。うち1,506社の振込口座情報も該当。取引先担当者・従業員の可能性範囲も公表。",
+      "sourceUrl": "https://corp.zozo.com/information/20261204-742162/"
     }
   ],
   "eventDates": {

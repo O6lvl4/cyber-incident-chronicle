@@ -1,0 +1,100 @@
+{
+  "id": "bears-core-system-2026",
+  "company": "株式会社ベアーズ",
+  "geography": "日本",
+  "title": "基幹システムへの不正アクセスで顧客・従業員情報が漏えい",
+  "announcementDate": "2026-12-04",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
+  "occurredDate": "2026-12-01",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "12月1日に顧客・従業員情報が不正取得され、2日に異常を検知。3日に漏えいを確認し、4日に対象者183,886人と発表した。",
+  "affectedData": [
+    "氏名、連絡先、生年月日、口座・鍵の管理情報、スタッフ向けログイン情報。該当項目は対象者ごとに異なる。"
+  ],
+  "counts": [
+    {
+      "value": 183886,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "対象者の公表総数",
+      "approximate": false
+    },
+    {
+      "value": 97572,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "総数のうち顧客",
+      "approximate": false
+    },
+    {
+      "value": 86314,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "総数のうち従業員",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "クレジットカード情報は保有しておらず漏えいなし。原因と再発防止措置は調査・検討中。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.happy-bears.com/news/detail36041/",
+      "title": "ベアーズ：基幹システムへの不正アクセスと個人情報漏えい",
+      "publishedDate": "2026-12-04"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "label": "異常検知と遮断",
+      "kind": "update",
+      "summary": "アクセス経路の遮断と認証情報の変更を実施。",
+      "sourceUrl": "https://www.happy-bears.com/news/detail36041/"
+    },
+    {
+      "date": "2026-12-03",
+      "label": "漏えいを確認",
+      "kind": "update",
+      "summary": "顧客・従業員情報が不正に取得されたことが判明。",
+      "sourceUrl": "https://www.happy-bears.com/news/detail36041/"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月1日に顧客・従業員情報が不正取得され、2日に異常を検知。3日に漏えいを確認し、4日に対象者183,886人と発表した。",
+      "sourceUrl": "https://www.happy-bears.com/news/detail36041/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-01",
+      "sourceUrl": "https://www.happy-bears.com/news/detail36041/",
+      "reviewedDate": "2026-12-05",
+      "note": "公表された不正取得日。",
+      "startDate": "2026-12-01"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-03",
+      "sourceUrl": "https://www.happy-bears.com/news/detail36041/",
+      "reviewedDate": "2026-12-05",
+      "note": "公表資料で述べた確認日。",
+      "startDate": "2026-12-03"
+    }
+  },
+  "detectedDate": "2026-12-02",
+  "occurredDateLabel": "2026-12-01"
+}

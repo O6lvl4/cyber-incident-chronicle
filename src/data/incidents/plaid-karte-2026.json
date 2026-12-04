@@ -7,9 +7,9 @@
   "announcementDateLabel": "収録した公式公表日",
   "occurredDate": "2026-11-13",
   "occurredDateLabel": "11月13日未明に不正アクセス",
-  "updatedDate": "2026-12-01",
-  "statusAsOfDate": "2026-12-01",
-  "lastVerifiedDate": "2026-12-02",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
   "impactTypes": [
     "leak",
     "outage",
@@ -24,7 +24,8 @@
   "affectedData": [
     "KARTE連携データ、エンドユーザーの解析データ、外部サービス連携用の認証情報",
     "エンドユーザーの一時キャッシュ（個別に流出の有無を判別できない）",
-    "プレイド自身が保有していた登録メールアドレス（Wicleを含む）と営業・利用支援で取得した連絡先"
+    "プレイド自身が保有していた登録メールアドレス（Wicleを含む）と営業・利用支援で取得した連絡先",
+    "タイミー経由の一部求人事業者担当者の氏名の一部、連絡先、顧客管理ID。"
   ],
   "counts": [
     {"value": 570, "unit": "社", "status": "confirmed", "label": "KARTEへ連携したデータの分類対象", "approximate": false},
@@ -41,7 +42,9 @@
     {"value": 22484, "unit": "件", "status": "confirmed", "approximate": false, "label": "マネーフォワードエックスの固有識別子（11月30日訂正）"},
     {"value": 60000, "unit": "件", "status": "confirmed", "label": "小林製薬の顧客番号・年齢（KARTEの利用企業別範囲）", "approximate": false},
     {"value": 52933, "unit": "ID", "status": "confirmed", "label": "ツムラのKARTE関連内部ID", "approximate": false},
-    {"value": 77, "unit": "件", "status": "possible", "label": "ツムラのクラウド上のメールアドレス・閲覧履歴等", "approximate": false}
+    {"value": 77, "unit": "件", "status": "possible", "label": "ツムラのクラウド上のメールアドレス・閲覧履歴等", "approximate": false},
+    {"value": 227129, "unit": "名", "status": "possible", "label": "タイミーが訂正した求人事業者担当者の最大人数", "approximate": false},
+    {"value": 228031, "unit": "件", "status": "confirmed", "label": "タイミー発表の顧客管理ID件数。ログインIDではなく、同一担当者に複数あり得る。", "approximate": false}
   ],
   "caveats": [
     "社数は分類間で重複があり、合算しない。分類対象社数は各社で扱う情報の種類や件数、漏えい対象の個人総数を示さない。",
@@ -54,7 +57,8 @@
     "TSIの約453万件は利用企業側の部分範囲で、重複の可能性があり人数ではない。HYBESを含む追加の可能性範囲は引き続き確認中。",
     "エス・エム・エスの3件数はサービス別の利用者側部分範囲。人数やKARTE全体として加算しない。同社3サービスは通常提供、KARTEは利用停止。",
     "11月30日の各社報告は利用企業別の部分範囲。内部管理番号・固有識別子の件数は人数ではなく、KARTE全体の数や既報の確定数へ加算しない。",
-    "同一告知のChatPlus分は別事案。利用者の重複があるため合算しない。"
+    "同一告知のChatPlus分は別事案。利用者の重複があるため合算しない。",
+    "タイミーの11月17日時点の最大226,662名は12月4日に訂正。メールアドレスは226,662件のまま。求職者・ログイン認証情報は含まない。"
   ],
   "sources": [
     {
@@ -131,6 +135,11 @@
       "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html",
       "title": "ツムラ：医療関係者向けサイト（KARTE分）",
       "publishedDate": "2026-12-01"
+    },
+    {
+      "url": "https://corp.timee.co.jp/news/detail-7442/",
+      "title": "タイミー：外部サービスKARTE経由の影響範囲を12月4日に訂正",
+      "publishedDate": "2026-12-04"
     }
   ],
   "timeline": [
@@ -224,6 +233,13 @@
       "kind": "update",
       "summary": "内部IDの漏えいを確認。接続情報が影響を受け、別に閲覧履歴等77件は取得された事実が未確認。",
       "sourceUrl": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "続報を公表",
+      "kind": "update",
+      "summary": "タイミーが対象になり得る求人事業者の担当者を最大227,129名に訂正。求職者の漏えいはないと説明。",
+      "sourceUrl": "https://corp.timee.co.jp/news/detail-7442/"
     }
   ],
   "eventDates": {
