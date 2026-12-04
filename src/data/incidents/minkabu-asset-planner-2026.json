@@ -1,0 +1,128 @@
+{
+  "id": "minkabu-asset-planner-2026",
+  "company": "株式会社ミンカブ・ジ・インフォノイド",
+  "geography": "日本",
+  "title": "みんかぶアセットプランナーで152,924会員の情報漏えい",
+  "announcementDate": "2026-11-27",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
+  "occurredDate": "2026-11-25",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "11月25日に不正な利用を確認。27日の初報後の照合で、アセットプランナーの152,924会員の情報漏えいが確認された。",
+  "affectedData": [
+    "メールアドレス等。部分範囲に金融機関名と連携用管理番号、資産額・評価損益等。"
+  ],
+  "counts": [
+    {
+      "value": 152924,
+      "unit": "会員",
+      "status": "confirmed",
+      "label": "重複を除いた全体。退会済みを含む。",
+      "approximate": false
+    },
+    {
+      "value": 152909,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "メールアドレス対象者の内数",
+      "approximate": false
+    },
+    {
+      "value": 48867,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "金融機関との連携用管理番号。口座番号ではない。",
+      "approximate": false
+    },
+    {
+      "value": 33853,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "連携用管理番号の対象会員",
+      "approximate": false
+    },
+    {
+      "value": 3912,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "資産額・評価損益等の対象会員",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "項目別人数は重複し合算できない。管理番号の約19,000件は初報時の概数で、第2報で訂正。",
+    "金融機関のログイン認証・口座番号は保有していない。グループの共通ID基盤の情報や個別保有銘柄・売買履歴の持ち出しは未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261127587952/140120261127587952.pdf",
+      "title": "ミンカブ・ジ・インフォノイド：メディアサービスへの不正アクセス初報",
+      "publishedDate": "2026-11-27"
+    },
+    {
+      "url": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261204592127/140120261204592127.pdf",
+      "title": "ミンカブ・ジ・インフォノイド：資産管理サービスの漏えい第2報",
+      "publishedDate": "2026-12-04"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "label": "不正な利用を確認",
+      "kind": "update",
+      "summary": "調査を開始。",
+      "sourceUrl": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261127587952/140120261127587952.pdf"
+    },
+    {
+      "date": "2026-11-26",
+      "label": "アセットプランナーの提供停止",
+      "kind": "update",
+      "summary": "接続の停止と追加の保全措置を実施。",
+      "sourceUrl": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261204592127/140120261204592127.pdf"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "関連サービスの個人情報が漏えいしたおそれを発表。",
+      "sourceUrl": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261127587952/140120261127587952.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "第2報で漏えい範囲を確定",
+      "kind": "update",
+      "summary": "重複除外後152,924会員。項目別の人数と管理番号を区別。",
+      "sourceUrl": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261204592127/140120261204592127.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-11-25〜2026-11-26",
+      "sourceUrl": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261204592127/140120261204592127.pdf",
+      "reviewedDate": "2026-12-05",
+      "note": "第2報で漏えい期間を確認。",
+      "startDate": "2026-11-25",
+      "endDate": "2026-11-26"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A20261127587952/140120261127587952.pdf",
+      "reviewedDate": "2026-12-05",
+      "note": "事実の初確認日は公表されていない。"
+    }
+  },
+  "detectedDate": "2026-11-25",
+  "occurredDateLabel": "2026-11-25〜2026-11-26"
+}

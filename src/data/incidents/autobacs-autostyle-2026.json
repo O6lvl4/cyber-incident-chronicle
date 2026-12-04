@@ -1,0 +1,100 @@
+{
+  "id": "autobacs-autostyle-2026",
+  "company": "株式会社オートバックスセブン",
+  "geography": "日本",
+  "title": "オートスタイルで情報漏えいのおそれと不正な通知メール送信",
+  "announcementDate": "2026-12-04",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
+  "occurredDate": "2026-11-28",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "11月28〜30日にECサイトへ不正アクセス。最大38,510名の情報が取得された可能性があり、システム通知メールの不正送信は確認済み。",
+  "affectedData": [
+    "会員の氏名・連絡先と、過去注文を含む配送先の氏名・住所・電話番号。"
+  ],
+  "counts": [
+    {
+      "value": 38510,
+      "unit": "名",
+      "status": "possible",
+      "label": "対象会員の最大人数",
+      "approximate": false
+    },
+    {
+      "value": 117170,
+      "unit": "件",
+      "status": "possible",
+      "label": "配送先情報の延べ件数。対象人数と合算しない。",
+      "approximate": false
+    },
+    {
+      "value": 32700,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "不正なシステム通知メールの送信先として公表された件数",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "FAQによると、カード・銀行口座・パスワードの漏えいなし。通知受信は退会処理やアカウント乗っ取りの成立を意味しない。",
+    "サイトは停止。再開時期は未定。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.autobacs.co.jp/ja/news/news-202612041000.html",
+      "title": "オートバックスセブン：オートスタイルの不正アクセス",
+      "publishedDate": "2026-12-04"
+    },
+    {
+      "url": "https://www.autobacs.co.jp/ja/faq2026.html",
+      "title": "オートバックスセブン：オートスタイルの公式FAQ（初報で案内されたFAQ）",
+      "publishedDate": "2026-12-04"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "label": "不正アクセスを検知",
+      "kind": "update",
+      "summary": "対象サーバーを外部から遮断。",
+      "sourceUrl": "https://www.autobacs.co.jp/ja/news/news-202612041000.html"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "11月28〜30日にECサイトへ不正アクセス。最大38,510名の情報が取得された可能性があり、システム通知メールの不正送信は確認済み。",
+      "sourceUrl": "https://www.autobacs.co.jp/ja/news/news-202612041000.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-11-28〜2026-11-30",
+      "sourceUrl": "https://www.autobacs.co.jp/ja/news/news-202612041000.html",
+      "reviewedDate": "2026-12-05",
+      "note": "公式公表の不正アクセス期間。",
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-30"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.autobacs.co.jp/ja/news/news-202612041000.html",
+      "reviewedDate": "2026-12-05",
+      "note": "事実の初確認日は公表されていない。"
+    }
+  },
+  "detectedDate": "2026-11-30",
+  "occurredDateLabel": "2026-11-28〜2026-11-30"
+}

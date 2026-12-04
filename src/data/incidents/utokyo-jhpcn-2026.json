@@ -1,0 +1,111 @@
+{
+  "id": "utokyo-jhpcn-2026",
+  "company": "国立大学法人東京大学",
+  "geography": "日本",
+  "title": "JHPCN課題管理サーバーから申込書が流出、他区分は可能性",
+  "announcementDate": "2026-12-04",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-05",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "設定不備と外部からの不正アクセスにより、2020年度課題申込書65件・470名分が流出。ほかの区分には漏えいのおそれがあり、重複を除く全対象範囲は2,001名分。",
+  "affectedData": [
+    "課題申込書、審査委員・参加登録者の氏名・所属・連絡先、研究計画等。一部利用者の初期認証情報も対象となる可能性。"
+  ],
+  "counts": [
+    {
+      "value": 470,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "2020年度課題申込書65件に記載された人数",
+      "approximate": false
+    },
+    {
+      "value": 1212,
+      "unit": "名",
+      "status": "possible",
+      "label": "2011〜2019年度課題申請者",
+      "approximate": false
+    },
+    {
+      "value": 12,
+      "unit": "名",
+      "status": "possible",
+      "label": "2012〜2020年度審査委員",
+      "approximate": false
+    },
+    {
+      "value": 307,
+      "unit": "名",
+      "status": "possible",
+      "label": "2013〜2019年度シンポジウム登録者",
+      "approximate": false
+    },
+    {
+      "value": 327,
+      "unit": "名",
+      "status": "possible",
+      "label": "可能性範囲の内数。初期認証情報。",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "2,001名は確認済みとおそれを合わせた重複除外後の全対象。全員の漏えい確認ではない。機微情報の漏えいは未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html",
+      "title": "東京大学：JHPCN課題管理サーバーの情報漏えい",
+      "publishedDate": "2026-12-04"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-12",
+      "label": "漏えいと可能性を確認",
+      "kind": "update",
+      "summary": "確認済みと漏えいのおそれのある区分を調査。",
+      "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html"
+    },
+    {
+      "date": "2026-11-20",
+      "label": "個人情報保護委員会へ報告",
+      "kind": "update",
+      "summary": "対象者への連絡も進めた。",
+      "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "設定不備と外部からの不正アクセスにより、2020年度課題申込書65件・470名分が流出。ほかの区分には漏えいのおそれがあり、重複を除く全対象範囲は2,001名分。",
+      "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html",
+      "reviewedDate": "2026-12-05",
+      "note": "サーバー上の不正アクセスの実施日は不明。"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-11-12",
+      "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0310_00075.html",
+      "reviewedDate": "2026-12-05",
+      "note": "公表資料で述べた確認日。",
+      "startDate": "2026-11-12"
+    }
+  }
+}
