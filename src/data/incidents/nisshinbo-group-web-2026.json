@@ -1,0 +1,86 @@
+{
+  "id": "nisshinbo-group-web-2026",
+  "company": "日清紡ホールディングス株式会社",
+  "geography": "日本",
+  "title": "グループ7社のWeb管理システムから個人情報漏えいの可能性",
+  "announcementDate": "2026-12-04",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-06",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "detectedDate": "2026-11-19",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "グループ共通のWeb管理システムの異常を11月19日に認識。12月4日に調査完了を報告し、問い合わせ情報4,807件と管理担当者99人の情報が漏えいした可能性を公表した。",
+  "affectedData": [
+    "問い合わせ：会社名、氏名、部署・役職、住所、連絡先、問い合わせ内容等。",
+    "管理担当者：会社名、氏名、部署・役職、メールアドレス、利用者識別ID。"
+  ],
+  "counts": [
+    {
+      "value": 4807,
+      "unit": "件",
+      "status": "possible",
+      "label": "問い合わせフォームデータ",
+      "approximate": false
+    },
+    {
+      "value": 99,
+      "unit": "人",
+      "status": "possible",
+      "label": "ホームページ管理担当者",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "問い合わせは2026年1月1日以降の入力が対象。実際に取得された範囲は特定できなかった。改ざんや他システムへの影響は確認されていない。",
+    "対象は日清紡ホールディングス、日清紡ブレーキ、日清紡メカトロニクス、日清紡ケミカル、日清紡テキスタイル、ニッシントーア・岩尾、日清紡精機広島。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nisshinbo.co.jp/pd/index.html",
+      "title": "日清紡ホールディングス株式会社：不正アクセスと影響範囲の公表",
+      "publishedDate": "2026-12-04"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-19",
+      "label": "異常を検知",
+      "kind": "update",
+      "summary": "公式公表に記された異常の検知日。",
+      "sourceUrl": "https://www.nisshinbo.co.jp/pd/index.html"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "グループ共通のWeb管理システムの異常を11月19日に認識。12月4日に調査完了を報告し、問い合わせ情報4,807件と管理担当者99人の情報が漏えいした可能性を公表した。",
+      "sourceUrl": "https://www.nisshinbo.co.jp/pd/index.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.nisshinbo.co.jp/pd/index.html",
+      "reviewedDate": "2026-12-06",
+      "note": "検知日と発生日は同一と断定しない。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.nisshinbo.co.jp/pd/index.html",
+      "reviewedDate": "2026-12-06",
+      "note": "個人情報の漏えいは可能性として公表。初確認日は確定しない。"
+    }
+  }
+}
