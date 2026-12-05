@@ -7,9 +7,9 @@
   "announcementDateLabel": "確認できた公式公表日",
   "occurredDate": null,
   "occurredDateLabel": "攻撃開始日未公表",
-  "updatedDate": "2026-12-02",
-  "statusAsOfDate": "2026-12-02",
-  "lastVerifiedDate": "2026-12-04",
+  "updatedDate": "2026-12-04",
+  "statusAsOfDate": "2026-12-04",
+  "lastVerifiedDate": "2026-12-06",
   "impactTypes": [
     "unauthorizedAccess",
     "leak",
@@ -17,10 +17,10 @@
   ],
   "disclosureStatus": "confirmed",
   "attackMethod": {
-    "label": "Webサーバーの脆弱性に加えシステム環境の問題が関係。管理画面への不正ログイン・出力機能悪用とサーバー間侵入を確認",
+    "label": "サーバーの脆弱性を悪用した不正アクセス",
     "status": "confirmed"
   },
-  "summary": "流出したおそれを含むメールアドレスは、区分間の重複を除き81,329,467件と公表。共用環境の件数を2,842,400件へ再訂正し、別クラウド環境3,249,492件を追加した。人数ではなく、対象企業は最大約380社（精査中）。全サービス停止を継続し、再開時期は未定。",
+  "summary": "12月4日公表の外部調査結果で、流出したメールアドレスは区分間の重複を除き82,035,384件、契約企業369社で確定した。件数は人数とは一致しない。旧環境の提供を終了し、新サービスは12月8日から順次提供予定。",
   "affectedData": [
     "メールアドレスと契約企業が登録した氏名・性別・生年月日・電話番号・会員番号・住所等（企業ごとに異なる）",
     "配信宛先等の記録",
@@ -28,31 +28,38 @@
   ],
   "counts": [
     {
-      "value": 81329467,
-      "label": "重複除外したメールアドレス総数。人数ではない",
-      "status": "possible",
+      "value": 82035384,
       "unit": "件",
+      "status": "confirmed",
+      "label": "区分間の重複を除いたメールアドレス総数。人数ではない",
       "approximate": false
     },
     {
-      "value": 78102937,
-      "label": "サービス経由の不正アクセスの区分。総数に加算しない",
-      "status": "possible",
+      "value": 78823475,
       "unit": "件",
+      "status": "confirmed",
+      "label": "環境Aの契約企業の専用環境。全体値と合算しない",
       "approximate": false
     },
     {
       "value": 2842400,
-      "label": "共用環境。旧3,386,187件を訂正。総数に加算しない",
-      "status": "possible",
       "unit": "件",
+      "status": "confirmed",
+      "label": "環境Aの共用環境。全体値と合算しない",
       "approximate": false
     },
     {
       "value": 3249492,
-      "label": "別クラウド環境。区分間重複があり総数に加算しない",
-      "status": "possible",
       "unit": "件",
+      "status": "confirmed",
+      "label": "環境B。全体値と合算しない",
+      "approximate": false
+    },
+    {
+      "value": 369,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "対象となる契約企業の確定数",
       "approximate": false
     },
     {
@@ -156,6 +163,11 @@
       "url": "https://www.sofmap.co.jp/media/2726",
       "title": "ビックカメラ・コジマ・ソフマップ：委託先事案の個別案内（第3報）",
       "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://www.arara.com/dcms_media/other/arara_20261204.pdf",
+      "title": "アララ：調査結果および再発防止策",
+      "publishedDate": "2026-12-04"
     }
   ],
   "timeline": [
@@ -242,6 +254,13 @@
       "kind": "update",
       "summary": "3社は12月3日から対象者に順次通知すると公表。",
       "sourceUrl": "https://www.sofmap.co.jp/media/2726"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "外部調査が完了し件数を確定",
+      "kind": "update",
+      "summary": "前報81,329,467件を82,035,384件に訂正。対象企業は最大約380社から369社で確定。起点はサーバーの脆弱性といい、新サービス提供は12月8日以降の予定。",
+      "sourceUrl": "https://www.arara.com/dcms_media/other/arara_20261204.pdf"
     }
   ],
   "eventDates": {
