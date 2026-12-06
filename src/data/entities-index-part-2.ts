@@ -90,16 +90,16 @@ import record86 from './entities/mazda.json' with { type: 'json' };
 import record87 from './entities/mbs.json' with { type: 'json' };
 import record88 from './entities/mcdonalds-japan.json' with { type: 'json' };
 import record89 from './entities/medley.json' with { type: 'json' };
-import record90 from './entities/mext.json' with { type: 'json' };
-import record91 from './entities/mhlw-tomoiku-2026.json' with { type: 'json' };
-import record92 from './entities/minkabu-asset-planner-2026.json' with { type: 'json' };
-import record93 from './entities/mitsubishi-home.json' with { type: 'json' };
-import record94 from './entities/mitsui-fudosan.json' with { type: 'json' };
-import record95 from './entities/mitsui-sumitomo-insurance.json' with { type: 'json' };
-import record96 from './entities/mitsuifudosan-commercial-management.json' with { type: 'json' };
-import record97 from './entities/mizuno-sports-service.json' with { type: 'json' };
-import record98 from './entities/mizuno.json' with { type: 'json' };
-import record99 from './entities/mk-system.json' with { type: 'json' };
+import record90 from './entities/meetsmore-own-service-2026.json' with { type: 'json' };
+import record91 from './entities/mext.json' with { type: 'json' };
+import record92 from './entities/mhlw-tomoiku-2026.json' with { type: 'json' };
+import record93 from './entities/minkabu-asset-planner-2026.json' with { type: 'json' };
+import record94 from './entities/mitsubishi-home.json' with { type: 'json' };
+import record95 from './entities/mitsui-fudosan.json' with { type: 'json' };
+import record96 from './entities/mitsui-sumitomo-insurance.json' with { type: 'json' };
+import record97 from './entities/mitsuifudosan-commercial-management.json' with { type: 'json' };
+import record98 from './entities/mizuno-sports-service.json' with { type: 'json' };
+import record99 from './entities/mizuno.json' with { type: 'json' };
 
 export const ENTITIES_PART_2 = {
   "ginpo-pack": record0,
@@ -192,14 +192,14 @@ export const ENTITIES_PART_2 = {
   "mbs": record87,
   "mcdonalds-japan": record88,
   "medley": record89,
-  "mext": record90,
-  "mhlw-tomoiku-2026": record91,
-  "minkabu-asset-planner-2026": record92,
-  "mitsubishi-home": record93,
-  "mitsui-fudosan": record94,
-  "mitsui-sumitomo-insurance": record95,
-  "mitsuifudosan-commercial-management": record96,
-  "mizuno-sports-service": record97,
-  "mizuno": record98,
-  "mk-system": record99,
+  "meetsmore-own-service-2026": record90,
+  "mext": record91,
+  "mhlw-tomoiku-2026": record92,
+  "minkabu-asset-planner-2026": record93,
+  "mitsubishi-home": record94,
+  "mitsui-fudosan": record95,
+  "mitsui-sumitomo-insurance": record96,
+  "mitsuifudosan-commercial-management": record97,
+  "mizuno-sports-service": record98,
+  "mizuno": record99,
 } as Record<string, EntityClassification>;

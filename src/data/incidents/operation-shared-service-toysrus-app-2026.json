@@ -1,0 +1,79 @@
+{
+  "id": "operation-shared-service-toysrus-app-2026",
+  "company": "株式会社オペレーションシェアードサービス",
+  "geography": "日本",
+  "title": "トイザらス・ベビーザらス公式アプリ関連システムに不正アクセス",
+  "announcementDate": "2026-12-02",
+  "updatedDate": "2026-12-02",
+  "statusAsOfDate": "2026-12-02",
+  "lastVerifiedDate": "2026-12-07",
+  "occurredDate": "2026-11-14",
+  "occurredDateLabel": "2026年11月14日〜15日未明",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "アプリ関連の認証情報悪用の可能性",
+    "status": "possible"
+  },
+  "summary": "公式アプリのポイント照会に使うサーバーの不正アクセスを公表。会員情報などの漏えいはおそれの段階で、件数未公表。アプリでのポイント照会を一時停止し、ECサイトでは照会できると案内した。",
+  "affectedData": [
+    "会員番号、連絡先、住所、生年月日、ポイント関連情報、子どもの氏名・生年月日・性別などが漏えいのおそれ。"
+  ],
+  "counts": [],
+  "caveats": [
+    "ログインパスワードとクレジットカード等の決済情報は対象外。",
+    "11月27日はログ解析の判断日。漏えいの有無は調査中で、確定日を推定しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf",
+      "title": "オペレーションシェアードサービス：公式アプリ関連の不正アクセス",
+      "publishedDate": "2026-12-02"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-14",
+      "label": "不審アクセス",
+      "kind": "occurrence",
+      "summary": "11月14日から15日未明にかけて不審なアクセス。",
+      "sourceUrl": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf"
+    },
+    {
+      "date": "2026-11-27",
+      "label": "ログ解析の結果を受け対応",
+      "kind": "update",
+      "summary": "外部からの攻撃の可能性が極めて高いと判断し、関係する通信を遮断。",
+      "sourceUrl": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "漏えいのおそれとポイント照会の代替手段を案内。",
+      "sourceUrl": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月14日〜15日未明",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "note": "公表された不審アクセスの期間。",
+      "sourceUrl": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf",
+      "reviewedDate": "2026-12-07"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "個人情報漏えいの有無は調査中。",
+      "sourceUrl": "https://www.toysrus.co.jp/on/demandware.static/-/Sites-ToysRUs_JP-Library/default/01-tru-jp/corporate/pressroom/pdf/news_261202_01.pdf",
+      "reviewedDate": "2026-12-07"
+    }
+  }
+}
