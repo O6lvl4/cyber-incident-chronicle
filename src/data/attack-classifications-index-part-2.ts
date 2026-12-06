@@ -86,20 +86,20 @@ import record82 from './attack-classifications/mazda-2026-03-19.json' with { typ
 import record83 from './attack-classifications/mbs-mbsflight-2026.json' with { type: 'json' };
 import record84 from './attack-classifications/mcdonalds-japan-app-2026.json' with { type: 'json' };
 import record85 from './attack-classifications/medley-atlink-2026.json' with { type: 'json' };
-import record86 from './attack-classifications/mext-procurement-2026.json' with { type: 'json' };
-import record87 from './attack-classifications/mhlw-tomoiku-2026.json' with { type: 'json' };
-import record88 from './attack-classifications/mimaru-asakusa-booking-2023.json' with { type: 'json' };
-import record89 from './attack-classifications/minkabu-asset-planner-2026.json' with { type: 'json' };
-import record90 from './attack-classifications/mitsubishi-home-2024.json' with { type: 'json' };
-import record91 from './attack-classifications/mitsui-fudosan-credentials-2026.json' with { type: 'json' };
-import record92 from './attack-classifications/mitsui-shopping-park-app-2026.json' with { type: 'json' };
-import record93 from './attack-classifications/mizuno-biz-manager-2026.json' with { type: 'json' };
-import record94 from './attack-classifications/mks-shalom-2023.json' with { type: 'json' };
-import record95 from './attack-classifications/mofa-external-network-2026.json' with { type: 'json' };
-import record96 from './attack-classifications/monex-account-opening-2026.json' with { type: 'json' };
-import record97 from './attack-classifications/moneyforward-2026-05-01.json' with { type: 'json' };
-import record98 from './attack-classifications/monogatari-web-forms-2026.json' with { type: 'json' };
-import record99 from './attack-classifications/monogatari-yakiniku-king-2026.json' with { type: 'json' };
+import record86 from './attack-classifications/meetsmore-own-service-2026.json' with { type: 'json' };
+import record87 from './attack-classifications/mext-procurement-2026.json' with { type: 'json' };
+import record88 from './attack-classifications/mhlw-tomoiku-2026.json' with { type: 'json' };
+import record89 from './attack-classifications/mimaru-asakusa-booking-2023.json' with { type: 'json' };
+import record90 from './attack-classifications/minkabu-asset-planner-2026.json' with { type: 'json' };
+import record91 from './attack-classifications/mitsubishi-home-2024.json' with { type: 'json' };
+import record92 from './attack-classifications/mitsui-fudosan-credentials-2026.json' with { type: 'json' };
+import record93 from './attack-classifications/mitsui-shopping-park-app-2026.json' with { type: 'json' };
+import record94 from './attack-classifications/mizuno-biz-manager-2026.json' with { type: 'json' };
+import record95 from './attack-classifications/mks-shalom-2023.json' with { type: 'json' };
+import record96 from './attack-classifications/mofa-external-network-2026.json' with { type: 'json' };
+import record97 from './attack-classifications/monex-account-opening-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/moneyforward-2026-05-01.json' with { type: 'json' };
+import record99 from './attack-classifications/monogatari-web-forms-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_2 = {
   "ginpo-pack-2023": record0,
@@ -188,18 +188,18 @@ export const ATTACKS_PART_2 = {
   "mbs-mbsflight-2026": record83,
   "mcdonalds-japan-app-2026": record84,
   "medley-atlink-2026": record85,
-  "mext-procurement-2026": record86,
-  "mhlw-tomoiku-2026": record87,
-  "mimaru-asakusa-booking-2023": record88,
-  "minkabu-asset-planner-2026": record89,
-  "mitsubishi-home-2024": record90,
-  "mitsui-fudosan-credentials-2026": record91,
-  "mitsui-shopping-park-app-2026": record92,
-  "mizuno-biz-manager-2026": record93,
-  "mks-shalom-2023": record94,
-  "mofa-external-network-2026": record95,
-  "monex-account-opening-2026": record96,
-  "moneyforward-2026-05-01": record97,
-  "monogatari-web-forms-2026": record98,
-  "monogatari-yakiniku-king-2026": record99,
+  "meetsmore-own-service-2026": record86,
+  "mext-procurement-2026": record87,
+  "mhlw-tomoiku-2026": record88,
+  "mimaru-asakusa-booking-2023": record89,
+  "minkabu-asset-planner-2026": record90,
+  "mitsubishi-home-2024": record91,
+  "mitsui-fudosan-credentials-2026": record92,
+  "mitsui-shopping-park-app-2026": record93,
+  "mizuno-biz-manager-2026": record94,
+  "mks-shalom-2023": record95,
+  "mofa-external-network-2026": record96,
+  "monex-account-opening-2026": record97,
+  "moneyforward-2026-05-01": record98,
+  "monogatari-web-forms-2026": record99,
 } as Record<string, AttackClassification>;

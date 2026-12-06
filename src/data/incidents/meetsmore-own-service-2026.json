@@ -1,0 +1,102 @@
+{
+  "id": "meetsmore-own-service-2026",
+  "company": "株式会社ミツモア",
+  "geography": "日本",
+  "title": "ミツモア自社サービスへの不正アクセスと情報漏えい",
+  "announcementDate": "2026-11-16",
+  "updatedDate": "2026-11-19",
+  "statusAsOfDate": "2026-11-19",
+  "lastVerifiedDate": "2026-12-07",
+  "occurredDate": "2026-11-11",
+  "occurredDateLabel": "2026年11月11日〜12日",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正ログインと脆弱性の悪用",
+    "status": "confirmed"
+  },
+  "summary": "自社サービスで顧客の依頼に関する情報の漏えいを確認。最大366,850件は漏えいのおそれがある範囲。先行する不正ログイン201アカウントは別集計。11月19日に一部の苗字も対象と追記した。",
+  "affectedData": [
+    "依頼に関連する住所・電話番号、会員・依頼の識別番号、オンライン会議URL、連携予定の件名。",
+    "一部の住所欄に事業者が記入した苗字。"
+  ],
+  "counts": [
+    {
+      "value": 366850,
+      "unit": "件",
+      "status": "possible",
+      "label": "漏えいの可能性がある依頼関連情報の上限",
+      "approximate": false
+    },
+    {
+      "value": 201,
+      "unit": "アカウント",
+      "status": "confirmed",
+      "label": "不正ログインが確認された別集計",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "漏えいの発生は確認済みだが、最大件数は確定流出数でも人数でもない。",
+    "KARTE委託先事案とは別。プロワンは影響なし。決済カード情報・パスワードは本件の漏えい対象外と公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://company.meetsmore.com/page/notice-20261116",
+      "title": "ミツモア：自社サービスへの不正アクセス（11月19日追記）",
+      "publishedDate": "2026-11-16"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-11",
+      "label": "不正アクセスが発生",
+      "kind": "occurrence",
+      "summary": "11月11日から12日にかけて不正ログインと情報取得を確認。",
+      "sourceUrl": "https://company.meetsmore.com/page/notice-20261116"
+    },
+    {
+      "date": "2026-11-12",
+      "label": "異常を調査し対応",
+      "kind": "update",
+      "summary": "監視システムの異常を調査、通信を遮断し脆弱性を修正。",
+      "sourceUrl": "https://company.meetsmore.com/page/notice-20261116"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "漏えいを公表",
+      "kind": "disclosure",
+      "summary": "最大の影響範囲と先行した不正ログインの範囲を区別して公表。",
+      "sourceUrl": "https://company.meetsmore.com/page/notice-20261116"
+    },
+    {
+      "date": "2026-11-19",
+      "label": "情報項目を追記",
+      "kind": "update",
+      "summary": "一部の住所欄に入力された苗字が含まれたと追記。",
+      "sourceUrl": "https://company.meetsmore.com/page/notice-20261116"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月11日〜12日",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-12",
+      "note": "公表資料の不正ログインと情報取得の期間。",
+      "sourceUrl": "https://company.meetsmore.com/page/notice-20261116",
+      "reviewedDate": "2026-12-07"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "異常の把握日は記載があるが、漏えい初確認日は特定できない。",
+      "sourceUrl": "https://company.meetsmore.com/page/notice-20261116",
+      "reviewedDate": "2026-12-07"
+    }
+  },
+  "detectedDate": "2026-11-12"
+}

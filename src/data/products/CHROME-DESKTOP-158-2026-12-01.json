@@ -25,10 +25,10 @@
     "CVE-2026-141722"
   ],
   "vendor": "Google",
-  "product": "Google Chrome（デスクトップ）",
+  "product": "Google Chrome（デスクトップ・Android）",
   "productKey": "google-chrome",
-  "title": "Chrome 158デスクトップ安定版の12月セキュリティ更新",
-  "summary": "Googleのデスクトップ安定版告知は229件の修正を案内。告知でCriticalと明記された21件をこの1記録にまとめる。",
+  "title": "Chrome 158安定版の12月セキュリティ更新",
+  "summary": "Googleのデスクトップ安定版告知は229件の修正を案内。告知でCriticalと明記された21件をこの1記録にまとめる。 GoogleのAndroid安定版告知も対応するデスクトップ版と原則同じセキュリティ修正として案内。",
   "publishedDate": "2026-12-01",
   "publishedAt": null,
   "dateSourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
@@ -37,7 +37,7 @@
   "listedNote": "GoogleによるCritical評価の公表日。",
   "modifiedAt": null,
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-12-05T21:15:47Z",
+  "lastVerifiedAt": "2026-12-06T21:17:38Z",
   "affected": [
     {
       "name": "Windows・macOS",
@@ -50,6 +50,12 @@
       "affected": "158.0.8127.107 未満",
       "fixed": "158.0.8127.107",
       "sourceUrl": "https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231"
+    },
+    {
+      "name": "Android",
+      "affected": "影響版の範囲はAndroid告知に明記なし",
+      "fixed": "158.0.8127.107",
+      "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html"
     }
   ],
   "severity": {
@@ -108,9 +114,16 @@
       "url": "https://www.cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1231",
       "title": "Google security advisory AV26-1231",
       "publishedDate": "2026-12-04"
+    },
+    {
+      "type": "maintainer",
+      "url": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
+      "title": "Google：Chrome Android安定版",
+      "publishedDate": "2026-12-01"
     }
   ],
   "caveats": [
-    "告知全体の229修正と、収録したCritical 21件の範囲は異なる。個別のCVSS・悪用状況はこの集約記録で推定しない。"
+    "告知全体の229修正と、収録したCritical 21件の範囲は異なる。個別のCVSS・悪用状況はこの集約記録で推定しない。",
+    "Android告知は特記がなければ対応するデスクトップ版と同じ修正と説明。Android固有の影響版の下限や、各CVEの影響を追加推定しない。"
   ]
 }
