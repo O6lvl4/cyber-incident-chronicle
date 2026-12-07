@@ -4,9 +4,9 @@
   "geography": "日本",
   "title": "基幹システムへの不正アクセスで顧客・従業員情報が漏えい",
   "announcementDate": "2026-12-04",
-  "updatedDate": "2026-12-04",
-  "statusAsOfDate": "2026-12-04",
-  "lastVerifiedDate": "2026-12-05",
+  "updatedDate": "2026-12-07",
+  "statusAsOfDate": "2026-12-07",
+  "lastVerifiedDate": "2026-12-08",
   "occurredDate": "2026-12-01",
   "impactTypes": [
     "leak",
@@ -17,7 +17,7 @@
     "label": "第三者による不正アクセス",
     "status": "confirmed"
   },
-  "summary": "12月1日に顧客・従業員情報が不正取得され、2日に異常を検知。3日に漏えいを確認し、4日に対象者183,886人と発表した。",
+  "summary": "12月1日に顧客・従業員情報が不正取得され、2日に異常を検知。3日に漏えいを確認し、4日に対象者183,886人と発表した。 12月7日、委託元の港区は区の2事業で利用者426名の流出のおそれを別途公表した。",
   "affectedData": [
     "氏名、連絡先、生年月日、口座・鍵の管理情報、スタッフ向けログイン情報。該当項目は対象者ごとに異なる。"
   ],
@@ -42,16 +42,29 @@
       "status": "confirmed",
       "label": "総数のうち従業員",
       "approximate": false
+    },
+    {
+      "value": 426,
+      "unit": "名",
+      "status": "possible",
+      "label": "港区の委託2事業利用者に限る流出のおそれ",
+      "approximate": false
     }
   ],
   "caveats": [
-    "クレジットカード情報は保有しておらず漏えいなし。原因と再発防止措置は調査・検討中。"
+    "クレジットカード情報は保有しておらず漏えいなし。原因と再発防止措置は調査・検討中。",
+    "港区の426名は対象事業の部分範囲。会社公表の総数との重なりは両資料から確定できないため加算しない。"
   ],
   "sources": [
     {
       "url": "https://www.happy-bears.com/news/detail36041/",
       "title": "ベアーズ：基幹システムへの不正アクセスと個人情報漏えい",
       "publishedDate": "2026-12-04"
+    },
+    {
+      "url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261207_2.html",
+      "title": "東京都港区：ベアーズへ委託する2事業で426名分の流出の可能性",
+      "publishedDate": "2026-12-07"
     }
   ],
   "timeline": [
@@ -75,6 +88,13 @@
       "kind": "disclosure",
       "summary": "12月1日に顧客・従業員情報が不正取得され、2日に異常を検知。3日に漏えいを確認し、4日に対象者183,886人と発表した。",
       "sourceUrl": "https://www.happy-bears.com/news/detail36041/"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "港区が委託2事業の範囲を公表",
+      "kind": "update",
+      "summary": "産前産後の家事・育児支援、ひとり親家庭へのホームヘルプで426名に流出のおそれ。新規利用者情報の登録は停止、既存向けサービスは継続。",
+      "sourceUrl": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261207_2.html"
     }
   ],
   "eventDates": {

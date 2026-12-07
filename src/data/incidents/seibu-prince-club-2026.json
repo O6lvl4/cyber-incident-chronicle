@@ -1,0 +1,86 @@
+{
+  "id": "seibu-prince-club-2026",
+  "company": "株式会社西武ホールディングス／株式会社西武・プリンスホテルズワールドワイド",
+  "geography": "日本",
+  "title": "SEIBU PRINCE CLUB会員情報の漏えい",
+  "announcementDate": "2026-12-07",
+  "updatedDate": "2026-12-07",
+  "statusAsOfDate": "2026-12-07",
+  "lastVerifiedDate": "2026-12-08",
+  "occurredDate": "2026-11-19",
+  "detectedDate": "2026-12-04",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（初期侵入経路未公表）",
+    "status": "unknown"
+  },
+  "summary": "公式アプリの会員誌に関連する仕組みへの第三者の不正アクセスにより、会員情報約286万人分の漏えいを両社が公表した。",
+  "affectedData": [
+    "会員番号（家族分を含む）、氏名、連絡先、生年月日、性別、配偶者有無、ポイント数、PASMO番号、菊華会情報、アプリ決済に紐づくカード枚数のうち登録がある項目。"
+  ],
+  "counts": [
+    {
+      "value": 2860000,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "漏えいした会員情報の公表規模",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "ログインパスワードとクレジットカード番号は対象外。",
+    "マイページの「興味・関心事」の登録内容が変更・削除されたかは調査中。漏えい確認日そのものは未公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "title": "西武ホールディングス・西武・プリンスホテルズワールドワイド：会員情報に関する共同発表",
+      "publishedDate": "2026-12-07"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-19",
+      "label": "不正照会が始まった時期",
+      "kind": "occurrence",
+      "summary": "11月19日から12月1日までの不正照会を調査で確認。",
+      "sourceUrl": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    },
+    {
+      "date": "2026-12-04",
+      "label": "不審なアクセスを確認",
+      "kind": "update",
+      "summary": "マイページの関連機能を停止。アプリでの不正アクセスもその後検知し、関連機能を停止。",
+      "sourceUrl": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "両社が会員情報の漏えいを公表",
+      "kind": "disclosure",
+      "summary": "約286万人分。連絡先が分かる対象者へ順次案内。",
+      "sourceUrl": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月19日〜12月1日",
+      "sourceUrl": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "reviewedDate": "2026-12-08",
+      "note": "調査で確認した不正照会期間。",
+      "startDate": "2026-11-19",
+      "endDate": "2026-12-01"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "reviewedDate": "2026-12-08",
+      "note": "漏えいの確認は公表したが、確定日は資料に明記されていない。"
+    }
+  }
+}

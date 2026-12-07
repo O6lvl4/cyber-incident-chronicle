@@ -1,0 +1,115 @@
+{
+  "id": "tokyu-recreation-109cinemas-2026",
+  "company": "株式会社東急レクリエーション",
+  "geography": "日本",
+  "title": "109シネマズ公式サイトで不正アクセス・情報漏えいのおそれ",
+  "announcementDate": "2026-12-01",
+  "updatedDate": "2026-12-05",
+  "statusAsOfDate": "2026-12-05",
+  "lastVerifiedDate": "2026-12-08",
+  "occurredDate": null,
+  "detectedDate": "2026-12-01",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（初期侵入経路未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月1日未明に不正アクセスを検知し、同日チケット販売等のウェブサービスを停止。キャンペーン応募情報と会員情報に別々の漏えいのおそれを公表した。",
+  "affectedData": [
+    "キャンペーン応募者の氏名・連絡先等。",
+    "シネマポイント会員の氏名・住所・電話番号・パスワード等。"
+  ],
+  "counts": [
+    {
+      "value": 91364,
+      "unit": "件",
+      "status": "possible",
+      "label": "2024年2月23日より前のWebキャンペーン応募情報の最大件数",
+      "approximate": false
+    },
+    {
+      "value": 1700000,
+      "unit": "件",
+      "status": "possible",
+      "label": "シネマポイント会員情報の別範囲",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "2つの範囲の重複は公表資料から分からないため、合算しない。",
+    "12月8日・9日の全劇場休館と10日以降の上映回の販売見合わせを発表。営業再開は別途案内予定。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.tokyu-rec.co.jp/news/6051/",
+      "title": "東急レクリエーション：システムへの不正アクセスの可能性",
+      "publishedDate": "2026-12-01"
+    },
+    {
+      "url": "https://www.tokyu-rec.co.jp/news/6065/",
+      "title": "東急レクリエーション：キャンペーン応募情報の漏えいの可能性",
+      "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://www.tokyu-rec.co.jp/news/6102/",
+      "title": "東急レクリエーション：シネマポイント会員情報についての第2報",
+      "publishedDate": "2026-12-05"
+    },
+    {
+      "url": "https://www.tokyu-rec.co.jp/news/6106/",
+      "title": "東急レクリエーション：12月8日・9日の全劇場休館",
+      "publishedDate": "2026-12-05"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "label": "不正アクセスを検知し初報",
+      "kind": "disclosure",
+      "summary": "第三者による不正アクセスを検知。同日、関連ウェブサービスを停止。",
+      "sourceUrl": "https://www.tokyu-rec.co.jp/news/6051/"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "応募者情報の漏えいのおそれ",
+      "kind": "update",
+      "summary": "Webキャンペーン応募者情報の最大91,364件を公表。",
+      "sourceUrl": "https://www.tokyu-rec.co.jp/news/6065/"
+    },
+    {
+      "date": "2026-12-05",
+      "label": "会員情報の漏えいのおそれを追補",
+      "kind": "update",
+      "summary": "会員情報約170万件の別範囲で漏えいのおそれを公表。",
+      "sourceUrl": "https://www.tokyu-rec.co.jp/news/6102/"
+    },
+    {
+      "date": "2026-12-05",
+      "label": "追加の休館を発表",
+      "kind": "update",
+      "summary": "12月8・9日の全劇場休館と、10日以降の上映回の販売見合わせを発表。",
+      "sourceUrl": "https://www.tokyu-rec.co.jp/news/6106/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.tokyu-rec.co.jp/news/6065/",
+      "reviewedDate": "2026-12-08",
+      "note": "12月1日未明は検知時期。侵入の開始時刻は未公表。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.tokyu-rec.co.jp/news/6102/",
+      "reviewedDate": "2026-12-08",
+      "note": "漏えいは可能性の公表段階。"
+    }
+  }
+}

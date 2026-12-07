@@ -25,10 +25,10 @@
     "CVE-2026-141722"
   ],
   "vendor": "Google",
-  "product": "Google Chrome（デスクトップ・Android）",
+  "product": "Google Chrome（デスクトップ・Android・ChromeOS）",
   "productKey": "google-chrome",
   "title": "Chrome 158安定版の12月セキュリティ更新",
-  "summary": "Googleのデスクトップ安定版告知は229件の修正を案内。告知でCriticalと明記された21件をこの1記録にまとめる。 GoogleのAndroid安定版告知も対応するデスクトップ版と原則同じセキュリティ修正として案内。",
+  "summary": "Googleのデスクトップ安定版告知は229件の修正を案内。告知でCriticalと明記された21件をこの1記録にまとめる。 GoogleのAndroid安定版告知も対応するデスクトップ版と原則同じセキュリティ修正として案内。 12月2日のChromeOS / ChromeOS Flex告知にはこの記録のCriticalのうち4件が明記されている。",
   "publishedDate": "2026-12-01",
   "publishedAt": null,
   "dateSourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
@@ -37,7 +37,7 @@
   "listedNote": "GoogleによるCritical評価の公表日。",
   "modifiedAt": null,
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-12-06T21:17:38Z",
+  "lastVerifiedAt": "2026-12-07T21:23:50Z",
   "affected": [
     {
       "name": "Windows・macOS",
@@ -56,6 +56,12 @@
       "affected": "影響版の範囲はAndroid告知に明記なし",
       "fixed": "158.0.8127.107",
       "sourceUrl": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html"
+    },
+    {
+      "name": "ChromeOS / ChromeOS Flex（告知に列挙のCritical 4件）",
+      "affected": "更新告知に該当する以前の版。影響版の下限は未公表",
+      "fixed": "ChromeOS 16868.37.0 / Browser 158.0.8127.123",
+      "sourceUrl": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html"
     }
   ],
   "severity": {
@@ -120,10 +126,17 @@
       "url": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
       "title": "Google：Chrome Android安定版",
       "publishedDate": "2026-12-01"
+    },
+    {
+      "type": "maintainer",
+      "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-chromeos.html",
+      "title": "Google：ChromeOS / ChromeOS Flex安定版",
+      "publishedDate": "2026-12-02"
     }
   ],
   "caveats": [
     "告知全体の229修正と、収録したCritical 21件の範囲は異なる。個別のCVSS・悪用状況はこの集約記録で推定しない。",
-    "Android告知は特記がなければ対応するデスクトップ版と同じ修正と説明。Android固有の影響版の下限や、各CVEの影響を追加推定しない。"
+    "Android告知は特記がなければ対応するデスクトップ版と同じ修正と説明。Android固有の影響版の下限や、各CVEの影響を追加推定しない。",
+    "ChromeOS告知でCriticalと明記されたのはCVE-2026-141839、CVE-2026-141903、CVE-2026-141711、CVE-2026-141722。デスクトップ側の他のCVEをChromeOSに転用しない。"
   ]
 }

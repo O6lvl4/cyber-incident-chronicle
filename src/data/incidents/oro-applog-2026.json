@@ -1,0 +1,78 @@
+{
+  "id": "oro-applog-2026",
+  "company": "株式会社オロ",
+  "geography": "日本",
+  "title": "SaaS管理サービスapplogから顧客情報が漏えい",
+  "announcementDate": "2026-12-07",
+  "updatedDate": "2026-12-07",
+  "statusAsOfDate": "2026-12-07",
+  "lastVerifiedDate": "2026-12-08",
+  "occurredDate": "2026-12-04",
+  "detectedDate": "2026-12-06",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（初期侵入経路未公表）",
+    "status": "unknown"
+  },
+  "summary": "applogへの不正アクセスを12月6日に確認し、同日に停止。顧客の組織・契約・利用者情報や外部連携の認証情報の一部が漏えいした。",
+  "affectedData": [
+    "確認済み：顧客組織、SaaS契約、利用者メール・所属・権限、登録済みの外部サービス連携用認証情報。",
+    "可能性：管理対象のSaaSアカウント・利用状況、部署や許可ドメイン等のマスタ情報。"
+  ],
+  "counts": [],
+  "caveats": [
+    "対象顧客数と件数は調査中。過去の利用者も対象範囲の調査に含む。",
+    "再開時期は未定。他サービスは別環境で運用し、他サービスの顧客情報への影響は公表時点で未確認。10月のStudio事案とは別。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.oro.com/ja/pressrelease/2026/20261207.html",
+      "title": "オロ：applogへの不正アクセスと情報漏えい",
+      "publishedDate": "2026-12-07"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "label": "不正アクセスが始まった時期",
+      "kind": "occurrence",
+      "summary": "12月4日以降の不正アクセスと情報の取得を調査で確認。",
+      "sourceUrl": "https://www.oro.com/ja/pressrelease/2026/20261207.html"
+    },
+    {
+      "date": "2026-12-06",
+      "label": "不正アクセスを確認し提供停止",
+      "kind": "update",
+      "summary": "同日中にapplogを停止し、顧客への連絡を開始。",
+      "sourceUrl": "https://www.oro.com/ja/pressrelease/2026/20261207.html"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "漏えいと調査状況を公表",
+      "kind": "disclosure",
+      "summary": "確認済みの情報と漏えいの可能性がある情報を区別して公表。",
+      "sourceUrl": "https://www.oro.com/ja/pressrelease/2026/20261207.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "終了日未公表",
+      "sourceUrl": "https://www.oro.com/ja/pressrelease/2026/20261207.html",
+      "reviewedDate": "2026-12-08",
+      "note": "12月4日以降との記載。攻撃終了日や継続日数は推定しない。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.oro.com/ja/pressrelease/2026/20261207.html",
+      "reviewedDate": "2026-12-08",
+      "note": "不正アクセス確認日は12月6日。漏えいの確定日は明示されていない。"
+    }
+  }
+}
