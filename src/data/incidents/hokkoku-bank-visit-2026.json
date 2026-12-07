@@ -2,11 +2,11 @@
   "id": "hokkoku-bank-visit-2026",
   "company": "株式会社北國銀行",
   "geography": "日本",
-  "title": "北國銀行の来店予約システムで延べ10,368名分の情報漏えい",
+  "title": "北國銀行の来店予約システムで延べ12,935名分の情報漏えい",
   "announcementDate": "2026-12-03",
-  "updatedDate": "2026-12-03",
-  "statusAsOfDate": "2026-12-03",
-  "lastVerifiedDate": "2026-12-04",
+  "updatedDate": "2026-12-07",
+  "statusAsOfDate": "2026-12-07",
+  "lastVerifiedDate": "2026-12-08",
   "detectedDate": "2026-12-02",
   "impactTypes": [
     "leak",
@@ -18,28 +18,41 @@
     "label": "第三者による不正アクセス（初期侵入経路は不明）",
     "status": "unknown"
   },
-  "summary": "来店予約システムへの不正アクセス後、登録情報の漏えいを確認。対象は指定期間を来店日とした予約者で、来店予約システムは停止。",
+  "summary": "来店予約システムへの不正アクセス後、登録情報の漏えいを確認。12月7日、マネープラザ分の追加調査で総数を延べ10,368名から延べ12,935名に訂正した。来店予約システムの再開は安全確認後の予定。",
   "affectedData": [
     "氏名・住所・電話番号・メールアドレス、来店予約日時、手続き内容。口座番号は登録されていた場合のみ。"
   ],
   "counts": [
     {
-      "value": 10368,
+      "value": 12935,
       "unit": "名",
       "status": "confirmed",
-      "label": "漏えい対象の来店予約者（延べ、重複除外の記載なし）",
+      "label": "訂正後の来店予約者総数（延べ）",
+      "approximate": false
+    },
+    {
+      "value": 2567,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "総数のうち今回追加されたマネープラザ予約者（延べ）",
       "approximate": false
     }
   ],
   "caveats": [
     "対象の来店日は2026年10月21日～2027年2月28日。攻撃時期とは異なる。",
-    "公表時点で二次被害は未確認。"
+    "公表時点で二次被害は未確認。",
+    "延べ10,368名は初報値。追加の2,567名は訂正後総数の内数。来店予約の期間と情報項目は変更なし。"
   ],
   "sources": [
     {
       "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf",
       "title": "北國銀行：来店予約システムに関する公表",
       "publishedDate": "2026-12-03"
+    },
+    {
+      "url": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261207.pdf",
+      "title": "北國銀行：来店予約システムに関する第2報",
+      "publishedDate": "2026-12-07"
     }
   ],
   "timeline": [
@@ -63,6 +76,13 @@
       "kind": "disclosure",
       "summary": "対象は延べ10,368名。",
       "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "漏えい対象の延べ人数を訂正",
+      "kind": "update",
+      "summary": "マネープラザの予約分が初報集計から漏れており、延べ12,935名に訂正。",
+      "sourceUrl": "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261207.pdf"
     }
   ],
   "eventDates": {

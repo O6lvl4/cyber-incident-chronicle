@@ -48,58 +48,58 @@ import record44 from './entities/oiles.json' with { type: 'json' };
 import record45 from './entities/open-cloud-bizrobo-2026.json' with { type: 'json' };
 import record46 from './entities/openlogi.json' with { type: 'json' };
 import record47 from './entities/operation-shared-service-toysrus-app-2026.json' with { type: 'json' };
-import record48 from './entities/osaka-convention-tourism-bureau.json' with { type: 'json' };
-import record49 from './entities/osaki-electric.json' with { type: 'json' };
-import record50 from './entities/pal-closet-direct-2026.json' with { type: 'json' };
-import record51 from './entities/paperlogic.json' with { type: 'json' };
-import record52 from './entities/park24.json' with { type: 'json' };
-import record53 from './entities/plaid.json' with { type: 'json' };
-import record54 from './entities/prestige-pcs-roadservice.json' with { type: 'json' };
-import record55 from './entities/prtimes.json' with { type: 'json' };
-import record56 from './entities/raksul-print-upload.json' with { type: 'json' };
-import record57 from './entities/rakus-light-cloud.json' with { type: 'json' };
-import record58 from './entities/rakuten-group.json' with { type: 'json' };
-import record59 from './entities/rakuten-mobile.json' with { type: 'json' };
-import record60 from './entities/rakuten-securities-staging-2026.json' with { type: 'json' };
-import record61 from './entities/rakuten-travel-xchange.json' with { type: 'json' };
-import record62 from './entities/recruit.json' with { type: 'json' };
-import record63 from './entities/resorttrust.json' with { type: 'json' };
-import record64 from './entities/restar-communications.json' with { type: 'json' };
-import record65 from './entities/restar-device.json' with { type: 'json' };
-import record66 from './entities/restar-electronics.json' with { type: 'json' };
-import record67 from './entities/restar-solutions-support.json' with { type: 'json' };
-import record68 from './entities/restar.json' with { type: 'json' };
-import record69 from './entities/rext-holdings.json' with { type: 'json' };
-import record70 from './entities/rext.json' with { type: 'json' };
-import record71 from './entities/ricoh.json' with { type: 'json' };
-import record72 from './entities/rideon-express-holdings.json' with { type: 'json' };
-import record73 from './entities/rohto-pharmaceutical.json' with { type: 'json' };
-import record74 from './entities/rvsta.json' with { type: 'json' };
-import record75 from './entities/ryohin-muji-app.json' with { type: 'json' };
-import record76 from './entities/ryomo-systems.json' with { type: 'json' };
-import record77 from './entities/sagawa-express.json' with { type: 'json' };
-import record78 from './entities/sakiyomi-business-mail-2026.json' with { type: 'json' };
-import record79 from './entities/sakura-internet.json' with { type: 'json' };
-import record80 from './entities/sammy-networks.json' with { type: 'json' };
-import record81 from './entities/sankei-shimbun.json' with { type: 'json' };
-import record82 from './entities/scala-communications.json' with { type: 'json' };
-import record83 from './entities/schoo.json' with { type: 'json' };
-import record84 from './entities/second-retailing.json' with { type: 'json' };
-import record85 from './entities/seed.json' with { type: 'json' };
-import record86 from './entities/sega-fave.json' with { type: 'json' };
-import record87 from './entities/seicomart.json' with { type: 'json' };
-import record88 from './entities/seidensha.json' with { type: 'json' };
-import record89 from './entities/seiko.json' with { type: 'json' };
-import record90 from './entities/sevennet-aidem.json' with { type: 'json' };
-import record91 from './entities/sharefull-internal-management.json' with { type: 'json' };
-import record92 from './entities/sharp.json' with { type: 'json' };
-import record93 from './entities/shinchosha.json' with { type: 'json' };
-import record94 from './entities/shippio.json' with { type: 'json' };
-import record95 from './entities/shirohato.json' with { type: 'json' };
-import record96 from './entities/shudo-gakuen.json' with { type: 'json' };
-import record97 from './entities/shutoko.json' with { type: 'json' };
-import record98 from './entities/signaltalk.json' with { type: 'json' };
-import record99 from './entities/smartnews-points-system.json' with { type: 'json' };
+import record48 from './entities/oro-applog-2026.json' with { type: 'json' };
+import record49 from './entities/osaka-convention-tourism-bureau.json' with { type: 'json' };
+import record50 from './entities/osaki-electric.json' with { type: 'json' };
+import record51 from './entities/pal-closet-direct-2026.json' with { type: 'json' };
+import record52 from './entities/paperlogic.json' with { type: 'json' };
+import record53 from './entities/park24.json' with { type: 'json' };
+import record54 from './entities/plaid.json' with { type: 'json' };
+import record55 from './entities/prestige-pcs-roadservice.json' with { type: 'json' };
+import record56 from './entities/prtimes.json' with { type: 'json' };
+import record57 from './entities/raksul-print-upload.json' with { type: 'json' };
+import record58 from './entities/rakus-light-cloud.json' with { type: 'json' };
+import record59 from './entities/rakuten-group.json' with { type: 'json' };
+import record60 from './entities/rakuten-mobile.json' with { type: 'json' };
+import record61 from './entities/rakuten-securities-staging-2026.json' with { type: 'json' };
+import record62 from './entities/rakuten-travel-xchange.json' with { type: 'json' };
+import record63 from './entities/recruit.json' with { type: 'json' };
+import record64 from './entities/resorttrust.json' with { type: 'json' };
+import record65 from './entities/restar-communications.json' with { type: 'json' };
+import record66 from './entities/restar-device.json' with { type: 'json' };
+import record67 from './entities/restar-electronics.json' with { type: 'json' };
+import record68 from './entities/restar-solutions-support.json' with { type: 'json' };
+import record69 from './entities/restar.json' with { type: 'json' };
+import record70 from './entities/rext-holdings.json' with { type: 'json' };
+import record71 from './entities/rext.json' with { type: 'json' };
+import record72 from './entities/ricoh.json' with { type: 'json' };
+import record73 from './entities/rideon-express-holdings.json' with { type: 'json' };
+import record74 from './entities/rohto-pharmaceutical.json' with { type: 'json' };
+import record75 from './entities/rvsta.json' with { type: 'json' };
+import record76 from './entities/ryohin-muji-app.json' with { type: 'json' };
+import record77 from './entities/ryomo-systems.json' with { type: 'json' };
+import record78 from './entities/sagawa-express.json' with { type: 'json' };
+import record79 from './entities/sakiyomi-business-mail-2026.json' with { type: 'json' };
+import record80 from './entities/sakura-internet.json' with { type: 'json' };
+import record81 from './entities/sammy-networks.json' with { type: 'json' };
+import record82 from './entities/sankei-shimbun.json' with { type: 'json' };
+import record83 from './entities/scala-communications.json' with { type: 'json' };
+import record84 from './entities/schoo.json' with { type: 'json' };
+import record85 from './entities/second-retailing.json' with { type: 'json' };
+import record86 from './entities/seed.json' with { type: 'json' };
+import record87 from './entities/sega-fave.json' with { type: 'json' };
+import record88 from './entities/seibu-holdings-2026.json' with { type: 'json' };
+import record89 from './entities/seibu-prince-hotels-2026.json' with { type: 'json' };
+import record90 from './entities/seicomart.json' with { type: 'json' };
+import record91 from './entities/seidensha.json' with { type: 'json' };
+import record92 from './entities/seiko.json' with { type: 'json' };
+import record93 from './entities/sevennet-aidem.json' with { type: 'json' };
+import record94 from './entities/sharefull-internal-management.json' with { type: 'json' };
+import record95 from './entities/sharp.json' with { type: 'json' };
+import record96 from './entities/shinchosha.json' with { type: 'json' };
+import record97 from './entities/shippio.json' with { type: 'json' };
+import record98 from './entities/shirohato.json' with { type: 'json' };
+import record99 from './entities/shudo-gakuen.json' with { type: 'json' };
 
 export const ENTITIES_PART_3 = {
   "mk-system": record0,
@@ -150,56 +150,56 @@ export const ENTITIES_PART_3 = {
   "open-cloud-bizrobo-2026": record45,
   "openlogi": record46,
   "operation-shared-service-toysrus-app-2026": record47,
-  "osaka-convention-tourism-bureau": record48,
-  "osaki-electric": record49,
-  "pal-closet-direct-2026": record50,
-  "paperlogic": record51,
-  "park24": record52,
-  "plaid": record53,
-  "prestige-pcs-roadservice": record54,
-  "prtimes": record55,
-  "raksul-print-upload": record56,
-  "rakus-light-cloud": record57,
-  "rakuten-group": record58,
-  "rakuten-mobile": record59,
-  "rakuten-securities-staging-2026": record60,
-  "rakuten-travel-xchange": record61,
-  "recruit": record62,
-  "resorttrust": record63,
-  "restar-communications": record64,
-  "restar-device": record65,
-  "restar-electronics": record66,
-  "restar-solutions-support": record67,
-  "restar": record68,
-  "rext-holdings": record69,
-  "rext": record70,
-  "ricoh": record71,
-  "rideon-express-holdings": record72,
-  "rohto-pharmaceutical": record73,
-  "rvsta": record74,
-  "ryohin-muji-app": record75,
-  "ryomo-systems": record76,
-  "sagawa-express": record77,
-  "sakiyomi-business-mail-2026": record78,
-  "sakura-internet": record79,
-  "sammy-networks": record80,
-  "sankei-shimbun": record81,
-  "scala-communications": record82,
-  "schoo": record83,
-  "second-retailing": record84,
-  "seed": record85,
-  "sega-fave": record86,
-  "seicomart": record87,
-  "seidensha": record88,
-  "seiko": record89,
-  "sevennet-aidem": record90,
-  "sharefull-internal-management": record91,
-  "sharp": record92,
-  "shinchosha": record93,
-  "shippio": record94,
-  "shirohato": record95,
-  "shudo-gakuen": record96,
-  "shutoko": record97,
-  "signaltalk": record98,
-  "smartnews-points-system": record99,
+  "oro-applog-2026": record48,
+  "osaka-convention-tourism-bureau": record49,
+  "osaki-electric": record50,
+  "pal-closet-direct-2026": record51,
+  "paperlogic": record52,
+  "park24": record53,
+  "plaid": record54,
+  "prestige-pcs-roadservice": record55,
+  "prtimes": record56,
+  "raksul-print-upload": record57,
+  "rakus-light-cloud": record58,
+  "rakuten-group": record59,
+  "rakuten-mobile": record60,
+  "rakuten-securities-staging-2026": record61,
+  "rakuten-travel-xchange": record62,
+  "recruit": record63,
+  "resorttrust": record64,
+  "restar-communications": record65,
+  "restar-device": record66,
+  "restar-electronics": record67,
+  "restar-solutions-support": record68,
+  "restar": record69,
+  "rext-holdings": record70,
+  "rext": record71,
+  "ricoh": record72,
+  "rideon-express-holdings": record73,
+  "rohto-pharmaceutical": record74,
+  "rvsta": record75,
+  "ryohin-muji-app": record76,
+  "ryomo-systems": record77,
+  "sagawa-express": record78,
+  "sakiyomi-business-mail-2026": record79,
+  "sakura-internet": record80,
+  "sammy-networks": record81,
+  "sankei-shimbun": record82,
+  "scala-communications": record83,
+  "schoo": record84,
+  "second-retailing": record85,
+  "seed": record86,
+  "sega-fave": record87,
+  "seibu-holdings-2026": record88,
+  "seibu-prince-hotels-2026": record89,
+  "seicomart": record90,
+  "seidensha": record91,
+  "seiko": record92,
+  "sevennet-aidem": record93,
+  "sharefull-internal-management": record94,
+  "sharp": record95,
+  "shinchosha": record96,
+  "shippio": record97,
+  "shirohato": record98,
+  "shudo-gakuen": record99,
 } as Record<string, EntityClassification>;
