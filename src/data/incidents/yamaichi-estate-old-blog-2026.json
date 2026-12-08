@@ -1,0 +1,76 @@
+{
+  "id": "yamaichi-estate-old-blog-2026",
+  "company": "ヤマイチエステート株式会社",
+  "geography": "日本",
+  "title": "利用サーバーに不正ファイル、個人情報へのアクセスのおそれ",
+  "announcementDate": "2026-12-08",
+  "updatedDate": "2026-12-08",
+  "statusAsOfDate": "2026-12-08",
+  "lastVerifiedDate": "2026-12-09",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（詳細手法未公表）",
+    "status": "unknown"
+  },
+  "summary": "レンタルサーバー事業者が11月30日に不正なプログラムを検知。旧ブログの調査で2023年夏に不正ファイルが設置されていたと判明。個人情報を実際に取得・閲覧したかは未確認。",
+  "affectedData": [
+    "会員登録・資料請求・問い合わせ・採用応募等の情報。入力状況により任意項目も含む。"
+  ],
+  "counts": [
+    {
+      "value": 21490,
+      "unit": "件",
+      "status": "possible",
+      "label": "把握済みの本番環境データ。重複を含み得る。",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "検証用環境を含む影響範囲・実人数は調査中。12月2日にサイト公開再開。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261208593257.pdf",
+      "title": "ヤマイチエステート：不正アクセスと漏えいの可能性（適時開示）",
+      "publishedDate": "2026-12-08"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "label": "サーバー事業者が検知",
+      "kind": "update",
+      "summary": "公開フォルダを制限し、利用会社に連絡した。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261208593257.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "不正ファイル設置と調査状況を公表",
+      "kind": "disclosure",
+      "summary": "旧ブログで確認した事実と未確認の影響範囲を公表。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261208593257.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "侵入の全期間は未公表",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261208593257.pdf",
+      "reviewedDate": "2026-12-09",
+      "note": "不正ファイルが設置されたのは2023年7〜8月。攻撃全期間とはみなさない。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "被害の初確認日は資料で特定できない。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261208593257.pdf",
+      "reviewedDate": "2026-12-09"
+    }
+  },
+  "detectedDate": "2026-11-30"
+}

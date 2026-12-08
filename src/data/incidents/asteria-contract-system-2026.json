@@ -1,0 +1,96 @@
+{
+  "id": "asteria-contract-system-2026",
+  "company": "アステリア株式会社",
+  "geography": "日本",
+  "title": "契約管理等のシステムに不正アクセス、顧客等情報の漏えいのおそれ",
+  "announcementDate": "2026-12-08",
+  "updatedDate": "2026-12-08",
+  "statusAsOfDate": "2026-12-08",
+  "lastVerifiedDate": "2026-12-09",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（詳細手法未公表）",
+    "status": "unknown"
+  },
+  "summary": "11月24日から12月1日にかけて管理システムへの不正アクセスを確認。顧客や代理店の情報などが第三者に読み取られた可能性がある。",
+  "affectedData": [
+    "顧客・代理店の連絡先や契約情報、お問い合わせ内容の一部、Platio開発者等の情報、株主番号等。"
+  ],
+  "counts": [
+    {
+      "value": 20635,
+      "unit": "件",
+      "status": "possible",
+      "label": "顧客・代理店等の情報の最大件数",
+      "approximate": false
+    },
+    {
+      "value": 2543,
+      "unit": "件",
+      "status": "possible",
+      "label": "問い合わせ内容の最大件数",
+      "approximate": false
+    },
+    {
+      "value": 185,
+      "unit": "アカウント",
+      "status": "possible",
+      "label": "Platio開発者アカウント",
+      "approximate": false
+    },
+    {
+      "value": 20901,
+      "unit": "件",
+      "status": "possible",
+      "label": "株主関連情報の延べ件数（重複あり）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "各範囲は合算しない。パスワード・カード情報は対象外。製品・サービス内の顧客データは漏えいしていないと公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://jp.asteria.com/news/2026120846869/",
+      "title": "アステリア：不正アクセスと情報漏えいの可能性",
+      "publishedDate": "2026-12-08"
+    },
+    {
+      "url": "https://jp.asteria.com/cs-info-faq202612/",
+      "title": "アステリア：同事案に関するFAQ",
+      "publishedDate": "2026-12-08"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "label": "不正アクセスと影響範囲を公表",
+      "kind": "disclosure",
+      "summary": "製品・契約に関する一部情報が読み取られた可能性を公表。",
+      "sourceUrl": "https://jp.asteria.com/news/2026120846869/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年11月24日～12月1日",
+      "note": "資料が不正アクセスを確認したと記載した期間。",
+      "sourceUrl": "https://jp.asteria.com/news/2026120846869/",
+      "reviewedDate": "2026-12-09",
+      "startDate": "2026-11-24",
+      "endDate": "2026-12-01"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "被害の初確認日は資料で特定できない。",
+      "sourceUrl": "https://jp.asteria.com/cs-info-faq202612/",
+      "reviewedDate": "2026-12-09"
+    }
+  }
+}
