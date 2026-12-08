@@ -1,0 +1,96 @@
+{
+  "id": "pal-closet-2026",
+  "company": "株式会社パル",
+  "geography": "日本",
+  "title": "PAL CLOSETで約960万アカウント分の情報流出と判断",
+  "announcementDate": "2026-12-02",
+  "updatedDate": "2026-12-08",
+  "statusAsOfDate": "2026-12-08",
+  "lastVerifiedDate": "2026-12-09",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "システムの脆弱性を悪用した不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "PAL CLOSETへの不正アクセスを12月1日に確認。12月8日の第二報で会員情報約960万アカウント分が流出したと判断した。注文情報約408万件はその内数で、カード情報は含まれない。",
+  "affectedData": [
+    "氏名、メールアドレス、ハッシュ化されたパスワード、会員関連情報、届け先と注文データなど。退会者の情報も含む。"
+  ],
+  "counts": [
+    {
+      "value": 9600000,
+      "unit": "アカウント",
+      "status": "confirmed",
+      "label": "会員情報のアカウント件数（人数ではない）",
+      "approximate": true
+    },
+    {
+      "value": 4080000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "注文情報（会員情報の内数、加算しない）",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "第二報時点で二次被害は未確認。件数・範囲は調査により変わり得る。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=261202all_004&ak=shopnews&b=",
+      "title": "PAL CLOSET：不正アクセスの第一報",
+      "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001&ak=shopnews&b=",
+      "title": "PAL CLOSET：情報流出を公表した第二報",
+      "publishedDate": "2026-12-08"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-01",
+      "label": "不正アクセスを確認し一時停止",
+      "kind": "update",
+      "summary": "運営会社が不正アクセスを確認し、サイトをメンテナンス状態にした。",
+      "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=261202all_004&ak=shopnews&b="
+    },
+    {
+      "date": "2026-12-02",
+      "label": "初報公表・運営再開",
+      "kind": "disclosure",
+      "summary": "漏えいの可能性を公表。同日21時35分にサイト再開。",
+      "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=261202all_004&ak=shopnews&b="
+    },
+    {
+      "date": "2026-12-08",
+      "label": "調査結果を公表",
+      "kind": "update",
+      "summary": "会員情報の流出と判断し、対象規模を示した。",
+      "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001&ak=shopnews&b="
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "攻撃時期は資料で特定できない。",
+      "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001&ak=shopnews&b=",
+      "reviewedDate": "2026-12-09"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "被害の初確認日は資料で特定できない。",
+      "sourceUrl": "https://www.palcloset.jp/display/article/detail/?acd=261208all_001&ak=shopnews&b=",
+      "reviewedDate": "2026-12-09"
+    }
+  },
+  "detectedDate": "2026-12-01"
+}
