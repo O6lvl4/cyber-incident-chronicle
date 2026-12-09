@@ -7,9 +7,9 @@
   "announcementDateLabel": "収録した公式公表日",
   "occurredDate": "2026-11-13",
   "occurredDateLabel": "11月13日未明に不正アクセス",
-  "updatedDate": "2026-12-04",
-  "statusAsOfDate": "2026-12-04",
-  "lastVerifiedDate": "2026-12-07",
+  "updatedDate": "2026-12-09",
+  "statusAsOfDate": "2026-12-09",
+  "lastVerifiedDate": "2026-12-10",
   "impactTypes": [
     "leak",
     "outage",
@@ -49,7 +49,8 @@
     {"value": 60000, "unit": "人", "status": "confirmed", "label": "ミツモア：氏名・メール・電話・生年月日のいずれかを含むKARTE側漏えい", "approximate": false},
     {"value": 3398469, "unit": "人", "status": "confirmed", "label": "ミツモア：会員識別番号と都道府県のみのKARTE側漏えい", "approximate": false},
     {"value": 232, "unit": "人", "status": "possible", "label": "ミツモア：11月25日に追記した漏えい可能性範囲。既通知者8人を含む。", "approximate": false},
-    {"value": 34, "unit": "人", "status": "possible", "label": "ミツモア：232人のうちLINEユーザーIDを含む内数", "approximate": false}
+    {"value": 34, "unit": "人", "status": "possible", "label": "ミツモア：232人のうちLINEユーザーIDを含む内数", "approximate": false},
+    {"value": 5312081, "unit": "件", "status": "possible", "label": "WOWOWの漏えい可能性の対象件数", "approximate": false}
   ],
   "caveats": [
     "社数は分類間で重複があり、合算しない。分類対象社数は各社で扱う情報の種類や件数、漏えい対象の個人総数を示さない。",
@@ -64,7 +65,9 @@
     "11月30日の各社報告は利用企業別の部分範囲。内部管理番号・固有識別子の件数は人数ではなく、KARTE全体の数や既報の確定数へ加算しない。",
     "同一告知のChatPlus分は別事案。利用者の重複があるため合算しない。",
     "タイミーの11月17日時点の最大226,662名は12月4日に訂正。メールアドレスは226,662件のまま。求職者・ログイン認証情報は含まない。",
-    "ミツモア11月25日の232人のうち34人がLINEユーザーIDを含み、8人は11月18日通知済み。各数値を足し合わせない。自社サービスの11月16日公表は別事案。"
+    "ミツモア11月25日の232人のうち34人がLINEユーザーIDを含み、8人は11月18日通知済み。各数値を足し合わせない。自社サービスの11月16日公表は別事案。",
+    "WOWOWの件数はプレイド事案内の利用先別公表値。全体や別の利用先と合算しない。",
+    "ZOZOTOWNのKARTE分は10月21日検知のZOZO開発環境事案とは別。"
   ],
   "sources": [
     {
@@ -156,44 +159,24 @@
       "url": "https://company.meetsmore.com/page/notice-20261118-karte",
       "title": "ミツモア：KARTE利用企業としての公表（11月25日追記）",
       "publishedDate": "2026-11-18"
+    },
+    {
+      "url": "https://news.wowow.co.jp/5867.html",
+      "title": "WOWOW：KARTEに関する調査結果（第2報）",
+      "publishedDate": "2026-12-09"
+    },
+    {
+      "url": "https://zozo.jp/news/article/499/",
+      "title": "ZOZOTOWN：KARTEに関する12月9日更新",
+      "publishedDate": "2026-12-09"
     }
   ],
   "timeline": [
-    {
-      "date": "2026-11-13",
-      "label": "不正アクセス検知・停止",
-      "kind": "occurrence",
-      "summary": "8時59分に検知し、同日午後に全サービスを順次停止。",
-      "sourceUrl": "https://plaid.co.jp/news/20261116/"
-    },
-    {
-      "date": "2026-11-13",
-      "label": "初報",
-      "kind": "disclosure",
-      "summary": "第三者による不正アクセスを公表。",
-      "sourceUrl": "https://plaid.co.jp/news/20261113/"
-    },
-    {
-      "date": "2026-11-16",
-      "label": "情報漏えいを公表",
-      "kind": "update",
-      "summary": "登録メールや連携情報の一部の流出を公表。",
-      "sourceUrl": "https://plaid.co.jp/news/20261116/"
-    },
-    {
-      "date": "2026-11-20",
-      "label": "調査結果と対象範囲の訂正",
-      "kind": "update",
-      "summary": "分類別の対象範囲と再開見通しを公表し、契約終了企業も含むと訂正。",
-      "sourceUrl": "https://plaid.co.jp/news/20261120/"
-    },
-    {
-      "date": "2026-11-20",
-      "label": "東京ガスが顧客情報の流出確認を公表",
-      "kind": "update",
-      "summary": "東京ガスは11月16日の流出確認を同20日公表。件数・情報の詳細を調査中。",
-      "sourceUrl": "https://www.tokyo-gas.co.jp/news/press/20261120-01.html"
-    },
+    {"date": "2026-11-13", "label": "不正アクセス検知・停止", "kind": "occurrence", "summary": "8時59分に検知し、同日午後に全サービスを順次停止。", "sourceUrl": "https://plaid.co.jp/news/20261116/"},
+    {"date": "2026-11-13", "label": "初報", "kind": "disclosure", "summary": "第三者による不正アクセスを公表。", "sourceUrl": "https://plaid.co.jp/news/20261113/"},
+    {"date": "2026-11-16", "label": "情報漏えいを公表", "kind": "update", "summary": "登録メールや連携情報の一部の流出を公表。", "sourceUrl": "https://plaid.co.jp/news/20261116/"},
+    {"date": "2026-11-20", "label": "調査結果と対象範囲の訂正", "kind": "update", "summary": "分類別の対象範囲と再開見通しを公表し、契約終了企業も含むと訂正。", "sourceUrl": "https://plaid.co.jp/news/20261120/"},
+    {"date": "2026-11-20", "label": "東京ガスが顧客情報の流出確認を公表", "kind": "update", "summary": "東京ガスは11月16日の流出確認を同20日公表。件数・情報の詳細を調査中。", "sourceUrl": "https://www.tokyo-gas.co.jp/news/press/20261120-01.html"},
     {
       "date": "2026-11-25",
       "label": "JCBがMyJCB向け管理コードの漏えいを公表",
@@ -270,6 +253,20 @@
       "kind": "update",
       "summary": "KARTEに保管されていたマツダの社内管理用お客さま番号が最大114,446件漏えいした可能性。ログインIDではなく、単体では個人を特定できない。",
       "sourceUrl": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261204a.pdf"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "WOWOWが漏えいの可能性がある範囲を公表",
+      "kind": "update",
+      "summary": "対象5,312,081件。初報で可能性があるとしたメールアドレス・郵便番号は対象外と確認。",
+      "sourceUrl": "https://news.wowow.co.jp/5867.html"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "ZOZOTOWNで会員IDの漏えい対象を追加確認",
+      "kind": "update",
+      "summary": "プレイドの追加調査で判明した対象者へ個別通知。追加件数は公表資料に記載なし。",
+      "sourceUrl": "https://zozo.jp/news/article/499/"
     }
   ],
   "eventDates": {

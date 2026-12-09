@@ -1,0 +1,93 @@
+{
+  "id": "tepco-ep-kurashi-support-2026",
+  "company": "東京電力エナジーパートナー株式会社",
+  "geography": "日本",
+  "title": "外部サービスへの不正アクセスで「くらしサポートサイト」の顧客情報が漏えい",
+  "announcementDate": "2026-12-09",
+  "updatedDate": "2026-12-09",
+  "statusAsOfDate": "2026-12-09",
+  "lastVerifiedDate": "2026-12-10",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "利用する社外サービスへの不正アクセスを確認。顧客情報1,257件の漏えいを確認し、別の公表区分として最大915,976件の可能性を公表。一部Webサービスを停止した。",
+  "affectedData": [
+    "顧客ID、サービスID、設置機器情報、設置先住所。可能性の範囲ではログインID、氏名、メールアドレス、電話番号等も対象。"
+  ],
+  "counts": [
+    {
+      "value": 1257,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "漏えい確認",
+      "approximate": false
+    },
+    {
+      "value": 915976,
+      "unit": "件",
+      "status": "possible",
+      "label": "漏えいの可能性がある最大件数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "2つの区分は公表値を個別表示し合算しない。",
+    "対象サーバーはカード・口座情報を保存していない。不正利用等の二次被害は公表時点で未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+      "title": "東京電力エナジーパートナー：漏えいおよびWebサービスの一部停止",
+      "publishedDate": "2026-12-09"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "label": "異常を検知し、一部サービスを停止",
+      "kind": "update",
+      "summary": "サーバーを隔離して調査を開始。",
+      "sourceUrl": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "個人情報保護委員会へ報告",
+      "kind": "update",
+      "summary": "漏えいを確認後に報告。",
+      "sourceUrl": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "漏えいと可能性の範囲を公表",
+      "kind": "disclosure",
+      "summary": "確認1,257件、可能性最大915,976件。",
+      "sourceUrl": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "検知日と攻撃の開始日は同じとは限らない。",
+      "sourceUrl": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+      "reviewedDate": "2026-12-10"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "初確認日は未公表",
+      "note": "12月8日の報告までに確認。日付は特定しない。",
+      "sourceUrl": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+      "reviewedDate": "2026-12-10"
+    }
+  },
+  "detectedDate": "2026-12-06",
+  "occurredDate": null,
+  "occurredDateLabel": "発生時期は特定せず"
+}

@@ -93,13 +93,13 @@ import record89 from './attack-classifications/fujicco-campaign-form-2026.json' 
 import record90 from './attack-classifications/fujikura-2024.json' with { type: 'json' };
 import record91 from './attack-classifications/fujitsu-2024.json' with { type: 'json' };
 import record92 from './attack-classifications/fujitv-publicity-2026.json' with { type: 'json' };
-import record93 from './attack-classifications/furuno-electric-2025.json' with { type: 'json' };
-import record94 from './attack-classifications/furuno-systems-2022.json' with { type: 'json' };
-import record95 from './attack-classifications/futureshop-platform-2026.json' with { type: 'json' };
-import record96 from './attack-classifications/futureshop-single-store-2026.json' with { type: 'json' };
-import record97 from './attack-classifications/gdo-account-nov-2026.json' with { type: 'json' };
-import record98 from './attack-classifications/gdo-system-2026.json' with { type: 'json' };
-import record99 from './attack-classifications/giftee-egift-issuance-2026.json' with { type: 'json' };
+import record93 from './attack-classifications/fukoku-life-mypage-2026.json' with { type: 'json' };
+import record94 from './attack-classifications/furuno-electric-2025.json' with { type: 'json' };
+import record95 from './attack-classifications/furuno-systems-2022.json' with { type: 'json' };
+import record96 from './attack-classifications/futureshop-platform-2026.json' with { type: 'json' };
+import record97 from './attack-classifications/futureshop-single-store-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/gdo-account-nov-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/gdo-system-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_1 = {
   "2rinkan-2026": record0,
@@ -195,11 +195,11 @@ export const ATTACKS_PART_1 = {
   "fujikura-2024": record90,
   "fujitsu-2024": record91,
   "fujitv-publicity-2026": record92,
-  "furuno-electric-2025": record93,
-  "furuno-systems-2022": record94,
-  "futureshop-platform-2026": record95,
-  "futureshop-single-store-2026": record96,
-  "gdo-account-nov-2026": record97,
-  "gdo-system-2026": record98,
-  "giftee-egift-issuance-2026": record99,
+  "fukoku-life-mypage-2026": record93,
+  "furuno-electric-2025": record94,
+  "furuno-systems-2022": record95,
+  "futureshop-platform-2026": record96,
+  "futureshop-single-store-2026": record97,
+  "gdo-account-nov-2026": record98,
+  "gdo-system-2026": record99,
 } as Record<string, AttackClassification>;

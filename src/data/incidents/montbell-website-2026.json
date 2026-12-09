@@ -1,0 +1,92 @@
+{
+  "id": "montbell-website-2026",
+  "company": "株式会社モンベル",
+  "geography": "日本",
+  "title": "モンベル・ウェブサイトへの不正アクセスによる顧客情報の漏えい",
+  "announcementDate": "2026-12-08",
+  "updatedDate": "2026-12-09",
+  "statusAsOfDate": "2026-12-09",
+  "lastVerifiedDate": "2026-12-10",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "顧客情報が12月3日に不正取得されたことを確認。重複を含む延べ約439万件が対象で、実人数は調査中。",
+  "affectedData": [
+    "会員・申込者の顧客情報。別の可能性範囲に、登録者のカード番号の一部と有効期限。"
+  ],
+  "counts": [
+    {
+      "value": 4390000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "公表された対象の延べ件数（重複含む）",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "カード番号の全桁やセキュリティコードは保持していない。カードの一部の項目は確認済みとしない。",
+    "12月3日より前の不正取得は確認中。約439万件から人数を推定しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://support.montbell.jp/common/system/information/disp.php?c=7&id=120",
+      "title": "モンベル：不正アクセスに伴う個人情報漏えい",
+      "publishedDate": "2026-12-08"
+    },
+    {
+      "url": "https://www.city.nakagawa.lg.jp/soshiki/35/fusei.html",
+      "title": "那珂川市：ふるさと納税委託範囲の補足",
+      "publishedDate": "2026-12-09"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-03",
+      "label": "顧客情報が不正取得されたことを後日確認",
+      "kind": "occurrence",
+      "summary": "これ以前の不正取得の有無は調査中。",
+      "sourceUrl": "https://support.montbell.jp/common/system/information/disp.php?c=7&id=120"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "不正アクセスが判明",
+      "kind": "update",
+      "summary": "会社が管理するシステムへのアクセスが判明。",
+      "sourceUrl": "https://support.montbell.jp/common/system/information/disp.php?c=7&id=120"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "漏えいを公表",
+      "kind": "disclosure",
+      "summary": "対象を延べ約439万件と公表。サイトは一時停止。",
+      "sourceUrl": "https://support.montbell.jp/common/system/information/disp.php?c=7&id=120"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "侵入の開始日は調査中",
+      "note": "12月3日は確認された不正取得日で、侵入開始とは区別する。",
+      "sourceUrl": "https://support.montbell.jp/common/system/information/disp.php?c=7&id=120",
+      "reviewedDate": "2026-12-10"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026年12月7日",
+      "note": "那珂川市の事案経過が不正アクセスと漏えいの判明日を記載。",
+      "sourceUrl": "https://www.city.nakagawa.lg.jp/soshiki/35/fusei.html",
+      "reviewedDate": "2026-12-10",
+      "startDate": "2026-12-07"
+    }
+  },
+  "detectedDate": "2026-12-07",
+  "occurredDate": "2026-12-03",
+  "occurredDateLabel": "不正取得が確認された日"
+}
