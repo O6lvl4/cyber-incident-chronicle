@@ -1,33 +1,41 @@
 {
   "id": "jfa-passport-2026",
   "company": "日本サッカー協会（JFA）",
-  "title": "JFA Passportへの不正アクセス、一部機能停止と利用者情報への影響調査",
+  "title": "JFA Passportへの不正アクセス、JFA ID会員情報約250万件に漏えいのおそれ",
   "announcementDate": "2026-10-18",
   "announcementDateLabel": "初報公表",
   "occurredDate": "2026-10-17",
   "occurredDateLabel": "不正アクセスが発生した日（3時25分頃〜19時頃）",
-  "updatedDate": "2026-10-18",
-  "statusAsOfDate": "2026-10-18",
-  "lastVerifiedDate": "2026-10-19",
+  "updatedDate": "2026-12-09",
+  "statusAsOfDate": "2026-12-09",
+  "lastVerifiedDate": "2026-12-11",
   "impactTypes": [
     "leak",
     "outage",
     "unauthorizedAccess"
   ],
-  "disclosureStatus": "investigating",
+  "disclosureStatus": "possible",
   "attackMethod": {
     "label": "具体的な侵入手法は未公表",
     "status": "unknown"
   },
-  "summary": "JFA公式アプリに10月17日3時25分頃〜19時頃の不正アクセスが発生。提供会社と経路遮断等を実施し、一部サービスを停止した。利用者情報への影響・被害の有無と範囲は調査中で、その他のJFAシステムへの影響は確認されていない。",
+  "summary": "追加調査でJFA ID会員情報が取得されていないことを立証できず、対象約250万件に漏えいのおそれと公表。実際の漏えい・外部送信の痕跡・二次被害は未確認。アプリは10月22日に再開済み。",
   "affectedData": [
-    "個人情報を含む利用者情報への影響は調査中（項目・対象数は未公表）"
+    "JFA ID会員の氏名、生年月日、都道府県、一部の登録情報等。対象項目は登録・利用状況ごとに異なる。"
   ],
-  "counts": [],
+  "counts": [
+    {
+      "value": 2500000,
+      "unit": "件",
+      "status": "possible",
+      "label": "漏えいのおそれの対象件数",
+      "approximate": true
+    }
+  ],
   "caveats": [
-    "不正アクセスの発生と一部サービスの停止は確認されているが、情報漏えいの有無は調査中。",
-    "公表資料に検出日時・被害を最初に確認した日時は記載されていない。攻撃時刻や予防的な停止から推定しない。",
-    "その他システムへの影響が未確認という説明は、全システムの安全性を保証するものではない。"
+    "対象約250万件は実際の漏えい件数や漏えいした人数ではない。",
+    "クレジットカード情報、JFA IDのメールアドレス・パスワードは含まれない。",
+    "一部機能停止の経緯と、10月22日の再開実績は区別。"
   ],
   "geography": "日本国内のJFA公式アプリ",
   "sources": [
@@ -35,6 +43,11 @@
       "title": "JFA公式アプリ「JFA Passport」への不正アクセスについて",
       "url": "https://www.jfa.jp/about_jfa/news/00036934/",
       "publishedDate": "2026-10-18"
+    },
+    {
+      "url": "https://www.jfa.jp/news/00037132/",
+      "title": "日本サッカー協会：第4報とFAQ",
+      "publishedDate": "2026-12-09"
     }
   ],
   "timeline": [
@@ -51,6 +64,13 @@
       "kind": "disclosure",
       "summary": "検出後に経路遮断等を実施し、一部サービスが使用できない状況と公表。利用者情報への影響と被害の有無を調査中。復旧状況は公式サイトで告知する方針。",
       "sourceUrl": "https://www.jfa.jp/about_jfa/news/00036934/"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "日本サッカー協会：第4報とFAQ",
+      "kind": "update",
+      "summary": "JFA ID会員情報が条件によって閲覧・取得可能だったと判明。対象約250万件は漏えいのおそれで、実際の漏えいではない。",
+      "sourceUrl": "https://www.jfa.jp/news/00037132/"
     }
   ],
   "eventDates": {
@@ -65,9 +85,9 @@
     "damageConfirmed": {
       "precision": "unknown",
       "label": "未公表・不明",
-      "note": "利用者情報への影響・被害の有無は調査中。一部機能停止は記載されるが、その初確認日時は示されていない。",
-      "sourceUrl": "https://www.jfa.jp/about_jfa/news/00036934/",
-      "reviewedDate": "2026-10-19"
+      "note": "第4報時点でも実際の取得・漏えいは確認されていない。",
+      "sourceUrl": "https://www.jfa.jp/news/00037132/",
+      "reviewedDate": "2026-12-11"
     }
   }
 }
