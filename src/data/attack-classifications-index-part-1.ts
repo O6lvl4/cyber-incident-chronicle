@@ -98,8 +98,8 @@ import record94 from './attack-classifications/furuno-electric-2025.json' with {
 import record95 from './attack-classifications/furuno-systems-2022.json' with { type: 'json' };
 import record96 from './attack-classifications/futureshop-platform-2026.json' with { type: 'json' };
 import record97 from './attack-classifications/futureshop-single-store-2026.json' with { type: 'json' };
-import record98 from './attack-classifications/gdo-account-nov-2026.json' with { type: 'json' };
-import record99 from './attack-classifications/gdo-system-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/gakken-id-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/gdo-account-nov-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_1 = {
   "2rinkan-2026": record0,
@@ -200,6 +200,6 @@ export const ATTACKS_PART_1 = {
   "furuno-systems-2022": record95,
   "futureshop-platform-2026": record96,
   "futureshop-single-store-2026": record97,
-  "gdo-account-nov-2026": record98,
-  "gdo-system-2026": record99,
+  "gakken-id-2026": record98,
+  "gdo-account-nov-2026": record99,
 } as Record<string, AttackClassification>;

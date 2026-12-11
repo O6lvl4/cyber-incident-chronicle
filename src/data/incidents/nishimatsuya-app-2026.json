@@ -1,0 +1,88 @@
+{
+  "id": "nishimatsuya-app-2026",
+  "company": "株式会社西松屋チェーン",
+  "geography": "日本",
+  "title": "西松屋アプリシステムから会員情報が流出",
+  "announcementDate": "2026-12-11",
+  "updatedDate": "2026-12-11",
+  "statusAsOfDate": "2026-12-11",
+  "lastVerifiedDate": "2026-12-12",
+  "occurredDate": null,
+  "occurredDateLabel": "2026-12-07〜2026-12-08",
+  "detectedDate": "2026-12-08",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "アプリと公式オンラインストアの会員情報の一部が流出した。退会者も対象に含まれる。",
+  "affectedData": [
+    "メールアドレス、ニックネーム、郵便番号、出産予定月、子どもの性別・生年月、会員番号・識別子等。"
+  ],
+  "counts": [
+    {
+      "value": 2140000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "流出会員情報の公表上限（最大約）",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "上限であり確定した実人数ではない。システムは氏名、住所、電話番号、カード情報を保有していない。",
+    "会員情報の不正利用は公表時点で確認なし。"
+  ],
+  "sources": [
+    {
+      "url": "https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830",
+      "title": "西松屋公式オンラインストア：流出の公表",
+      "publishedDate": "2026-12-11"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "label": "不正アクセスの期間",
+      "kind": "occurrence",
+      "summary": "7日から8日まで。",
+      "sourceUrl": "https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "検知",
+      "kind": "update",
+      "summary": "アプリを停止し、翌日ストアも停止。",
+      "sourceUrl": "https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "会員情報の流出を公表",
+      "kind": "disclosure",
+      "summary": "最大約214万件。",
+      "sourceUrl": "https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-07〜2026-12-08",
+      "note": "発生の公表範囲。検知・公表とは別。",
+      "sourceUrl": "https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830",
+      "reviewedDate": "2026-12-12",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-08"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えいの初確認日。特定できない場合は不明。",
+      "sourceUrl": "https://service-api-n24028.ebisumart.com/topics_detail.html?info_id=5830",
+      "reviewedDate": "2026-12-12"
+    }
+  }
+}
