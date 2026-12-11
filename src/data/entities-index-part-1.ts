@@ -99,7 +99,7 @@ import record95 from './entities/fukoku-life.json' with { type: 'json' };
 import record96 from './entities/furuno-electric.json' with { type: 'json' };
 import record97 from './entities/furuno-systems.json' with { type: 'json' };
 import record98 from './entities/future-shop.json' with { type: 'json' };
-import record99 from './entities/gallery2.json' with { type: 'json' };
+import record99 from './entities/gakken-holdings.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -201,5 +201,5 @@ export const ENTITIES_PART_1 = {
   "furuno-electric": record96,
   "furuno-systems": record97,
   "future-shop": record98,
-  "gallery2": record99,
+  "gakken-holdings": record99,
 } as Record<string, EntityClassification>;

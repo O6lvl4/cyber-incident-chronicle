@@ -1,0 +1,92 @@
+{
+  "id": "tokyo-theatres-tcg-2026",
+  "company": "東京テアトル株式会社",
+  "geography": "日本",
+  "title": "TCGメンバーズ会員システムへの不正アクセス",
+  "announcementDate": "2026-12-07",
+  "updatedDate": "2026-12-11",
+  "statusAsOfDate": "2026-12-11",
+  "lastVerifiedDate": "2026-12-12",
+  "occurredDate": "2026-12-04",
+  "occurredDateLabel": "2026-12-04",
+  "detectedDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "ログイン影響を受けた最大794名のうち10名分が閲覧可能になった。外部流出の有無は調査中。",
+  "affectedData": [
+    "氏名、生年月日、性別。"
+  ],
+  "counts": [
+    {
+      "value": 10,
+      "unit": "名",
+      "status": "possible",
+      "label": "閲覧可能だった範囲（ログイン影響の内数）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "794名はログイン影響の上限であり、漏えい件数ではない。",
+    "外部サーバー事案との関連性は未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://ttcg.jp/topics/images/tcg20261207.pdf",
+      "title": "テアトルシネマグループ：会員向け告知",
+      "publishedDate": "2026-12-07"
+    },
+    {
+      "url": "https://www.theatres.co.jp/uploads/news_20261211.pdf",
+      "title": "東京テアトル：適時開示",
+      "publishedDate": "2026-12-11"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "label": "会員システムへの不正アクセス",
+      "kind": "occurrence",
+      "summary": "一部の認証に影響。",
+      "sourceUrl": "https://ttcg.jp/topics/images/tcg20261207.pdf"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "会員向け告知",
+      "kind": "disclosure",
+      "summary": "復旧と10名の可能性範囲を公表。",
+      "sourceUrl": "https://ttcg.jp/topics/images/tcg20261207.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "適時開示",
+      "kind": "update",
+      "summary": "別事象との関連は未確認。",
+      "sourceUrl": "https://www.theatres.co.jp/uploads/news_20261211.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-04",
+      "note": "発生の公表範囲。検知・公表とは別。",
+      "sourceUrl": "https://ttcg.jp/topics/images/tcg20261207.pdf",
+      "reviewedDate": "2026-12-12",
+      "startDate": "2026-12-04"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えいの初確認日。特定できない場合は不明。",
+      "sourceUrl": "https://ttcg.jp/topics/images/tcg20261207.pdf",
+      "reviewedDate": "2026-12-12"
+    }
+  }
+}
