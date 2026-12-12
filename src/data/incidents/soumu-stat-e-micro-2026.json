@@ -1,0 +1,96 @@
+{
+  "id": "soumu-stat-e-micro-2026",
+  "company": "総務省統計局",
+  "geography": "日本",
+  "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセス",
+  "announcementDate": "2026-12-11",
+  "updatedDate": "2026-12-11",
+  "statusAsOfDate": "2026-12-11",
+  "lastVerifiedDate": "2026-12-13",
+  "occurredDate": "2026-11-18",
+  "occurredDateLabel": "2026-11-18〜2026-11-22",
+  "detectedDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "認証ソフトウェアの脆弱性を悪用",
+    "status": "confirmed"
+  },
+  "summary": "登録情報2,274件の漏えいを確認。うち2件は申出情報も漏えいした。",
+  "affectedData": [
+    "登録氏名・メールアドレス・所属先。",
+    "内数の申出情報には住所・生年月日・電話番号。"
+  ],
+  "counts": [
+    {
+      "value": 2274,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "漏えいが確認されたアカウント情報",
+      "approximate": false
+    },
+    {
+      "value": 2,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "申出情報も含む件数（2,274件の内数）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "調査票情報は当該システムで扱っていない。ログイン用パスワードは漏えいしていないと公表。",
+    "12月1日は運用管理機関から検知の報告を受けた日。漏えいの確認日は公表資料で特定できない。"
+  ],
+  "sources": [
+    {
+      "title": "総務省統計局：12月11日公表",
+      "url": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
+      "publishedDate": "2026-12-11"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-18",
+      "label": "不正アクセス期間の開始",
+      "kind": "occurrence",
+      "summary": "公表範囲は11月18日〜22日。",
+      "sourceUrl": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf"
+    },
+    {
+      "date": "2026-12-01",
+      "label": "検知の報告を受けサービス停止",
+      "kind": "update",
+      "summary": "総務省統計局が調査を進めた。",
+      "sourceUrl": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "登録情報の漏えいと対象範囲を公表。",
+      "sourceUrl": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-11-18〜2026-11-22",
+      "note": "公表された不正アクセスの期間。",
+      "sourceUrl": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
+      "reviewedDate": "2026-12-13",
+      "startDate": "2026-11-18",
+      "endDate": "2026-11-22"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "情報流出の初確認日。検知・公表と区別。",
+      "sourceUrl": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
+      "reviewedDate": "2026-12-13"
+    }
+  }
+}
