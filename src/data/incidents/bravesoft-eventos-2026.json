@@ -1,0 +1,88 @@
+{
+  "id": "bravesoft-eventos-2026",
+  "company": "bravesoft株式会社",
+  "geography": "日本",
+  "title": "イベント運営サービス「eventos」への不正アクセス",
+  "announcementDate": "2026-12-11",
+  "updatedDate": "2026-12-11",
+  "statusAsOfDate": "2026-12-11",
+  "lastVerifiedDate": "2026-12-13",
+  "occurredDate": "2026-12-08",
+  "occurredDateLabel": "2026-12-08〜2026-12-09",
+  "detectedDate": "2026-12-10",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "管理用アカウントへの不正ログイン",
+    "status": "confirmed"
+  },
+  "summary": "事業者は不正アクセスと情報流出を確認。個人情報約198万件は漏えいした可能性のある範囲で、確定件数・人数ではない。",
+  "affectedData": [
+    "利用企業担当者と会員の氏名、連絡先、イベント登録情報など。"
+  ],
+  "counts": [
+    {
+      "value": 1980000,
+      "unit": "件",
+      "status": "possible",
+      "label": "流出した可能性のある個人情報",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "74社は接続用の鍵を通じた会員情報の取得を確認した利用企業数で、漏えい人数ではない。",
+    "カード番号とパスワードは流出対象外と公表。情報の不正利用は公表時点で未確認。"
+  ],
+  "sources": [
+    {
+      "title": "bravesoft株式会社：12月11日公表",
+      "url": "https://bravesoft.co.jp/news/20261211/",
+      "publishedDate": "2026-12-11"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "label": "管理画面への不正ログイン",
+      "kind": "occurrence",
+      "summary": "利用企業に関する情報に不正アクセス。",
+      "sourceUrl": "https://bravesoft.co.jp/news/20261211/"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "不正アクセス・流出を確認",
+      "kind": "update",
+      "summary": "事業者が調査で確認し、アクセス制限と接続用の鍵の入れ替えを実施。",
+      "sourceUrl": "https://bravesoft.co.jp/news/20261211/"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "個人情報の影響範囲は調査中。",
+      "sourceUrl": "https://bravesoft.co.jp/news/20261211/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-08〜2026-12-09",
+      "note": "公表された不正アクセスの期間。",
+      "sourceUrl": "https://bravesoft.co.jp/news/20261211/",
+      "reviewedDate": "2026-12-13",
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-09"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-10",
+      "note": "情報流出の初確認日。検知・公表と区別。",
+      "sourceUrl": "https://bravesoft.co.jp/news/20261211/",
+      "reviewedDate": "2026-12-13",
+      "startDate": "2026-12-10"
+    }
+  }
+}
