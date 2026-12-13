@@ -4,9 +4,9 @@
   "geography": "日本",
   "title": "楽天証券の検証環境で顧客情報の漏えいを確認",
   "announcementDate": "2026-11-17",
-  "updatedDate": "2026-12-04",
-  "statusAsOfDate": "2026-12-04",
-  "lastVerifiedDate": "2026-12-05",
+  "updatedDate": "2026-12-11",
+  "statusAsOfDate": "2026-12-11",
+  "lastVerifiedDate": "2026-12-13",
   "occurredDate": "2026-10-27",
   "occurredDateLabel": "2026-10-27（不正アクセス開始）",
   "detectedDate": "2026-11-16",
@@ -19,7 +19,7 @@
     "label": "検証環境への不正アクセス",
     "status": "confirmed"
   },
-  "summary": "11月17日に漏えいのおそれを公表し、24日に外部持ち出しの確認範囲を発表。12月4日に、検証環境で使用したマスキングされていない顧客データの漏えい経緯と対策を公表した。",
+  "summary": "11月17日に漏えいのおそれを公表し、24日に外部持ち出しの確認範囲を発表。12月4日に、検証環境で使用したマスキングされていない顧客データの漏えい経緯と対策を公表した。 12月11日の第4報は、個人情報と資産・年収情報等の両方が対象となる約271万件へのお詫びの支払い方針と、再発防止の進捗を公表した。",
   "affectedData": [
     "顧客コード・ログインIDのほか、一部範囲で氏名・連絡先・口座・申告情報など。"
   ],
@@ -55,7 +55,8 @@
   ],
   "caveats": [
     "件数、口座数、人数を同一視せず合算しない。ログインIDは楽天IDとは別。",
-    "第3報の時点でログインパスワードと取引暗証番号の漏えい、顧客口座の不正アクセス・取引、本番基幹DBの侵入・持ち出しは未確認。"
+    "第3報の時点でログインパスワードと取引暗証番号の漏えい、顧客口座の不正アクセス・取引、本番基幹DBの侵入・持ち出しは未確認。",
+    "約271万件は第4報のお詫びの対象範囲（個人情報に加え、商品別資産・申告年収・申告資産のいずれかが漏えい）。既存の漏えい件数に加算せず、支払い済みともみなさない。委託先KARTEの事案とは別。"
   ],
   "sources": [
     {
@@ -72,6 +73,11 @@
       "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
       "title": "楽天証券：情報漏えい第3報",
       "publishedDate": "2026-12-04"
+    },
+    {
+      "url": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026121101.pdf",
+      "title": "楽天証券：お客様情報漏えいに関する取り組み進捗と対応（第4報）",
+      "publishedDate": "2026-12-11"
     }
   ],
   "timeline": [
@@ -109,6 +115,13 @@
       "summary": "検証環境の管理不備、漏えい経緯と再発防止対応を発表。",
       "sourceUrl": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
       "kind": "update"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "第4報でお詫びの支払い方針を公表",
+      "kind": "update",
+      "summary": "個人情報と資産・年収情報等の両方が漏えいした約271万件を対象に、1人あたり2,000円相当を支払う方針を発表。支払い方法は決定後に個別案内予定。",
+      "sourceUrl": "https://www.rakuten-sec.co.jp/web/company/newsrelease/pdf/press2026121101.pdf"
     }
   ],
   "eventDates": {
