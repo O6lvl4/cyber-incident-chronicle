@@ -1,0 +1,75 @@
+{
+  "reportDateJst": "2026-12-14",
+  "checkedAt": "2026-12-13T21:39:23Z",
+  "corporate": {
+    "scope": "日本企業の公式発表・続報の選定確認。網羅ではない。",
+    "window": [
+      "2026-12-11",
+      "2026-12-14"
+    ],
+    "added": [],
+    "updated": [
+      "sourcenext-members-api-2026",
+      "rakuten-securities-staging-2026"
+    ],
+    "deferred": [
+      "つなぐネットとゴールドウインの公式報を確認したが法人・事案の登録照合が未完了。NHN テコラスは公式ページの続報と既存記録の照合未完了。"
+    ]
+  },
+  "library": {
+    "displayedRecords": 20379,
+    "publication": "固定版・成功取得点を保持。原本の全件照合と全表示経路の防御向け項目確認は未完了。",
+    "githubReviewed": {
+      "status": "path-delta-obtained",
+      "previousObservedSha": "a5e12f0a7e89210fd6598953c9eb3ebf57b3cde8",
+      "observedSha": "7ceb40af5661455caac4b50fb0f18094ba35cb76",
+      "counts": {
+        "modified": 6,
+        "added": 185
+      },
+      "limit": "比較APIのパス件数。全件取込、または対象脆弱性の件数ではない。"
+    },
+    "osv": {
+      "status": "modification-index-obtained",
+      "source": "https://storage.googleapis.com/osv-vulnerabilities/modified_id.csv",
+      "windowStart": "2026-12-11T18:00:00Z",
+      "counts": {
+        "PyPI": 22,
+        "npm": 45,
+        "Packagist": 5,
+        "RubyGems": 10,
+        "Maven": 2,
+        "NuGet": 9,
+        "Go": 9,
+        "crates.io": 2
+      },
+      "limit": "索引行数。個別原本との差分・撤回の照合未完了。"
+    },
+    "jvn": {
+      "status": "rss-obtained",
+      "source": "https://jvn.jp/rss/jvn.rdf"
+    },
+    "candidate": "Vite CVE-2026-140097 / GHSA-p4f5-76q4-ffq7: KEV公式ミラー掲載。OSVとGitHub Advisory APIの個別照会はともにHTTP 404。固定版への追加と別名照合は保留。"
+  },
+  "products": {
+    "scope": "CISA KEV公式ミラー、IPA、JPCERT/CC、JVNの選定確認。",
+    "added": [],
+    "updated": [
+      "CVE-2026-105519"
+    ],
+    "kev": {
+      "mirrorStatus": "obtained",
+      "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "dateReleased": "2026-12-11T20:18:40.5654Z",
+      "canonicalStatus": "http-403"
+    },
+    "independentChecks": [
+      "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "https://www.jpcert.or.jp/at/2026.html",
+      "https://jvn.jp/rss/jvn.rdf"
+    ],
+    "deferred": [
+      "TeamCityとFortinetは前回からの保留。開発元公表日または影響版別対処の確認が必要。"
+    ]
+  }
+}
