@@ -91,15 +91,15 @@ import record87 from './entities/rohto-pharmaceutical.json' with { type: 'json' 
 import record88 from './entities/rvsta.json' with { type: 'json' };
 import record89 from './entities/ryohin-muji-app.json' with { type: 'json' };
 import record90 from './entities/ryomo-systems.json' with { type: 'json' };
-import record91 from './entities/sagawa-express.json' with { type: 'json' };
-import record92 from './entities/sakiyomi-business-mail-2026.json' with { type: 'json' };
-import record93 from './entities/sakura-internet.json' with { type: 'json' };
-import record94 from './entities/sammy-networks.json' with { type: 'json' };
-import record95 from './entities/sankei-shimbun.json' with { type: 'json' };
-import record96 from './entities/scala-communications.json' with { type: 'json' };
-import record97 from './entities/schoo.json' with { type: 'json' };
-import record98 from './entities/second-retailing.json' with { type: 'json' };
-import record99 from './entities/seed.json' with { type: 'json' };
+import record91 from './entities/sadokisen.json' with { type: 'json' };
+import record92 from './entities/sagawa-express.json' with { type: 'json' };
+import record93 from './entities/sakiyomi-business-mail-2026.json' with { type: 'json' };
+import record94 from './entities/sakura-internet.json' with { type: 'json' };
+import record95 from './entities/sammy-networks.json' with { type: 'json' };
+import record96 from './entities/sankei-shimbun.json' with { type: 'json' };
+import record97 from './entities/scala-communications.json' with { type: 'json' };
+import record98 from './entities/schoo.json' with { type: 'json' };
+import record99 from './entities/second-retailing.json' with { type: 'json' };
 
 export const ENTITIES_PART_3 = {
   "mhlw-tomoiku-2026": record0,
@@ -193,13 +193,13 @@ export const ENTITIES_PART_3 = {
   "rvsta": record88,
   "ryohin-muji-app": record89,
   "ryomo-systems": record90,
-  "sagawa-express": record91,
-  "sakiyomi-business-mail-2026": record92,
-  "sakura-internet": record93,
-  "sammy-networks": record94,
-  "sankei-shimbun": record95,
-  "scala-communications": record96,
-  "schoo": record97,
-  "second-retailing": record98,
-  "seed": record99,
+  "sadokisen": record91,
+  "sagawa-express": record92,
+  "sakiyomi-business-mail-2026": record93,
+  "sakura-internet": record94,
+  "sammy-networks": record95,
+  "sankei-shimbun": record96,
+  "scala-communications": record97,
+  "schoo": record98,
+  "second-retailing": record99,
 } as Record<string, EntityClassification>;
