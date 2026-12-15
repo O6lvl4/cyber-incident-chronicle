@@ -2,36 +2,44 @@
   "id": "sadokisen-customer-server-2026",
   "company": "佐渡汽船株式会社",
   "geography": "日本",
-  "title": "会員情報の漏えいのおそれを公表",
+  "title": "電話番号の漏えいを確認、影響のおそれのある範囲を拡大",
   "announcementDate": "2026-12-11",
-  "updatedDate": "2026-12-11",
-  "statusAsOfDate": "2026-12-11",
-  "lastVerifiedDate": "2026-12-15",
+  "updatedDate": "2026-12-15",
+  "statusAsOfDate": "2026-12-15",
+  "lastVerifiedDate": "2026-12-16",
   "occurredDate": null,
   "occurredDateLabel": "未公表・不明",
   "impactTypes": [
     "leak",
     "unauthorizedAccess"
   ],
-  "disclosureStatus": "possible",
+  "disclosureStatus": "confirmed",
   "attackMethod": {
     "label": "第三者による不正アクセス",
     "status": "unknown"
   },
-  "summary": "一部サーバーが第三者の不正アクセスを受け、12月11日に会員情報の漏えいのおそれが判明した。漏えいの有無・対象範囲と原因は調査中。",
+  "summary": "一部サーバーへの不正アクセスを受け、佐渡汽船は第2報で電話番号の漏えいを確認したと公表。氏名などとひも付いた漏えいは未確認。調査対象は過去の会員や会員登録なしで乗船券を予約・購入した利用者にも拡大した。",
   "affectedData": [
-    "会員の氏名、メールアドレス、電話番号、郵便番号。"
+    "漏えい確認：電話番号。氏名やメールアドレスなどとのひも付きは未確認。",
+    "漏えいのおそれ：会員登録歴のある利用者の氏名、性別、生年月日、郵便番号、住所、メールアドレス、暗号化されたパスワード、車両番号、予約・乗船情報。",
+    "漏えいのおそれ：非会員で乗船券を予約・購入した利用者の氏名、予約・乗船情報。"
   ],
   "counts": [],
   "caveats": [
-    "カード情報は同社で保持しておらず対象外。件数および不正アクセスの発生日は公表資料から特定できない。",
-    "情報の悪用は公表時点で未確認。"
+    "対象期間は2012年3月2日から2026年12月10日。人数・件数は公表資料で未確認。",
+    "クレジットカード情報は同社で保持しておらず対象外。",
+    "情報の悪用は第2報時点で未確認。電話番号の漏えいを確認した具体的な日付は公表されていない。"
   ],
   "sources": [
     {
       "url": "https://www.sadokisen.co.jp/news/20261211-2/",
       "title": "佐渡汽船：個人情報漏えいの可能性と対応",
       "publishedDate": "2026-12-11"
+    },
+    {
+      "url": "https://www.sadokisen.co.jp/news/20261215-2/",
+      "title": "佐渡汽船：不正アクセスによる個人情報の漏えい（第2報）",
+      "publishedDate": "2026-12-15"
     }
   ],
   "timeline": [
@@ -41,6 +49,13 @@
       "kind": "disclosure",
       "summary": "対象サーバーを遮断。漏えいの有無と範囲を調査中。",
       "sourceUrl": "https://www.sadokisen.co.jp/news/20261211-2/"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "第2報で電話番号の漏えいを公表",
+      "kind": "disclosure",
+      "summary": "電話番号の漏えいを確認。過去の会員と会員登録なしの予約・購入者にも調査対象を拡大。",
+      "sourceUrl": "https://www.sadokisen.co.jp/news/20261215-2/"
     }
   ],
   "eventDates": {
@@ -54,9 +69,9 @@
     "damageConfirmed": {
       "precision": "unknown",
       "label": "未公表・不明",
-      "note": "漏えいの確定日を確認できない。",
-      "sourceUrl": "https://www.sadokisen.co.jp/news/20261211-2/",
-      "reviewedDate": "2026-12-15"
+      "note": "12月15日の第2報で確認を公表したが、電話番号の漏えいを確認した日は明記されていない。",
+      "sourceUrl": "https://www.sadokisen.co.jp/news/20261215-2/",
+      "reviewedDate": "2026-12-16"
     }
   }
 }

@@ -64,42 +64,42 @@ import record60 from './attack-classifications/keio-ransomware-2026.json' with {
 import record61 from './attack-classifications/khobho-hassha-allright-api-2026.json' with { type: 'json' };
 import record62 from './attack-classifications/kindal-customer-export-2026.json' with { type: 'json' };
 import record63 from './attack-classifications/kingprinters-system-2026.json' with { type: 'json' };
-import record64 from './attack-classifications/kinokuniya-fujisan-delivery-2023.json' with { type: 'json' };
-import record65 from './attack-classifications/kodansha-beck-mail-2026.json' with { type: 'json' };
-import record66 from './attack-classifications/kokumin-party-support-form-2026.json' with { type: 'json' };
-import record67 from './attack-classifications/kokuyo-2023.json' with { type: 'json' };
-import record68 from './attack-classifications/komoju-payment-crm-2026.json' with { type: 'json' };
-import record69 from './attack-classifications/kubell-secure-samba-2026.json' with { type: 'json' };
-import record70 from './attack-classifications/kufu-machitalk-2026.json' with { type: 'json' };
-import record71 from './attack-classifications/kufu-zaim-tampering-2026.json' with { type: 'json' };
-import record72 from './attack-classifications/kurashiki-hampu-2023.json' with { type: 'json' };
-import record73 from './attack-classifications/kyuden-td-electricity-data-2026.json' with { type: 'json' };
-import record74 from './attack-classifications/kyusai-callcenter-2025.json' with { type: 'json' };
-import record75 from './attack-classifications/lafool-ashita-survey-2026.json' with { type: 'json' };
-import record76 from './attack-classifications/lakeel-aws-2026.json' with { type: 'json' };
-import record77 from './attack-classifications/lashinbang-2026.json' with { type: 'json' };
-import record78 from './attack-classifications/laurel-2025.json' with { type: 'json' };
-import record79 from './attack-classifications/lawson-id-2026.json' with { type: 'json' };
-import record80 from './attack-classifications/lawson-mail-server-2026.json' with { type: 'json' };
-import record81 from './attack-classifications/lean-body-metabase-2026.json' with { type: 'json' };
-import record82 from './attack-classifications/legoland-hotel-booking-2026.json' with { type: 'json' };
-import record83 from './attack-classifications/lifenet-kddi-linked-system-2026.json' with { type: 'json' };
-import record84 from './attack-classifications/line-yahoo-2023.json' with { type: 'json' };
-import record85 from './attack-classifications/livable-insider-2024.json' with { type: 'json' };
-import record86 from './attack-classifications/longrun-confetti-2026.json' with { type: 'json' };
-import record87 from './attack-classifications/m3-mrkun-2026.json' with { type: 'json' };
-import record88 from './attack-classifications/manaable-training-platform-2026.json' with { type: 'json' };
-import record89 from './attack-classifications/maruki-medical-systems-2026.json' with { type: 'json' };
-import record90 from './attack-classifications/matsuya-app-order-2026.json' with { type: 'json' };
-import record91 from './attack-classifications/mazda-2026-03-19.json' with { type: 'json' };
-import record92 from './attack-classifications/mbs-mbsflight-2026.json' with { type: 'json' };
-import record93 from './attack-classifications/mcdonalds-japan-app-2026.json' with { type: 'json' };
-import record94 from './attack-classifications/medley-atlink-2026.json' with { type: 'json' };
-import record95 from './attack-classifications/meetsmore-own-service-2026.json' with { type: 'json' };
-import record96 from './attack-classifications/mext-procurement-2026.json' with { type: 'json' };
-import record97 from './attack-classifications/mhlw-tomoiku-2026.json' with { type: 'json' };
-import record98 from './attack-classifications/mimaru-asakusa-booking-2023.json' with { type: 'json' };
-import record99 from './attack-classifications/minkabu-asset-planner-2026.json' with { type: 'json' };
+import record64 from './attack-classifications/kinjiro-enterprise-cloud-2026.json' with { type: 'json' };
+import record65 from './attack-classifications/kinokuniya-fujisan-delivery-2023.json' with { type: 'json' };
+import record66 from './attack-classifications/kodansha-beck-mail-2026.json' with { type: 'json' };
+import record67 from './attack-classifications/kokumin-party-support-form-2026.json' with { type: 'json' };
+import record68 from './attack-classifications/kokuyo-2023.json' with { type: 'json' };
+import record69 from './attack-classifications/komoju-payment-crm-2026.json' with { type: 'json' };
+import record70 from './attack-classifications/kubell-secure-samba-2026.json' with { type: 'json' };
+import record71 from './attack-classifications/kufu-machitalk-2026.json' with { type: 'json' };
+import record72 from './attack-classifications/kufu-zaim-tampering-2026.json' with { type: 'json' };
+import record73 from './attack-classifications/kurashiki-hampu-2023.json' with { type: 'json' };
+import record74 from './attack-classifications/kyuden-td-electricity-data-2026.json' with { type: 'json' };
+import record75 from './attack-classifications/kyusai-callcenter-2025.json' with { type: 'json' };
+import record76 from './attack-classifications/lafool-ashita-survey-2026.json' with { type: 'json' };
+import record77 from './attack-classifications/lakeel-aws-2026.json' with { type: 'json' };
+import record78 from './attack-classifications/lashinbang-2026.json' with { type: 'json' };
+import record79 from './attack-classifications/laurel-2025.json' with { type: 'json' };
+import record80 from './attack-classifications/lawson-id-2026.json' with { type: 'json' };
+import record81 from './attack-classifications/lawson-mail-server-2026.json' with { type: 'json' };
+import record82 from './attack-classifications/lean-body-metabase-2026.json' with { type: 'json' };
+import record83 from './attack-classifications/legoland-hotel-booking-2026.json' with { type: 'json' };
+import record84 from './attack-classifications/lifenet-kddi-linked-system-2026.json' with { type: 'json' };
+import record85 from './attack-classifications/line-yahoo-2023.json' with { type: 'json' };
+import record86 from './attack-classifications/livable-insider-2024.json' with { type: 'json' };
+import record87 from './attack-classifications/longrun-confetti-2026.json' with { type: 'json' };
+import record88 from './attack-classifications/m3-mrkun-2026.json' with { type: 'json' };
+import record89 from './attack-classifications/manaable-training-platform-2026.json' with { type: 'json' };
+import record90 from './attack-classifications/maruki-medical-systems-2026.json' with { type: 'json' };
+import record91 from './attack-classifications/matsuya-app-order-2026.json' with { type: 'json' };
+import record92 from './attack-classifications/mazda-2026-03-19.json' with { type: 'json' };
+import record93 from './attack-classifications/mbs-mbsflight-2026.json' with { type: 'json' };
+import record94 from './attack-classifications/mcdonalds-japan-app-2026.json' with { type: 'json' };
+import record95 from './attack-classifications/medley-atlink-2026.json' with { type: 'json' };
+import record96 from './attack-classifications/meetsmore-own-service-2026.json' with { type: 'json' };
+import record97 from './attack-classifications/mext-procurement-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/mhlw-tomoiku-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/mimaru-asakusa-booking-2023.json' with { type: 'json' };
 
 export const ATTACKS_PART_2 = {
   "gdo-account-nov-2026": record0,
@@ -166,40 +166,40 @@ export const ATTACKS_PART_2 = {
   "khobho-hassha-allright-api-2026": record61,
   "kindal-customer-export-2026": record62,
   "kingprinters-system-2026": record63,
-  "kinokuniya-fujisan-delivery-2023": record64,
-  "kodansha-beck-mail-2026": record65,
-  "kokumin-party-support-form-2026": record66,
-  "kokuyo-2023": record67,
-  "komoju-payment-crm-2026": record68,
-  "kubell-secure-samba-2026": record69,
-  "kufu-machitalk-2026": record70,
-  "kufu-zaim-tampering-2026": record71,
-  "kurashiki-hampu-2023": record72,
-  "kyuden-td-electricity-data-2026": record73,
-  "kyusai-callcenter-2025": record74,
-  "lafool-ashita-survey-2026": record75,
-  "lakeel-aws-2026": record76,
-  "lashinbang-2026": record77,
-  "laurel-2025": record78,
-  "lawson-id-2026": record79,
-  "lawson-mail-server-2026": record80,
-  "lean-body-metabase-2026": record81,
-  "legoland-hotel-booking-2026": record82,
-  "lifenet-kddi-linked-system-2026": record83,
-  "line-yahoo-2023": record84,
-  "livable-insider-2024": record85,
-  "longrun-confetti-2026": record86,
-  "m3-mrkun-2026": record87,
-  "manaable-training-platform-2026": record88,
-  "maruki-medical-systems-2026": record89,
-  "matsuya-app-order-2026": record90,
-  "mazda-2026-03-19": record91,
-  "mbs-mbsflight-2026": record92,
-  "mcdonalds-japan-app-2026": record93,
-  "medley-atlink-2026": record94,
-  "meetsmore-own-service-2026": record95,
-  "mext-procurement-2026": record96,
-  "mhlw-tomoiku-2026": record97,
-  "mimaru-asakusa-booking-2023": record98,
-  "minkabu-asset-planner-2026": record99,
+  "kinjiro-enterprise-cloud-2026": record64,
+  "kinokuniya-fujisan-delivery-2023": record65,
+  "kodansha-beck-mail-2026": record66,
+  "kokumin-party-support-form-2026": record67,
+  "kokuyo-2023": record68,
+  "komoju-payment-crm-2026": record69,
+  "kubell-secure-samba-2026": record70,
+  "kufu-machitalk-2026": record71,
+  "kufu-zaim-tampering-2026": record72,
+  "kurashiki-hampu-2023": record73,
+  "kyuden-td-electricity-data-2026": record74,
+  "kyusai-callcenter-2025": record75,
+  "lafool-ashita-survey-2026": record76,
+  "lakeel-aws-2026": record77,
+  "lashinbang-2026": record78,
+  "laurel-2025": record79,
+  "lawson-id-2026": record80,
+  "lawson-mail-server-2026": record81,
+  "lean-body-metabase-2026": record82,
+  "legoland-hotel-booking-2026": record83,
+  "lifenet-kddi-linked-system-2026": record84,
+  "line-yahoo-2023": record85,
+  "livable-insider-2024": record86,
+  "longrun-confetti-2026": record87,
+  "m3-mrkun-2026": record88,
+  "manaable-training-platform-2026": record89,
+  "maruki-medical-systems-2026": record90,
+  "matsuya-app-order-2026": record91,
+  "mazda-2026-03-19": record92,
+  "mbs-mbsflight-2026": record93,
+  "mcdonalds-japan-app-2026": record94,
+  "medley-atlink-2026": record95,
+  "meetsmore-own-service-2026": record96,
+  "mext-procurement-2026": record97,
+  "mhlw-tomoiku-2026": record98,
+  "mimaru-asakusa-booking-2023": record99,
 } as Record<string, AttackClassification>;
