@@ -13,93 +13,93 @@ import record9 from './entities/gmo-pepabo.json' with { type: 'json' };
 import record10 from './entities/gmo-research-ai.json' with { type: 'json' };
 import record11 from './entities/gmo-trustlogin-unidentified.json' with { type: 'json' };
 import record12 from './entities/golf-digest-online.json' with { type: 'json' };
-import record13 from './entities/goodsmile-official-shop.json' with { type: 'json' };
-import record14 from './entities/goqsystem.json' with { type: 'json' };
-import record15 from './entities/greenmonster.json' with { type: 'json' };
-import record16 from './entities/hana-cupid.json' with { type: 'json' };
-import record17 from './entities/hanshin-expressway.json' with { type: 'json' };
-import record18 from './entities/harada.json' with { type: 'json' };
-import record19 from './entities/helpfeel.json' with { type: 'json' };
-import record20 from './entities/hi-ho.json' with { type: 'json' };
-import record21 from './entities/his-thailand.json' with { type: 'json' };
-import record22 from './entities/hj-holdings.json' with { type: 'json' };
-import record23 from './entities/hokan.json' with { type: 'json' };
-import record24 from './entities/hokkoku-bank-visit-2026.json' with { type: 'json' };
-import record25 from './entities/hotelmonterey-activalues-2026.json' with { type: 'json' };
-import record26 from './entities/hoya.json' with { type: 'json' };
-import record27 from './entities/huistenbosch.json' with { type: 'json' };
-import record28 from './entities/idc-frontier.json' with { type: 'json' };
-import record29 from './entities/iij.json' with { type: 'json' };
-import record30 from './entities/ikegami.json' with { type: 'json' };
-import record31 from './entities/ill-cross-point-api.json' with { type: 'json' };
-import record32 from './entities/imaginate.json' with { type: 'json' };
-import record33 from './entities/infcurion.json' with { type: 'json' };
-import record34 from './entities/infonet.json' with { type: 'json' };
-import record35 from './entities/internet-disclosure.json' with { type: 'json' };
-import record36 from './entities/ir-ishikawa-railway.json' with { type: 'json' };
-import record37 from './entities/irisplaza-ec.json' with { type: 'json' };
-import record38 from './entities/iseto.json' with { type: 'json' };
-import record39 from './entities/ishikawa-computer-center.json' with { type: 'json' };
-import record40 from './entities/istyle-cosme-commonid.json' with { type: 'json' };
-import record41 from './entities/ites.json' with { type: 'json' };
-import record42 from './entities/iwaicosmo-securities.json' with { type: 'json' };
-import record43 from './entities/jaea.json' with { type: 'json' };
-import record44 from './entities/jal.json' with { type: 'json' };
-import record45 from './entities/japan-football-association.json' with { type: 'json' };
-import record46 from './entities/japan-post-holdings.json' with { type: 'json' };
-import record47 from './entities/japan-post.json' with { type: 'json' };
-import record48 from './entities/japanticket-external-analytics.json' with { type: 'json' };
-import record49 from './entities/jb-honshi.json' with { type: 'json' };
-import record50 from './entities/jcom.json' with { type: 'json' };
-import record51 from './entities/jera.json' with { type: 'json' };
-import record52 from './entities/jetro.json' with { type: 'json' };
-import record53 from './entities/jgc-digital.json' with { type: 'json' };
-import record54 from './entities/jnsa.json' with { type: 'json' };
-import record55 from './entities/jogmec.json' with { type: 'json' };
-import record56 from './entities/joshin.json' with { type: 'json' };
-import record57 from './entities/jtech-rokkasho.json' with { type: 'json' };
-import record58 from './entities/kadokawa.json' with { type: 'json' };
-import record59 from './entities/kanamoto.json' with { type: 'json' };
-import record60 from './entities/kantsu.json' with { type: 'json' };
-import record61 from './entities/kddi.json' with { type: 'json' };
-import record62 from './entities/keio.json' with { type: 'json' };
-import record63 from './entities/khobho.json' with { type: 'json' };
-import record64 from './entities/kindal.json' with { type: 'json' };
-import record65 from './entities/kingprinters.json' with { type: 'json' };
-import record66 from './entities/kinjiro.json' with { type: 'json' };
-import record67 from './entities/kinokuniya.json' with { type: 'json' };
-import record68 from './entities/kirin-holdings.json' with { type: 'json' };
-import record69 from './entities/kodansha-beck.json' with { type: 'json' };
-import record70 from './entities/kojima.json' with { type: 'json' };
-import record71 from './entities/kokumin-party.json' with { type: 'json' };
-import record72 from './entities/kokuyo.json' with { type: 'json' };
-import record73 from './entities/komoju.json' with { type: 'json' };
-import record74 from './entities/kubell-storage.json' with { type: 'json' };
-import record75 from './entities/kufu-company.json' with { type: 'json' };
-import record76 from './entities/kurashiki-hampu.json' with { type: 'json' };
-import record77 from './entities/kyusai.json' with { type: 'json' };
-import record78 from './entities/kyushu-electric-transmission.json' with { type: 'json' };
-import record79 from './entities/lafool.json' with { type: 'json' };
-import record80 from './entities/lakeel.json' with { type: 'json' };
-import record81 from './entities/lashinbang.json' with { type: 'json' };
-import record82 from './entities/laurel.json' with { type: 'json' };
-import record83 from './entities/lawson.json' with { type: 'json' };
-import record84 from './entities/lean-body.json' with { type: 'json' };
-import record85 from './entities/legalon-technologies.json' with { type: 'json' };
-import record86 from './entities/legoland-japan.json' with { type: 'json' };
-import record87 from './entities/lifenet.json' with { type: 'json' };
-import record88 from './entities/lindt-japan.json' with { type: 'json' };
-import record89 from './entities/line-yahoo.json' with { type: 'json' };
-import record90 from './entities/longrun-planning.json' with { type: 'json' };
-import record91 from './entities/m3.json' with { type: 'json' };
-import record92 from './entities/manaable.json' with { type: 'json' };
-import record93 from './entities/maruki-medical-systems.json' with { type: 'json' };
-import record94 from './entities/matsuya-app-order.json' with { type: 'json' };
-import record95 from './entities/mazda.json' with { type: 'json' };
-import record96 from './entities/mbs.json' with { type: 'json' };
-import record97 from './entities/mcdonalds-japan.json' with { type: 'json' };
-import record98 from './entities/medley.json' with { type: 'json' };
-import record99 from './entities/meetsmore-own-service-2026.json' with { type: 'json' };
+import record13 from './entities/golfdo-inquiries-2026.json' with { type: 'json' };
+import record14 from './entities/goodsmile-official-shop.json' with { type: 'json' };
+import record15 from './entities/goqsystem.json' with { type: 'json' };
+import record16 from './entities/greenmonster.json' with { type: 'json' };
+import record17 from './entities/hana-cupid.json' with { type: 'json' };
+import record18 from './entities/hanshin-expressway.json' with { type: 'json' };
+import record19 from './entities/harada.json' with { type: 'json' };
+import record20 from './entities/helpfeel.json' with { type: 'json' };
+import record21 from './entities/hi-ho.json' with { type: 'json' };
+import record22 from './entities/his-thailand.json' with { type: 'json' };
+import record23 from './entities/hj-holdings.json' with { type: 'json' };
+import record24 from './entities/hokan.json' with { type: 'json' };
+import record25 from './entities/hokkoku-bank-visit-2026.json' with { type: 'json' };
+import record26 from './entities/hotelmonterey-activalues-2026.json' with { type: 'json' };
+import record27 from './entities/hoya.json' with { type: 'json' };
+import record28 from './entities/huistenbosch.json' with { type: 'json' };
+import record29 from './entities/idc-frontier.json' with { type: 'json' };
+import record30 from './entities/iij.json' with { type: 'json' };
+import record31 from './entities/ikegami.json' with { type: 'json' };
+import record32 from './entities/ill-cross-point-api.json' with { type: 'json' };
+import record33 from './entities/imaginate.json' with { type: 'json' };
+import record34 from './entities/infcurion.json' with { type: 'json' };
+import record35 from './entities/infonet.json' with { type: 'json' };
+import record36 from './entities/internet-disclosure.json' with { type: 'json' };
+import record37 from './entities/ir-ishikawa-railway.json' with { type: 'json' };
+import record38 from './entities/irisplaza-ec.json' with { type: 'json' };
+import record39 from './entities/iseto.json' with { type: 'json' };
+import record40 from './entities/ishikawa-computer-center.json' with { type: 'json' };
+import record41 from './entities/istyle-cosme-commonid.json' with { type: 'json' };
+import record42 from './entities/ites.json' with { type: 'json' };
+import record43 from './entities/iwaicosmo-securities.json' with { type: 'json' };
+import record44 from './entities/jaea.json' with { type: 'json' };
+import record45 from './entities/jal.json' with { type: 'json' };
+import record46 from './entities/japan-football-association.json' with { type: 'json' };
+import record47 from './entities/japan-post-holdings.json' with { type: 'json' };
+import record48 from './entities/japan-post.json' with { type: 'json' };
+import record49 from './entities/japanticket-external-analytics.json' with { type: 'json' };
+import record50 from './entities/jb-honshi.json' with { type: 'json' };
+import record51 from './entities/jcom.json' with { type: 'json' };
+import record52 from './entities/jera.json' with { type: 'json' };
+import record53 from './entities/jetro.json' with { type: 'json' };
+import record54 from './entities/jgc-digital.json' with { type: 'json' };
+import record55 from './entities/jnsa.json' with { type: 'json' };
+import record56 from './entities/jogmec.json' with { type: 'json' };
+import record57 from './entities/joshin.json' with { type: 'json' };
+import record58 from './entities/jtech-rokkasho.json' with { type: 'json' };
+import record59 from './entities/kadokawa.json' with { type: 'json' };
+import record60 from './entities/kanamoto.json' with { type: 'json' };
+import record61 from './entities/kantsu.json' with { type: 'json' };
+import record62 from './entities/kddi.json' with { type: 'json' };
+import record63 from './entities/keio.json' with { type: 'json' };
+import record64 from './entities/khobho.json' with { type: 'json' };
+import record65 from './entities/kindal.json' with { type: 'json' };
+import record66 from './entities/kingprinters.json' with { type: 'json' };
+import record67 from './entities/kinjiro.json' with { type: 'json' };
+import record68 from './entities/kinokuniya.json' with { type: 'json' };
+import record69 from './entities/kirin-holdings.json' with { type: 'json' };
+import record70 from './entities/kodansha-beck.json' with { type: 'json' };
+import record71 from './entities/kojima.json' with { type: 'json' };
+import record72 from './entities/kokumin-party.json' with { type: 'json' };
+import record73 from './entities/kokuyo.json' with { type: 'json' };
+import record74 from './entities/komoju.json' with { type: 'json' };
+import record75 from './entities/kubell-storage.json' with { type: 'json' };
+import record76 from './entities/kufu-company.json' with { type: 'json' };
+import record77 from './entities/kurashiki-hampu.json' with { type: 'json' };
+import record78 from './entities/kyusai.json' with { type: 'json' };
+import record79 from './entities/kyushu-electric-transmission.json' with { type: 'json' };
+import record80 from './entities/lafool.json' with { type: 'json' };
+import record81 from './entities/lakeel.json' with { type: 'json' };
+import record82 from './entities/lashinbang.json' with { type: 'json' };
+import record83 from './entities/laurel.json' with { type: 'json' };
+import record84 from './entities/lawson.json' with { type: 'json' };
+import record85 from './entities/lean-body.json' with { type: 'json' };
+import record86 from './entities/legalon-technologies.json' with { type: 'json' };
+import record87 from './entities/legoland-japan.json' with { type: 'json' };
+import record88 from './entities/lifenet.json' with { type: 'json' };
+import record89 from './entities/lindt-japan.json' with { type: 'json' };
+import record90 from './entities/line-yahoo.json' with { type: 'json' };
+import record91 from './entities/longrun-planning.json' with { type: 'json' };
+import record92 from './entities/m3.json' with { type: 'json' };
+import record93 from './entities/manaable.json' with { type: 'json' };
+import record94 from './entities/maruki-medical-systems.json' with { type: 'json' };
+import record95 from './entities/matsuya-app-order.json' with { type: 'json' };
+import record96 from './entities/mazda.json' with { type: 'json' };
+import record97 from './entities/mbs.json' with { type: 'json' };
+import record98 from './entities/mcdonalds-japan.json' with { type: 'json' };
+import record99 from './entities/medley.json' with { type: 'json' };
 
 export const ENTITIES_PART_2 = {
   "gakken-holdings": record0,
@@ -115,91 +115,91 @@ export const ENTITIES_PART_2 = {
   "gmo-research-ai": record10,
   "gmo-trustlogin-unidentified": record11,
   "golf-digest-online": record12,
-  "goodsmile-official-shop": record13,
-  "goqsystem": record14,
-  "greenmonster": record15,
-  "hana-cupid": record16,
-  "hanshin-expressway": record17,
-  "harada": record18,
-  "helpfeel": record19,
-  "hi-ho": record20,
-  "his-thailand": record21,
-  "hj-holdings": record22,
-  "hokan": record23,
-  "hokkoku-bank-visit-2026": record24,
-  "hotelmonterey-activalues-2026": record25,
-  "hoya": record26,
-  "huistenbosch": record27,
-  "idc-frontier": record28,
-  "iij": record29,
-  "ikegami": record30,
-  "ill-cross-point-api": record31,
-  "imaginate": record32,
-  "infcurion": record33,
-  "infonet": record34,
-  "internet-disclosure": record35,
-  "ir-ishikawa-railway": record36,
-  "irisplaza-ec": record37,
-  "iseto": record38,
-  "ishikawa-computer-center": record39,
-  "istyle-cosme-commonid": record40,
-  "ites": record41,
-  "iwaicosmo-securities": record42,
-  "jaea": record43,
-  "jal": record44,
-  "japan-football-association": record45,
-  "japan-post-holdings": record46,
-  "japan-post": record47,
-  "japanticket-external-analytics": record48,
-  "jb-honshi": record49,
-  "jcom": record50,
-  "jera": record51,
-  "jetro": record52,
-  "jgc-digital": record53,
-  "jnsa": record54,
-  "jogmec": record55,
-  "joshin": record56,
-  "jtech-rokkasho": record57,
-  "kadokawa": record58,
-  "kanamoto": record59,
-  "kantsu": record60,
-  "kddi": record61,
-  "keio": record62,
-  "khobho": record63,
-  "kindal": record64,
-  "kingprinters": record65,
-  "kinjiro": record66,
-  "kinokuniya": record67,
-  "kirin-holdings": record68,
-  "kodansha-beck": record69,
-  "kojima": record70,
-  "kokumin-party": record71,
-  "kokuyo": record72,
-  "komoju": record73,
-  "kubell-storage": record74,
-  "kufu-company": record75,
-  "kurashiki-hampu": record76,
-  "kyusai": record77,
-  "kyushu-electric-transmission": record78,
-  "lafool": record79,
-  "lakeel": record80,
-  "lashinbang": record81,
-  "laurel": record82,
-  "lawson": record83,
-  "lean-body": record84,
-  "legalon-technologies": record85,
-  "legoland-japan": record86,
-  "lifenet": record87,
-  "lindt-japan": record88,
-  "line-yahoo": record89,
-  "longrun-planning": record90,
-  "m3": record91,
-  "manaable": record92,
-  "maruki-medical-systems": record93,
-  "matsuya-app-order": record94,
-  "mazda": record95,
-  "mbs": record96,
-  "mcdonalds-japan": record97,
-  "medley": record98,
-  "meetsmore-own-service-2026": record99,
+  "golfdo-inquiries-2026": record13,
+  "goodsmile-official-shop": record14,
+  "goqsystem": record15,
+  "greenmonster": record16,
+  "hana-cupid": record17,
+  "hanshin-expressway": record18,
+  "harada": record19,
+  "helpfeel": record20,
+  "hi-ho": record21,
+  "his-thailand": record22,
+  "hj-holdings": record23,
+  "hokan": record24,
+  "hokkoku-bank-visit-2026": record25,
+  "hotelmonterey-activalues-2026": record26,
+  "hoya": record27,
+  "huistenbosch": record28,
+  "idc-frontier": record29,
+  "iij": record30,
+  "ikegami": record31,
+  "ill-cross-point-api": record32,
+  "imaginate": record33,
+  "infcurion": record34,
+  "infonet": record35,
+  "internet-disclosure": record36,
+  "ir-ishikawa-railway": record37,
+  "irisplaza-ec": record38,
+  "iseto": record39,
+  "ishikawa-computer-center": record40,
+  "istyle-cosme-commonid": record41,
+  "ites": record42,
+  "iwaicosmo-securities": record43,
+  "jaea": record44,
+  "jal": record45,
+  "japan-football-association": record46,
+  "japan-post-holdings": record47,
+  "japan-post": record48,
+  "japanticket-external-analytics": record49,
+  "jb-honshi": record50,
+  "jcom": record51,
+  "jera": record52,
+  "jetro": record53,
+  "jgc-digital": record54,
+  "jnsa": record55,
+  "jogmec": record56,
+  "joshin": record57,
+  "jtech-rokkasho": record58,
+  "kadokawa": record59,
+  "kanamoto": record60,
+  "kantsu": record61,
+  "kddi": record62,
+  "keio": record63,
+  "khobho": record64,
+  "kindal": record65,
+  "kingprinters": record66,
+  "kinjiro": record67,
+  "kinokuniya": record68,
+  "kirin-holdings": record69,
+  "kodansha-beck": record70,
+  "kojima": record71,
+  "kokumin-party": record72,
+  "kokuyo": record73,
+  "komoju": record74,
+  "kubell-storage": record75,
+  "kufu-company": record76,
+  "kurashiki-hampu": record77,
+  "kyusai": record78,
+  "kyushu-electric-transmission": record79,
+  "lafool": record80,
+  "lakeel": record81,
+  "lashinbang": record82,
+  "laurel": record83,
+  "lawson": record84,
+  "lean-body": record85,
+  "legalon-technologies": record86,
+  "legoland-japan": record87,
+  "lifenet": record88,
+  "lindt-japan": record89,
+  "line-yahoo": record90,
+  "longrun-planning": record91,
+  "m3": record92,
+  "manaable": record93,
+  "maruki-medical-systems": record94,
+  "matsuya-app-order": record95,
+  "mazda": record96,
+  "mbs": record97,
+  "mcdonalds-japan": record98,
+  "medley": record99,
 } as Record<string, EntityClassification>;

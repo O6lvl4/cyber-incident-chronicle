@@ -1,0 +1,76 @@
+{
+  "reportDateJst": "2026-12-17",
+  "checkedAt": "2026-12-16T21:26:43Z",
+  "corporate": {
+    "scope": "12月14日以降の公式公表と続報の選定確認。全事案網羅ではない。",
+    "added": [
+      "golfdo-inquiries-2026",
+      "obayashi-business-systems-2026",
+      "seisen-university-systems-2026",
+      "takenaka-business-system-2026"
+    ],
+    "updated": [],
+    "alreadyRecorded": [
+      "kinjiro-enterprise-cloud-2026",
+      "sadokisen-customer-server-2026"
+    ]
+  },
+  "library": {
+    "displayedRecords": 20736,
+    "githubReviewed": {
+      "status": "full-pinned-tree-import",
+      "previousSha": "685f73f5fa90702ae058e686a731cd62e8c8bd46",
+      "observedSha": "49b531dce416f9cba51635b95bb68981952c3252",
+      "treeChanges": {
+        "added": 378,
+        "modified": 52,
+        "deleted": 0
+      },
+      "coveredEligibleAdvisories": 20548,
+      "withdrawnAdvisories": 960,
+      "note": "7エコシステムの対象を固定ツリーから全件再生成。GitHub Reviewedの登録・訂正・撤回を反映。差分件数は当日公表数ではない。全件の開発元資料を個別に確認したわけではない。"
+    },
+    "osv": {
+      "status": "modification-index-and-selected-records-only",
+      "source": "https://storage.googleapis.com/osv-vulnerabilities/modified_id.csv",
+      "windowStart": "2026-12-14T18:00:00Z",
+      "matchedIndexRows": {
+        "npm": 163,
+        "PyPI": 49,
+        "Maven": 2,
+        "Go": 17,
+        "crates.io": 8
+      },
+      "note": "変更索引の取得とVite等の個別原本確認。別名を含む補助7エクスポートの全件照合ではないため、補助情報源の成功取得点は進めない。"
+    },
+    "curatedUpdates": [
+      "GHSA-f82v-jwr5-mffw：Next.jsのCVE-2025-29927に12月16日のKEV掲載を追記。開発元ページと照合し、悪用の具体事例・企業被害とは区別。"
+    ],
+    "notReconciled": [
+      "OSV全件エクスポートとJVNのライブラリ側の追加分。",
+      "Vite CVE-2026-140097はOSV・開発元公表とKEV掲載を確認。今回のライブラリデータの固定原本には収録されるが、Viteの個別KEV注記は別途照合。"
+    ]
+  },
+  "products": {
+    "added": [
+      "CHROME-DESKTOP-159-2026-12-15",
+      "CVE-2026-131524",
+      "CVE-2026-58072",
+      "CVE-2026-58073"
+    ],
+    "updated": [],
+    "sources": {
+      "JPCERT/CC": "注意喚起一覧を取得。12月15日更新の.NETは既収録。",
+      "IPA": "重要なセキュリティ情報の一覧を取得。対象期間に新たな未収録候補なし。",
+      "JVN": "脆弱性一覧を取得し12月16日付候補を確認。NECタブレット等は別途収録条件・修正情報の照合が必要。",
+      "CISA KEV": {
+        "canonicalStatus": "http-403",
+        "mirrorStatus": "obtained-new-version",
+        "dateReleased": "2026-12-16T17:50:52.8355Z",
+        "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+        "remaining": "CiscoおよびVeeam以外の新規掲載候補は、製品・ライブラリの振り分けと開発元資料照合を継続。未確認を変更なしとしない。"
+      }
+    },
+    "note": "Chromeは開発元告知のCriticalのみを同じ更新に集約。Veeamの2件は8月公表、今回の収録契機は12月16日のKEV掲載。"
+  }
+}
