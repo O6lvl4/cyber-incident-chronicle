@@ -9,7 +9,7 @@
   "publishedAt": "2025-03-21T15:20:12Z",
   "modifiedAt": "2026-03-02T16:59:05Z",
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-10-08T01:48:26Z",
+  "lastVerifiedAt": "2026-12-16T21:25:44Z",
   "dateSourceUrl": "https://api.github.com/advisories/GHSA-f82v-jwr5-mffw",
   "affected": [
     {
@@ -56,9 +56,10 @@
     "sourceUrl": null
   },
   "kev": {
-    "status": "unknown",
-    "checkedAt": null,
-    "sourceUrl": null
+    "status": "listed",
+    "checkedAt": "2026-12-16T21:25:44Z",
+    "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "addedDate": "2026-12-16"
   },
   "sources": [
     {
@@ -82,12 +83,24 @@
       "title": "Authorization Bypass in Next.js Middleware",
       "url": "https://github.com/advisories/GHSA-f82v-jwr5-mffw",
       "publishedDate": "2025-03-21"
+    },
+    {
+      "type": "kev",
+      "title": "CISA KEV（12月16日掲載。CISA公式ミラーで本文取得）",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "publishedDate": "2026-12-16"
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "CISA KEV公式公開データ",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-16"
     }
   ],
   "caveats": [
     "Vercelホストのデプロイは自動保護されると開発元が記載。",
     "開発元の影響範囲は11.1.4以上12.3.5未満を含む一方、Reviewed APIは12.0.0始まり。11系の欠落を避けるため、該当範囲は開発元の表記を保存。11系内の修正版は示されず、12.3.5への移行または回避策が必要。",
     "タイムラインの日付はGitHub Advisory Databaseへの登録日。開発元の初回公開日は出典欄に分けて記録。",
-    "CISA公式カタログは今回取得できず、KEVは未確認。未確認は未掲載や実悪用なしを意味しない。"
+    "CISAによる2026年12月16日のKEV掲載を確認。独立した悪用報告、企業被害の有無とは区別する。"
   ]
 }

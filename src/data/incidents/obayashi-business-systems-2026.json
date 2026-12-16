@@ -1,0 +1,57 @@
+{
+  "id": "obayashi-business-systems-2026",
+  "company": "株式会社大林組",
+  "geography": "日本",
+  "title": "国内の業務システム2つに不正アクセス、漏えいの可能性",
+  "announcementDate": "2026-12-16",
+  "updatedDate": "2026-12-16",
+  "statusAsOfDate": "2026-12-15",
+  "lastVerifiedDate": "2026-12-17",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "detectedDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "12月10〜11日に国内の工事用機材管理と車両搬入出予約管理の両システムへの攻撃を検知し、対象サーバーを隔離。12月15日時点で機密情報・個人情報の漏えいを否定できず、調査を継続。",
+  "affectedData": [
+    "工事用機材管理：基幹データベースにある協力会社担当者等のメールアドレス。",
+    "車両搬入出予約管理：担当者の氏名・携帯電話番号など。"
+  ],
+  "counts": [
+    {
+      "value": 462,
+      "unit": "件",
+      "status": "possible",
+      "label": "工事用機材管理サーバーから参照可能だったメールアドレスの最大件数。漏えい確定数ではない。",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "個人情報の外部送信の痕跡は発表時点で未確認。",
+    "同社は .NET Framework の CVE-2026-142748 の悪用とみているが、確定とはしていない。",
+    "車両搬入出予約管理システムは国内1現場で使用。人数は未公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.obayashi.co.jp/news/detail/news20261216_1.html",
+      "title": "株式会社大林組：不正アクセスのお知らせ",
+      "publishedDate": "2026-12-16"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "事案を公表",
+      "kind": "disclosure",
+      "summary": "国内の業務システム2つに不正アクセス、漏えいの可能性",
+      "sourceUrl": "https://www.obayashi.co.jp/news/detail/news20261216_1.html"
+    }
+  ]
+}

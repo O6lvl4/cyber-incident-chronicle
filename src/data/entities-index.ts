@@ -4,10 +4,12 @@ import { ENTITIES_PART_1 } from './entities-index-part-1.ts';
 import { ENTITIES_PART_2 } from './entities-index-part-2.ts';
 import { ENTITIES_PART_3 } from './entities-index-part-3.ts';
 import { ENTITIES_PART_4 } from './entities-index-part-4.ts';
+import { ENTITIES_PART_5 } from './entities-index-part-5.ts';
 
 export const ENTITIES = {
   ...ENTITIES_PART_1,
   ...ENTITIES_PART_2,
   ...ENTITIES_PART_3,
   ...ENTITIES_PART_4,
+  ...ENTITIES_PART_5,
 } as Record<string, EntityClassification>;
