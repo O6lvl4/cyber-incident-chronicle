@@ -64,32 +64,33 @@ import record60 from './attack-classifications/trustbank-furusato-choice-2026.js
 import record61 from './attack-classifications/tv-tokyo-mart-2026.json' with { type: 'json' };
 import record62 from './attack-classifications/unirita-document-saas-2026.json' with { type: 'json' };
 import record63 from './attack-classifications/united-arrows-store-management-2026.json' with { type: 'json' };
-import record64 from './attack-classifications/utokyo-jhpcn-2026.json' with { type: 'json' };
-import record65 from './attack-classifications/uzabase-newspicks-2026.json' with { type: 'json' };
-import record66 from './attack-classifications/valtec-services-2026.json' with { type: 'json' };
-import record67 from './attack-classifications/valuegolf-hitoriyoyaku-2026.json' with { type: 'json' };
-import record68 from './attack-classifications/valuehr-booking-2026.json' with { type: 'json' };
-import record69 from './attack-classifications/view-card-views-net-2026.json' with { type: 'json' };
-import record70 from './attack-classifications/voising-bi-tool-2026.json' with { type: 'json' };
-import record71 from './attack-classifications/wantedly-2024.json' with { type: 'json' };
-import record72 from './attack-classifications/wasabi-switch-2026.json' with { type: 'json' };
-import record73 from './attack-classifications/waseda-mywaseda-users-2026.json' with { type: 'json' };
-import record74 from './attack-classifications/weleda-japan-online-shop-2026.json' with { type: 'json' };
-import record75 from './attack-classifications/whiteessence-2026.json' with { type: 'json' };
-import record76 from './attack-classifications/wiseman-mell-professional-2026.json' with { type: 'json' };
-import record77 from './attack-classifications/world-wide-system-ses-2026.json' with { type: 'json' };
-import record78 from './attack-classifications/wow-world-service-2026.json' with { type: 'json' };
-import record79 from './attack-classifications/xebio-gallery2-commerble-2026.json' with { type: 'json' };
-import record80 from './attack-classifications/y4-health-service-2023.json' with { type: 'json' };
-import record81 from './attack-classifications/yakult-web-forms-2026.json' with { type: 'json' };
-import record82 from './attack-classifications/yamaichi-estate-old-blog-2026.json' with { type: 'json' };
-import record83 from './attack-classifications/yamato-atobarai-2026.json' with { type: 'json' };
-import record84 from './attack-classifications/yellowhat-web-reservation-2026.json' with { type: 'json' };
-import record85 from './attack-classifications/ymirlink-cuenote-fc-2026.json' with { type: 'json' };
-import record86 from './attack-classifications/zeon-2023.json' with { type: 'json' };
-import record87 from './attack-classifications/zojirushi-2026-05-15.json' with { type: 'json' };
-import record88 from './attack-classifications/zozo-zozotown-wear-2026.json' with { type: 'json' };
-import record89 from './attack-classifications/zuken-gmbh-cyberattack-2026.json' with { type: 'json' };
+import record64 from './attack-classifications/unitika-uniweb-2026.json' with { type: 'json' };
+import record65 from './attack-classifications/utokyo-jhpcn-2026.json' with { type: 'json' };
+import record66 from './attack-classifications/uzabase-newspicks-2026.json' with { type: 'json' };
+import record67 from './attack-classifications/valtec-services-2026.json' with { type: 'json' };
+import record68 from './attack-classifications/valuegolf-hitoriyoyaku-2026.json' with { type: 'json' };
+import record69 from './attack-classifications/valuehr-booking-2026.json' with { type: 'json' };
+import record70 from './attack-classifications/view-card-views-net-2026.json' with { type: 'json' };
+import record71 from './attack-classifications/voising-bi-tool-2026.json' with { type: 'json' };
+import record72 from './attack-classifications/wantedly-2024.json' with { type: 'json' };
+import record73 from './attack-classifications/wasabi-switch-2026.json' with { type: 'json' };
+import record74 from './attack-classifications/waseda-mywaseda-users-2026.json' with { type: 'json' };
+import record75 from './attack-classifications/weleda-japan-online-shop-2026.json' with { type: 'json' };
+import record76 from './attack-classifications/whiteessence-2026.json' with { type: 'json' };
+import record77 from './attack-classifications/wiseman-mell-professional-2026.json' with { type: 'json' };
+import record78 from './attack-classifications/world-wide-system-ses-2026.json' with { type: 'json' };
+import record79 from './attack-classifications/wow-world-service-2026.json' with { type: 'json' };
+import record80 from './attack-classifications/xebio-gallery2-commerble-2026.json' with { type: 'json' };
+import record81 from './attack-classifications/y4-health-service-2023.json' with { type: 'json' };
+import record82 from './attack-classifications/yakult-web-forms-2026.json' with { type: 'json' };
+import record83 from './attack-classifications/yamaichi-estate-old-blog-2026.json' with { type: 'json' };
+import record84 from './attack-classifications/yamato-atobarai-2026.json' with { type: 'json' };
+import record85 from './attack-classifications/yellowhat-web-reservation-2026.json' with { type: 'json' };
+import record86 from './attack-classifications/ymirlink-cuenote-fc-2026.json' with { type: 'json' };
+import record87 from './attack-classifications/zeon-2023.json' with { type: 'json' };
+import record88 from './attack-classifications/zojirushi-2026-05-15.json' with { type: 'json' };
+import record89 from './attack-classifications/zozo-zozotown-wear-2026.json' with { type: 'json' };
+import record90 from './attack-classifications/zuken-gmbh-cyberattack-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_4 = {
   "seisen-university-systems-2026": record0,
@@ -156,30 +157,31 @@ export const ATTACKS_PART_4 = {
   "tv-tokyo-mart-2026": record61,
   "unirita-document-saas-2026": record62,
   "united-arrows-store-management-2026": record63,
-  "utokyo-jhpcn-2026": record64,
-  "uzabase-newspicks-2026": record65,
-  "valtec-services-2026": record66,
-  "valuegolf-hitoriyoyaku-2026": record67,
-  "valuehr-booking-2026": record68,
-  "view-card-views-net-2026": record69,
-  "voising-bi-tool-2026": record70,
-  "wantedly-2024": record71,
-  "wasabi-switch-2026": record72,
-  "waseda-mywaseda-users-2026": record73,
-  "weleda-japan-online-shop-2026": record74,
-  "whiteessence-2026": record75,
-  "wiseman-mell-professional-2026": record76,
-  "world-wide-system-ses-2026": record77,
-  "wow-world-service-2026": record78,
-  "xebio-gallery2-commerble-2026": record79,
-  "y4-health-service-2023": record80,
-  "yakult-web-forms-2026": record81,
-  "yamaichi-estate-old-blog-2026": record82,
-  "yamato-atobarai-2026": record83,
-  "yellowhat-web-reservation-2026": record84,
-  "ymirlink-cuenote-fc-2026": record85,
-  "zeon-2023": record86,
-  "zojirushi-2026-05-15": record87,
-  "zozo-zozotown-wear-2026": record88,
-  "zuken-gmbh-cyberattack-2026": record89,
+  "unitika-uniweb-2026": record64,
+  "utokyo-jhpcn-2026": record65,
+  "uzabase-newspicks-2026": record66,
+  "valtec-services-2026": record67,
+  "valuegolf-hitoriyoyaku-2026": record68,
+  "valuehr-booking-2026": record69,
+  "view-card-views-net-2026": record70,
+  "voising-bi-tool-2026": record71,
+  "wantedly-2024": record72,
+  "wasabi-switch-2026": record73,
+  "waseda-mywaseda-users-2026": record74,
+  "weleda-japan-online-shop-2026": record75,
+  "whiteessence-2026": record76,
+  "wiseman-mell-professional-2026": record77,
+  "world-wide-system-ses-2026": record78,
+  "wow-world-service-2026": record79,
+  "xebio-gallery2-commerble-2026": record80,
+  "y4-health-service-2023": record81,
+  "yakult-web-forms-2026": record82,
+  "yamaichi-estate-old-blog-2026": record83,
+  "yamato-atobarai-2026": record84,
+  "yellowhat-web-reservation-2026": record85,
+  "ymirlink-cuenote-fc-2026": record86,
+  "zeon-2023": record87,
+  "zojirushi-2026-05-15": record88,
+  "zozo-zozotown-wear-2026": record89,
+  "zuken-gmbh-cyberattack-2026": record90,
 } as Record<string, AttackClassification>;
