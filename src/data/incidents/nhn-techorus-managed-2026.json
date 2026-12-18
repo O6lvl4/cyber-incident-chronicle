@@ -4,30 +4,37 @@
   "geography": "日本",
   "title": "管理サーバーと一部顧客環境への不正アクセス",
   "announcementDate": "2026-12-07",
-  "updatedDate": "2026-12-08",
-  "statusAsOfDate": "2026-12-08",
-  "lastVerifiedDate": "2026-12-09",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-19",
   "occurredDate": "2026-12-06",
   "impactTypes": [
+    "leak",
     "outage",
     "unauthorizedAccess"
   ],
-  "disclosureStatus": "investigating",
+  "disclosureStatus": "possible",
   "attackMethod": {
     "label": "第三者による不正アクセス（詳細手法未公表）",
     "status": "unknown"
   },
-  "summary": "管理サーバーの不正アクセスを公表後、一部顧客環境でも不正アクセスを確認。一部の監視とメール配信サービスに停止があり、情報漏えいの有無は精査中。",
+  "summary": "第4報でDATAHOTELの12社の領域、MMDSの34社の格納データが対象と公表。データ持ち出しの有無・範囲は顧客ごとに調査中。12月17日にも不正な活動を確認し、その影響を調査中。",
   "affectedData": [],
   "counts": [],
   "caveats": [
-    "AWS・Google Cloudのリセールと付帯サービスは第2報時点で影響対象外。外部SaaSへの影響と顧客の対象範囲は確認中。"
+    "AWS・Google Cloudのリセールと付帯サービスは第2報時点で影響対象外。外部SaaSへの影響と顧客の対象範囲は確認中。",
+    "12社と34社はサービス別の調査対象。重複の有無や持ち出しが確認された社数は公表されていないため、合算しない。"
   ],
   "sources": [
     {
       "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
       "title": "NHN テコラス：同一ページの第1報と第2報（12月8日更新）",
       "publishedDate": "2026-12-07"
+    },
+    {
+      "url": "https://nhn-techorus.com/support/detail/2026_1218_1",
+      "title": "NHN テコラス：管理サーバーへの不正アクセス（第4報）",
+      "publishedDate": "2026-12-18"
     }
   ],
   "timeline": [
@@ -51,6 +58,13 @@
       "kind": "update",
       "summary": "一部顧客環境への不正アクセスを確認し、影響対象外のサービスと停止中のサービスを公表。",
       "sourceUrl": "https://nhn-techorus.com/support/detail/QsLiJWT9"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "第4報",
+      "kind": "update",
+      "summary": "第4報でDATAHOTELの12社の領域、MMDSの34社の格納データが対象と公表。データ持ち出しの有無・範囲は顧客ごとに調査中。12月17日にも不正な活動を確認し、その影響を調査中。",
+      "sourceUrl": "https://nhn-techorus.com/support/detail/2026_1218_1"
     }
   ],
   "eventDates": {
