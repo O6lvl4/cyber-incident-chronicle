@@ -1,0 +1,113 @@
+{
+  "kind": "product",
+  "id": "MISA-2026-0015",
+  "aliases": [
+    "CVE-2026-146857",
+    "CVE-2026-146859",
+    "CVE-2026-146868",
+    "CVE-2026-146879",
+    "CVE-2026-146888",
+    "CVE-2026-155104",
+    "CVE-2026-155111",
+    "CVE-2026-155112",
+    "CVE-2026-155114",
+    "CVE-2026-155115",
+    "CVE-2026-155116",
+    "CVE-2026-155117",
+    "CVE-2026-155119",
+    "CVE-2026-155120",
+    "CVE-2026-155121"
+  ],
+  "vendor": "Mitel",
+  "product": "Mitel MiCollab / MiVoice Business SVI",
+  "productKey": "mitel-micollab",
+  "title": "Mitel MiCollabとMiVoice Business SVIのセキュリティ更新",
+  "summary": "Mitelが公表した15件を告知単位で収録。うち8件の実悪用を開発元が確認し、同じ8件がCISA KEVに追加された。該当製品を修正版へ更新する。",
+  "publishedDate": "2026-12-17",
+  "publishedAt": null,
+  "dateSourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+  "dateNote": "初版は12月2日。対象CVEと評価が示された開発元告知改訂版3.0は12月17日。",
+  "listedDate": "2026-12-17",
+  "listedNote": "12月17日の開発元改訂版が対象CVEを評価・実悪用を公表。該当8件のKEV追加は12月18日。",
+  "modifiedAt": null,
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-19T21:44:00Z",
+  "affected": [
+    {
+      "name": "MiCollab",
+      "affected": "10.3 (10.3.0.18)以前",
+      "fixed": "10.3 HF1 (10.3.0.105)以降",
+      "sourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+      "name": "MiVoice Business Solution Virtual Instance",
+      "affected": "R2.1.0.9-5以前（CVE-2026-146868）",
+      "fixed": "R2.1.0.9-6以降",
+      "sourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    }
+  ],
+  "severity": {
+    "label": "critical",
+    "sourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 10,
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+        "sourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "reported",
+    "sourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+  },
+  "kev": {
+    "status": "listed",
+    "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "checkedAt": "2026-12-19T21:44:00Z",
+    "addedDate": "2026-12-18"
+  },
+  "poc": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "alerts": [],
+  "alertChecks": [],
+  "inclusion": [
+    "critical",
+    "exploited",
+    "kev"
+  ],
+  "mitigations": [
+    {
+      "text": "修正版に更新し、開発元の追加強化策について業務への影響を確認する。",
+      "sourceUrl": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    }
+  ],
+  "sources": [
+    {
+      "type": "maintainer",
+      "url": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+      "title": "Mitel MISA-2026-0015 v3.0",
+      "publishedDate": "2026-12-17"
+    },
+    {
+      "type": "kev",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "title": "CISA KEV 2026.12.18",
+      "publishedDate": "2026-12-18"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/155xxx/CVE-2026-155121.json",
+      "title": "CVE-2026-155121 CNA記録",
+      "publishedDate": "2026-12-18",
+      "publishedAt": "2026-12-18T15:02:34.880Z",
+      "modifiedAt": "2026-12-18T15:49:49.937Z"
+    }
+  ],
+  "caveats": [
+    "実悪用の確認とKEV掲載はCVE-2026-146888、146879、146868、146859、146857、155117、155111、155112のみ。最大CVSS 10.0は告知全体（対象15件）の値で、悪用が確認された8件のみの最大値は9.9。"
+  ]
+}
