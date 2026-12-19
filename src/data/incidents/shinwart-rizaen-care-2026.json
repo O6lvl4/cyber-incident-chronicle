@@ -1,0 +1,80 @@
+{
+  "id": "shinwart-rizaen-care-2026",
+  "company": "鈴与シンワート株式会社／公益財団法人介護労働安定センター",
+  "geography": "日本",
+  "title": "予約システム「リザエン」で介護関連講習の申込情報が漏えい",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-20",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "介護労働安定センターが使う予約サイトに第三者がアクセスし、最大21,943件の予約データの一部が取得された。厚生労働省は同省委託講習について992人分の漏えいを確認。",
+  "detectedDate": "2026-12-14",
+  "affectedData": [
+    "予約者の氏名、メールアドレス、電話番号等"
+  ],
+  "counts": [
+    {
+      "value": 21943,
+      "unit": "件",
+      "status": "possible",
+      "label": "対象サイトの予約データの最大件数",
+      "approximate": false
+    },
+    {
+      "value": 992,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "厚生労働省委託講習の漏えい確認人数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "21,943件は予約データの最大値で、全件取得や人数を示さない。992名は特定事業の範囲で加算しない。",
+    "厚生労働省所管の介護サービス情報公表システム・電子請求受付システム事案とは別。"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-14",
+      "label": "不正アクセスを確認、外部アクセスを停止",
+      "kind": "update",
+      "summary": "対象サイトへの外部アクセスを停止。",
+      "sourceUrl": "https://www.shinwart.co.jp/news/doc/20261218-1.html"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "提供元と厚生労働省が公表",
+      "kind": "disclosure",
+      "summary": "提供元は予約データの一部の取得を確認、詳細は調査中。",
+      "sourceUrl": "https://www.shinwart.co.jp/news/doc/20261218-1.html"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "厚生労働省委託講習の漏えいを確認",
+      "kind": "update",
+      "summary": "講習を申し込んだ992名分の漏えいを確認。",
+      "sourceUrl": "https://www.mhlw.go.jp/stf/newpage_78151.html"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.shinwart.co.jp/news/doc/20261218-1.html",
+      "title": "鈴与シンワート：予約システムを利用したサイトへの不正アクセス",
+      "publishedDate": "2026-12-18"
+    },
+    {
+      "url": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+      "title": "厚生労働省：委託事業に係る個人情報の漏えい",
+      "publishedDate": "2026-12-18"
+    }
+  ]
+}

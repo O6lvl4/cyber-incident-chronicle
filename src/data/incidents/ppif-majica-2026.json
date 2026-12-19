@@ -1,0 +1,84 @@
+{
+  "id": "ppif-majica-2026",
+  "company": "株式会社パン・パシフィック・インターナショナルフィナンシャルサービス",
+  "geography": "日本",
+  "title": "majica関連サーバーへの不正アクセスと情報漏えい",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-20",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス",
+    "status": "unknown"
+  },
+  "summary": "12月16日に不正なアクセスを検知し、複数のサーバーから問い合わせ記録やキャンペーン情報、取引先担当者情報の一部が漏えいしたと公表。問い合わせ記録の対象顧客総数は748,515件と公表。",
+  "detectedDate": "2026-12-16",
+  "affectedData": [
+    "問い合わせ記録内の氏名、連絡先、majica番号、決済情報の一部等",
+    "キャンペーンシステムのmajica番号",
+    "645社の取引先担当者の氏名、電話番号、メールアドレス"
+  ],
+  "counts": [
+    {
+      "value": 748515,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "問い合わせ記録に関する対象顧客総数（公表単位）",
+      "approximate": false
+    },
+    {
+      "value": 547,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "問い合わせ記録のうちクレジットカード番号",
+      "approximate": false
+    },
+    {
+      "value": 36,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "キャンペーン管理システムのmajica番号",
+      "approximate": false
+    },
+    {
+      "value": 645,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "担当者情報が対象の取引先",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "問い合わせ記録の項目別件数には重複がある。キャンペーンと取引先の数は別集計で、顧客数に加算しない。",
+    "公表によると、カードのセキュリティコードと有効期限は含まれず、12月18日15時時点で具体的な二次被害の報告なし。"
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "不正なアクセスを検知",
+      "kind": "update",
+      "summary": "majicaサーバーへの不正なアクセスを検知。",
+      "sourceUrl": "https://ppih.co.jp/pdf/20261218_release.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "漏えいを公表",
+      "kind": "disclosure",
+      "summary": "問い合わせ記録、会員情報、取引先情報の一部が漏えい。",
+      "sourceUrl": "https://ppih.co.jp/pdf/20261218_release.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://ppih.co.jp/pdf/20261218_release.pdf",
+      "title": "PPIH：majica 不正アクセスに関する個人情報漏えい",
+      "publishedDate": "2026-12-18"
+    }
+  ]
+}

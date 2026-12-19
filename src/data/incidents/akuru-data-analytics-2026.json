@@ -5,9 +5,9 @@
   "geography": "日本",
   "title": "アクルの分析システムに不正アクセス、AOKIなどで情報漏えいのおそれ",
   "announcementDate": "2026-12-02",
-  "updatedDate": "2026-12-03",
-  "statusAsOfDate": "2026-12-03",
-  "lastVerifiedDate": "2026-12-04",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-20",
   "impactTypes": [
     "leak",
     "unauthorizedAccess"
@@ -17,9 +17,10 @@
     "label": "第三者による不正アクセス（初期侵入経路は不明）",
     "status": "unknown"
   },
-  "summary": "ASUKA Account ProtectionとChantの分析基盤で不正アクセスが確認された。委託先事案としてAOKI・ORIHICAの公式通販が影響を受けた可能性がある。",
+  "summary": "Account ProtectionとChantの分析基盤で8月10〜12日に不正操作があり、11月19日に発覚。12月18日続報でも個人情報の持ち出しは未確認だが、否定できない。決済不正検知ASUKAは別環境で、同システムへの波及は確認されていない。",
   "affectedData": [
-    "氏名・メールアドレス等。AOKI側は会員IDや住所、電話番号、IPアドレス等も対象項目として公表。"
+    "氏名・メールアドレス等。AOKI側は会員IDや住所、電話番号、IPアドレス等も対象項目として公表。",
+    "端末やブラウザーの識別・環境、通信やアクセス、一部サービスの購入・取引に関する情報も漏えいのおそれの対象に含む。"
   ],
   "counts": [],
   "caveats": [
@@ -36,6 +37,11 @@
       "url": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf",
       "title": "AOKIホールディングス：業務委託企業への不正アクセスに関する適時開示",
       "publishedDate": "2026-12-02"
+    },
+    {
+      "url": "https://akuru-inc.com/news/2026-12-18/",
+      "title": "アクル：不正アクセスに関する調査・対応状況（続報）",
+      "publishedDate": "2026-12-18"
     }
   ],
   "timeline": [
@@ -59,22 +65,32 @@
       "kind": "update",
       "summary": "影響と経路の調査を継続。",
       "sourceUrl": "https://akuru-inc.com/news/2026-12-3/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "原因と対象サービスを公表",
+      "kind": "update",
+      "summary": "8月10〜12日の不正操作を調査で確認。8月14日に修正版へ更新済みだが、発覚は11月19日。外部調査結果は2027年1月下旬に受領見込み。",
+      "sourceUrl": "https://akuru-inc.com/news/2026-12-18/"
     }
   ],
   "eventDates": {
     "attack": {
-      "precision": "unknown",
-      "label": "未公表・不明",
-      "note": "11月19日は漏えいのおそれを認識した日。",
-      "sourceUrl": "https://akuru-inc.com/news/2026-12-3/",
-      "reviewedDate": "2026-12-04"
+      "precision": "period",
+      "label": "2026年8月10日〜12日",
+      "startDate": "2026-08-10",
+      "endDate": "2026-08-12",
+      "sourceUrl": "https://akuru-inc.com/news/2026-12-18/",
+      "reviewedDate": "2026-12-20",
+      "note": "続報で確認された不正操作期間。11月19日は発覚日。"
     },
     "damageConfirmed": {
       "precision": "unknown",
       "label": "未公表・不明",
-      "note": "持ち出しは公表時点で確認されていない。",
-      "sourceUrl": "https://akuru-inc.com/news/2026-12-3/",
-      "reviewedDate": "2026-12-04"
+      "sourceUrl": "https://akuru-inc.com/news/2026-12-18/",
+      "reviewedDate": "2026-12-20",
+      "note": "12月18日時点でも個人情報が持ち出された事実は確認されていない。"
     }
-  }
+  },
+  "detectedDate": "2026-11-19"
 }
