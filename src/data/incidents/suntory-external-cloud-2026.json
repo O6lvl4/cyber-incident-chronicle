@@ -7,9 +7,9 @@
   "announcementDateLabel": "収録した公式公表日",
   "occurredDate": null,
   "occurredDateLabel": "攻撃開始日未公表",
-  "updatedDate": "2026-11-02",
-  "statusAsOfDate": "2026-11-02",
-  "lastVerifiedDate": "2026-11-03",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-21",
   "impactTypes": [
     "unauthorizedAccess",
     "leak"
@@ -19,24 +19,31 @@
     "label": "第三者による不正アクセス。具体的な侵入手法は調査中・未公表",
     "status": "unknown"
   },
-  "summary": "10月28日に外部クラウドの異常を検知してアクセスを遮断し、29日に流出ファイル内の個人情報を確認。11月1日までに確認した対象を7区分で公表し、調査を継続。",
+  "summary": "外部クラウドへの不正アクセスで個人情報が漏えいした事案。12月18日に調査完了を発表し、グループ・取引先等の従業員情報99,213名分を含む最新の対象区分を示した。",
   "affectedData": [
     "氏名・メールアドレス・電話番号等（対象区分ごとに異なる）",
     "応募者マイページ登録情報、宅配のお届け先の位置情報、役職"
   ],
   "counts": [
     {
-      "value": 90000,
+      "value": 99213,
       "unit": "名",
       "status": "confirmed",
       "label": "グループ・パートナー企業等の従業員の氏名・メールアドレス",
-      "approximate": true
+      "approximate": false
     },
     {
       "value": 7323,
       "unit": "名",
       "status": "confirmed",
       "label": "2023年末時点のマル・デ・シャイン登録顧客のメールアドレス",
+      "approximate": false
+    },
+    {
+      "value": 236,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "マル・デ・シャイン以外のサントリーアカウント利用顧客のメールアドレス",
       "approximate": false
     },
     {
@@ -47,10 +54,10 @@
       "approximate": false
     },
     {
-      "value": 1097,
+      "value": 1786,
       "unit": "名",
       "status": "confirmed",
-      "label": "社用携帯電話2台に登録されたグループ・取引先従業員等の氏名・電話番号",
+      "label": "社用携帯電話に登録されたグループ・取引先従業員等の氏名・電話番号",
       "approximate": false
     },
     {
@@ -68,22 +75,35 @@
       "approximate": false
     },
     {
-      "value": 25,
+      "value": 163,
       "unit": "名",
       "status": "confirmed",
       "label": "サントリーの取引先従業員の氏名・役職",
+      "approximate": false
+    },
+    {
+      "value": 363,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "サントリーホールディングスのパートナー企業の従業員情報",
       "approximate": false
     }
   ],
   "caveats": [
     "区分間の重複を除いた総人数は公表されていないため合算しない。対象区分で情報項目が異なる。",
-    "決済情報は含まれず、公表時点で不正利用は未確認。クラウド事業者や脆弱性IDは資料にないため推定しない。"
+    "決済情報は含まれず、公表時点で不正利用は未確認。クラウド事業者や脆弱性IDは資料にないため推定しない。",
+    "12月18日公表の区分別数値を採用。新たな区分を含むが、旧公表値とは合算しない。決済情報は含まず、不正利用は調査結果公表時点で未確認。"
   ],
   "sources": [
     {
       "title": "外部クラウドサービスへの不正アクセスによる個人情報漏えいに関するお詫び",
       "url": "https://www.suntory.co.jp/note/detail/261102_008203.html",
       "publishedDate": "2026-11-02"
+    },
+    {
+      "url": "https://www.suntory.co.jp/note/detail/261218_008214.html",
+      "title": "サントリー両社：外部クラウド事案の調査結果",
+      "publishedDate": "2026-12-18"
     }
   ],
   "timeline": [
@@ -107,6 +127,13 @@
       "kind": "disclosure",
       "summary": "10月28日に外部クラウドの異常を検知してアクセスを遮断し、29日に流出ファイル内の個人情報を確認。11月1日までに確認した対象を7区分で公表し、調査を継続。",
       "sourceUrl": "https://www.suntory.co.jp/note/detail/261102_008203.html"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "外部調査が終了し影響範囲を更新",
+      "kind": "update",
+      "summary": "外部専門機関の調査が完了。個人情報保護委員会へ確報を提出した。",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261218_008214.html"
     }
   ],
   "eventDates": {

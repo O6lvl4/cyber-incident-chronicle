@@ -4,10 +4,12 @@ import { ATTACKS_PART_1 } from './attack-classifications-index-part-1.ts';
 import { ATTACKS_PART_2 } from './attack-classifications-index-part-2.ts';
 import { ATTACKS_PART_3 } from './attack-classifications-index-part-3.ts';
 import { ATTACKS_PART_4 } from './attack-classifications-index-part-4.ts';
+import { ATTACKS_PART_5 } from './attack-classifications-index-part-5.ts';
 
 export const ATTACKS = {
   ...ATTACKS_PART_1,
   ...ATTACKS_PART_2,
   ...ATTACKS_PART_3,
   ...ATTACKS_PART_4,
+  ...ATTACKS_PART_5,
 } as Record<string, AttackClassification>;

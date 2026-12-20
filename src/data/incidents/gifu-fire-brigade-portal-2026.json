@@ -1,0 +1,78 @@
+{
+  "id": "gifu-fire-brigade-portal-2026",
+  "company": "岐阜県",
+  "geography": "日本",
+  "title": "消防団ポータルへの不正アクセスで連絡先漏えいの可能性",
+  "announcementDate": "2026-12-19",
+  "updatedDate": "2026-12-19",
+  "statusAsOfDate": "2026-12-19",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": null,
+  "occurredDateLabel": "攻撃開始日未公表",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月18日に不正アクセスとサイトの停止について保守運用業者から県へ報告。19日の調査で登録事業所のメールアドレス480件が漏えいした可能性が判明した。",
+  "affectedData": [
+    "消防団・水防団応援事業所が県との連絡に使用するメールアドレス。"
+  ],
+  "counts": [
+    {
+      "value": 480,
+      "unit": "件",
+      "status": "possible",
+      "label": "漏えいの可能性がある連絡用メールアドレス",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "480件は連絡用メールアドレスの件数であり、人数や確定漏えい件数ではない。保守運用業者の検知時刻・侵入開始日は未公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html",
+      "title": "岐阜県消防課：消防団ポータルの不正アクセス",
+      "publishedDate": "2026-12-19"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "label": "運用業者が県に報告しポータルを停止",
+      "kind": "update",
+      "summary": "外部から不正アクセスを受けたため、運用業者が停止したと県へ報告した。",
+      "sourceUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html"
+    },
+    {
+      "date": "2026-12-19",
+      "label": "漏えいの可能性を公表",
+      "kind": "disclosure",
+      "summary": "調査で登録事業所の連絡用メールアドレス480件が対象と判明。",
+      "sourceUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "アクセス開始日を資料から特定できない。",
+      "sourceUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html",
+      "reviewedDate": "2026-12-21"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-18",
+      "note": "県が保守運用業者から不正アクセスとサイト停止の報告を受けた日。漏えいの確認日ではない。",
+      "sourceUrl": "https://www.pref.gifu.lg.jp/site/pressrelease/532986.html",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-12-18"
+    }
+  }
+}

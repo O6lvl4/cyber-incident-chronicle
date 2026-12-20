@@ -1,0 +1,106 @@
+{
+  "id": "kufu-sumai-kurasumatch-2026",
+  "company": "株式会社くふう住まい（「くらすマッチ」）",
+  "geography": "日本",
+  "title": "不動産営業支援サービスの添付ファイルの一部が流出",
+  "announcementDate": "2026-11-19",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": "2026-02-22",
+  "occurredDateLabel": "記録上最初の閲覧・取得日（他に7月12日、11月3日）",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "外部から参照できる状態だった添付ファイルの一部に第三者による閲覧・取得を確認。提供元は対象ファイルを添付した利用企業462社を把握。東急リバブルも自社の対象書類について公表した。",
+  "affectedData": [
+    "提供元：主に販売図面や物件写真等、一部に個人情報を含む添付資料。",
+    "東急リバブル分：対象書類に顧客の氏名・住所・不動産売買契約情報等。一部の顧客では本人確認書類の写しの記載事項を含む。"
+  ],
+  "counts": [
+    {
+      "value": 462,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "提供元が流出対象ファイルの添付元として把握した利用企業",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "462社は提供元の発表時点の値で変動する可能性がある。ファイル数や人数ではなく、東急リバブル分は同じ事案の部分範囲。",
+    "提供元のページ表示は11月18日、文書本文は11月19日付。本文の日付を採用。Studioのクラウド事案とは別。"
+  ],
+  "sources": [
+    {
+      "url": "https://kufusumai.co.jp/news/pcle_0p6lfl",
+      "title": "くふう住まい：くらすマッチにおける情報流出の第一報",
+      "publishedDate": "2026-11-19"
+    },
+    {
+      "url": "https://www.livable.co.jp/assets/file/corp-release-pdf-20261218.pdf",
+      "title": "東急リバブル：くらすマッチ利用分の書類漏えい",
+      "publishedDate": "2026-12-18"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-22",
+      "label": "記録上の初期の閲覧・取得",
+      "kind": "occurrence",
+      "summary": "提供元の後続調査で確認。7月12日にも同様の記録を確認。",
+      "sourceUrl": "https://kufusumai.co.jp/news/pcle_0p6lfl"
+    },
+    {
+      "date": "2026-11-03",
+      "label": "添付ファイルの一部が閲覧・取得された",
+      "kind": "occurrence",
+      "summary": "アクセス記録で確認した別の日。",
+      "sourceUrl": "https://kufusumai.co.jp/news/pcle_0p6lfl"
+    },
+    {
+      "date": "2026-11-10",
+      "label": "システム異常を検知",
+      "kind": "update",
+      "summary": "提供元は調査を始め、11月10日から11日にかけて経路を遮断した。",
+      "sourceUrl": "https://kufusumai.co.jp/news/pcle_0p6lfl"
+    },
+    {
+      "date": "2026-11-19",
+      "label": "提供元の公式第一報",
+      "kind": "disclosure",
+      "summary": "対象ファイルを添付した企業462社を把握。",
+      "sourceUrl": "https://kufusumai.co.jp/news/pcle_0p6lfl"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "東急リバブルが自社の影響範囲を公表",
+      "kind": "update",
+      "summary": "11月20日に提供元から通知を受けた。対象書類の一部に個人情報が含まれる。",
+      "sourceUrl": "https://www.livable.co.jp/assets/file/corp-release-pdf-20261218.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-02-22",
+      "note": "記録上最初の確認日。同様の閲覧・取得を7月12日及び11月3日にも確認。連続期間を意味しない。",
+      "sourceUrl": "https://kufusumai.co.jp/news/pcle_0p6lfl",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-02-22"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "アクセス記録等から閲覧・取得が判明したが、確認した日付は公表資料に明記されていない。",
+      "sourceUrl": "https://kufusumai.co.jp/news/pcle_0p6lfl",
+      "reviewedDate": "2026-12-21"
+    }
+  },
+  "detectedDate": "2026-11-10"
+}

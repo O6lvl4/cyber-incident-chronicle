@@ -1,0 +1,112 @@
+{
+  "id": "pizza-hut-japan-order-2026",
+  "company": "日本ピザハット株式会社",
+  "geography": "日本",
+  "title": "国内オンライン注文システムに関連する個人データ漏えい",
+  "announcementDate": "2026-10-23",
+  "updatedDate": "2026-12-16",
+  "statusAsOfDate": "2026-12-16",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": "2026-10-19",
+  "occurredDateLabel": "2026-10-19",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "10月19日に不正アクセスがあり顧客情報の一部が漏えい。12月16日の第2報で対象4,074,382件と、取引記録の一部にカード番号下4桁や有効期限が含まれたことを公表した。",
+  "affectedData": [
+    "顧客ID、連絡先、削除済み顧客情報の記録、セッション情報、取引記録。",
+    "追加調査で取引記録の一部にカード番号の下4桁と有効期限を確認。ハッシュ化されたパスワード、氏名・性別も少数確認。"
+  ],
+  "counts": [
+    {
+      "value": 4074382,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "漏えい対象件数の総数",
+      "approximate": false
+    },
+    {
+      "value": 14570,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "うちカード関連情報の対象件数",
+      "approximate": false
+    },
+    {
+      "value": 2,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "うちハッシュ化パスワードの対象件数",
+      "approximate": false
+    },
+    {
+      "value": 1,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "うち氏名・性別の対象件数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "件数は漏えい対象データの件数であり、実人数と一致するとは限らない。内数は総数に加算しない。",
+    "初報で含まれないとしたカード情報について、第2報で下4桁・有効期限が含まれるとした。番号全桁とセキュリティコードは含まない。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.pizzahut.jp/info/5540",
+      "title": "日本ピザハット：国内オンライン注文事案の初報",
+      "publishedDate": "2026-10-23"
+    },
+    {
+      "url": "https://corp.pizzahut.jp/info/5652",
+      "title": "日本ピザハット：国内オンライン注文事案の第2報",
+      "publishedDate": "2026-12-16"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-19",
+      "label": "第三者による不正アクセス",
+      "kind": "occurrence",
+      "summary": "国内オンライン注文に関連するシステムで、第三者が顧客情報を含むデータの一部を取得した。",
+      "sourceUrl": "https://corp.pizzahut.jp/info/5540"
+    },
+    {
+      "date": "2026-10-23",
+      "label": "初報で漏えいを公表",
+      "kind": "disclosure",
+      "summary": "顧客情報の一部漏えいを発表。原因・影響範囲の詳細を調査。",
+      "sourceUrl": "https://corp.pizzahut.jp/info/5540"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "第2報で件数と追加の対象情報を公表",
+      "kind": "update",
+      "summary": "対象4,074,382件。カード関連情報の対象範囲は14,570件。",
+      "sourceUrl": "https://corp.pizzahut.jp/info/5652"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-10-19",
+      "note": "公式発表による不正アクセスの日。初回確認日は別に公表していない。",
+      "sourceUrl": "https://corp.pizzahut.jp/info/5652",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-10-19"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "被害の初確認日は公表資料に明記されていない。",
+      "sourceUrl": "https://corp.pizzahut.jp/info/5652",
+      "reviewedDate": "2026-12-21"
+    }
+  }
+}
