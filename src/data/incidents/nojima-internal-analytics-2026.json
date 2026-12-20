@@ -1,0 +1,95 @@
+{
+  "id": "nojima-internal-analytics-2026",
+  "company": "株式会社ノジマ",
+  "geography": "日本",
+  "title": "社内データ分析システムの顧客・従業員情報が漏えい",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": "2026-12-16",
+  "occurredDateLabel": "2026-12-16",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月16日に社内データ分析用システムへの不正アクセスを検知・遮断し、17日に情報漏えいを確認。モバイル会員情報の公表上限は約1,848万件、従業員は398名分。",
+  "affectedData": [
+    "ノジマモバイル会員のメールアドレス・生年月日・性別・郵便番号・町域までの住所・ポイントカード番号。",
+    "従業員の氏名、販売員コード、所属店舗、社内メールアドレス、暗号化されたパスワード。"
+  ],
+  "counts": [
+    {
+      "value": 18480000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "顧客情報の公表上限（最大約1,848万件）",
+      "approximate": true
+    },
+    {
+      "value": 398,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "対象となった従業員",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "情報漏えいの発生は確認されたが、顧客数の確定値ではなく、最大約の件数。従業員の人数と合算しない。",
+    "顧客の氏名・電話番号・番地以降の住所・決済カード情報・ログインパスワードは対象外。モバイル会員向けサービスとアプリ自体への影響はないと発表。11月公表のノジマオンライン事案と区別。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+      "title": "ノジマ：社内データ分析用システムの不正アクセス",
+      "publishedDate": "2026-12-18"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "社内システムへの不正アクセスを検知・遮断",
+      "kind": "occurrence",
+      "summary": "データ分析用の社内システムの一部で確認。",
+      "sourceUrl": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "情報漏えいを確認",
+      "kind": "update",
+      "summary": "顧客と従業員の情報が漏えいしたことを調査で確認した。",
+      "sourceUrl": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "対象範囲を公表",
+      "kind": "disclosure",
+      "summary": "顧客情報最大約1,848万件と従業員情報398名分。",
+      "sourceUrl": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-16",
+      "note": "会社が不正アクセスを受け、検知・遮断した日と説明。",
+      "sourceUrl": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-12-16"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "note": "調査により顧客・従業員情報の漏えいを確認した日。",
+      "sourceUrl": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-12-17"
+    }
+  },
+  "detectedDate": "2026-12-16"
+}

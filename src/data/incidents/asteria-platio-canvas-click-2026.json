@@ -1,0 +1,99 @@
+{
+  "id": "asteria-platio-canvas-click-2026",
+  "company": "アステリア株式会社／アステリアキャンバス株式会社",
+  "geography": "日本",
+  "title": "Platio CanvasとClickの登録・認証関連情報の漏えい",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": "2026-12-17",
+  "occurredDateLabel": "2026-12-17",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月17日に発生した第三者の不正アクセスを受け、両製品の利用者登録情報や認証関連情報の漏えいを公表した。",
+  "affectedData": [
+    "登録情報、ハッシュ化済みパスワード、二段階認証用リカバリーコード、外部サービス用APIキー。"
+  ],
+  "counts": [
+    {
+      "value": 231,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "Platio Canvasの登録・認証情報",
+      "approximate": false
+    },
+    {
+      "value": 2,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "Platio Canvasの外部サービス用APIキー",
+      "approximate": false
+    },
+    {
+      "value": 35940,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "Clickの登録・認証情報",
+      "approximate": false
+    },
+    {
+      "value": 61,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "Clickの外部サービス用APIキー",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "顧客が作成したアプリ内の業務データ漏えいは未確認。クレジットカード番号・セキュリティコードは含まない。",
+    "登録・認証関連情報とAPIキーの件数は別項目。合計人数は公表していない。12月8日に公表した契約管理等システムの事案とは区別する。"
+  ],
+  "sources": [
+    {
+      "url": "https://jp.asteria.com/news/2026121847223/",
+      "title": "アステリア両社：Platio CanvasとClickにおける不正アクセス",
+      "publishedDate": "2026-12-18"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "label": "両製品で不正アクセスが発生",
+      "kind": "occurrence",
+      "summary": "アステリアと連結子会社が提供するノーコードアプリ開発製品が対象。",
+      "sourceUrl": "https://jp.asteria.com/news/2026121847223/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "漏えいと対応を公表",
+      "kind": "disclosure",
+      "summary": "パスワード・二段階認証を強制リセットし、外部サービスのキー再発行を該当利用者に依頼。",
+      "sourceUrl": "https://jp.asteria.com/news/2026121847223/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "note": "両製品に第三者による不正アクセスが発生した日として公表。",
+      "sourceUrl": "https://jp.asteria.com/news/2026121847223/",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-12-17"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "被害の初確認日は公表資料に明記されていない。",
+      "sourceUrl": "https://jp.asteria.com/news/2026121847223/",
+      "reviewedDate": "2026-12-21"
+    }
+  }
+}

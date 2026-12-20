@@ -1,0 +1,92 @@
+{
+  "id": "familymart-network-print-2026",
+  "company": "株式会社ファミリーマート／シャープマーケティングジャパン株式会社",
+  "geography": "日本",
+  "title": "印刷アプリへの不正アクセスで印刷情報漏えいのおそれ",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": null,
+  "occurredDateLabel": "攻撃開始日未公表",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月16日に異常を検知し、翌日に情報取得の形跡を確認してアプリを停止。印刷番号・プレビュー画像365,303件が漏えいした可能性を公表した。",
+  "affectedData": [
+    "2026年11月30日14時47分～12月16日11時40分にスマートフォンアプリ経由でアップロードされた印刷番号・プレビュー用サムネイル。複数ページの場合の画像は先頭ページのみ。"
+  ],
+  "counts": [
+    {
+      "value": 365303,
+      "unit": "件",
+      "status": "possible",
+      "label": "対象期間の漏えいのおそれがある印刷情報",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "対象は匿名で利用するアプリ。アプリは氏名・連絡先・決済情報を取得・保持しないが、利用者が登録した画像や文書の内容とこの点は別。",
+    "Web版や店舗コピー機の他機能は対象外。対象期間は印刷情報の登録期間で、攻撃期間ではない。件数は人数・確定漏えい件数ではない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.family.co.jp/info/info_20261217.html",
+      "title": "ファミリーマート：スマートフォンアプリの停止案内",
+      "publishedDate": "2026-12-17"
+    },
+    {
+      "url": "https://www.family.co.jp/info/info_20261218.html",
+      "title": "ファミリーマート・シャープマーケティングジャパン：印刷アプリの不正アクセス",
+      "publishedDate": "2026-12-18"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "関連サーバーの異常を検知",
+      "kind": "update",
+      "summary": "早朝に異常を検知し、同日午前にアクセスを制限した。",
+      "sourceUrl": "https://www.family.co.jp/info/info_20261218.html"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "取得の形跡を確認しアプリを緊急停止",
+      "kind": "update",
+      "summary": "午前11時台に取得の形跡を確認。ファミリーマートは同日にサービス停止を案内。",
+      "sourceUrl": "https://www.family.co.jp/info/info_20261218.html"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "両社が不正アクセスと影響範囲を公表",
+      "kind": "disclosure",
+      "summary": "印刷情報365,303件について外部漏えいのおそれ。",
+      "sourceUrl": "https://www.family.co.jp/info/info_20261218.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "アクセス開始日を資料から特定できない。",
+      "sourceUrl": "https://www.family.co.jp/info/info_20261218.html",
+      "reviewedDate": "2026-12-21"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "note": "不正アクセスによる情報取得の形跡を確認した日。公表件数全体の漏えい確定日ではない。",
+      "sourceUrl": "https://www.family.co.jp/info/info_20261218.html",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-12-17"
+    }
+  },
+  "detectedDate": "2026-12-16"
+}

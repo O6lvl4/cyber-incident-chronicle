@@ -1,0 +1,101 @@
+{
+  "id": "meiko-career-japany-2026",
+  "company": "株式会社明光キャリアパートナーズ",
+  "geography": "日本",
+  "title": "日本語学習ツールJapanyの不正アクセスと漏えいのおそれ",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-21",
+  "occurredDate": null,
+  "occurredDateLabel": "2026年12月9日〜10日頃（推定）",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "ソフトウェアの脆弱性悪用の可能性（事業者の推定）",
+    "status": "possible"
+  },
+  "summary": "12月9～10日頃の不正アクセスを受け、11日に対象サーバーを停止・隔離。登録者最大30,085名の情報について漏えいの可能性があると公表。外部送信の痕跡は確認されていない。",
+  "affectedData": [
+    "登録者の氏名・連絡先、学習計画・進捗・履歴、所属・利用区分、ログインIDやハッシュ化済みパスワード。"
+  ],
+  "counts": [
+    {
+      "value": 30085,
+      "unit": "名",
+      "status": "possible",
+      "label": "漏えい可能性を否定できない最大範囲の登録者",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "退会済み等の無効アカウントも含む最大数。実際の漏えいは未確認。",
+    "原因はソフトウェアの脆弱性悪用と推定しているが、原因・影響範囲は調査中。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.meikonet.co.jp/ja/news/news20261218.html",
+      "title": "明光ネットワークジャパン：子会社のJapanyに関する公表",
+      "publishedDate": "2026-12-18"
+    },
+    {
+      "url": "https://meiko-career.jp/393/",
+      "title": "明光キャリアパートナーズ：Japany不正アクセスの第1報",
+      "publishedDate": "2026-12-18"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "label": "不正アクセスが発生した時期",
+      "kind": "occurrence",
+      "summary": "12月9日から10日頃との事業者の推定。",
+      "sourceUrl": "https://meiko-career.jp/393/"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "不審ファイルを発見し対象サーバーを隔離",
+      "kind": "update",
+      "summary": "保守運用中に発見し、対象サーバー停止等の措置を実施。",
+      "sourceUrl": "https://meiko-career.jp/393/"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "個人情報が影響を受けた可能性を確認",
+      "kind": "update",
+      "summary": "個人情報保存先がアクセスされた可能性が判明。実際の漏えいは未確認。",
+      "sourceUrl": "https://meiko-career.jp/393/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "漏えい可能性を公表",
+      "kind": "disclosure",
+      "summary": "対象は退会済み等を含む登録者最大30,085名。",
+      "sourceUrl": "https://meiko-career.jp/393/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "approximate",
+      "label": "2026年12月9日〜10日頃（推定）",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-10",
+      "note": "会社が推定した不正アクセス時期。検知日は12月11日。",
+      "sourceUrl": "https://meiko-career.jp/393/",
+      "reviewedDate": "2026-12-21"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-11",
+      "note": "不審なファイルが確認され対象サーバーを停止・隔離した日。実漏えいは未確認。",
+      "sourceUrl": "https://meiko-career.jp/393/",
+      "reviewedDate": "2026-12-21",
+      "startDate": "2026-12-11"
+    }
+  },
+  "detectedDate": "2026-12-11"
+}
