@@ -1,0 +1,155 @@
+{
+  "id": "scala-ientry-2026",
+  "company": "株式会社スカラコミュニケーションズ（損保ジャパン等）",
+  "geography": "日本",
+  "title": "アンケートフォーム「i-entry」への不正アクセスによる情報流出",
+  "announcementDate": "2026-12-07",
+  "updatedDate": "2026-12-21",
+  "statusAsOfDate": "2026-12-21",
+  "lastVerifiedDate": "2026-12-22",
+  "occurredDate": "2026-12-04",
+  "occurredDateLabel": "2026-12-04",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "提供元のi-entryに対する不正アクセス（詳細な侵入経路を調査）",
+    "status": "unknown"
+  },
+  "summary": "12月4日に不正アクセスを受け、スカラコミュニケーションズが利用企業8社の環境の情報流出を確認。損保ジャパンは12月21日の第2報で、同社に関係する対象データの区分別上限を公表した。",
+  "affectedData": [
+    "アンケート・申込フォームの回答や利用アカウントに関する情報。項目は利用企業ごとに異なる。",
+    "損保ジャパン：氏名や連絡先、証券番号、生年月日、自由記述など。自由記述に健康情報を含む可能性がある。"
+  ],
+  "counts": [
+    {
+      "value": 8,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "提供元：流出対象環境の利用企業数",
+      "approximate": false
+    },
+    {
+      "value": 11620000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの区分別上限：契約者名・連絡先・生年月日・証券番号",
+      "approximate": false
+    },
+    {
+      "value": 2390000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの区分別上限：契約者名・連絡先・証券番号",
+      "approximate": false
+    },
+    {
+      "value": 2280000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの区分別上限：被保険者名・連絡先・証券番号",
+      "approximate": false
+    },
+    {
+      "value": 960000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの区分別上限：自由記述を含むデータ",
+      "approximate": false
+    },
+    {
+      "value": 3000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの区分別上限：上記以外の組合せ",
+      "approximate": false
+    },
+    {
+      "value": 620000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの別掲上限：証券番号が不明のデータ",
+      "approximate": false
+    },
+    {
+      "value": 9700000,
+      "unit": "件",
+      "status": "possible",
+      "label": "損保ジャパンの別掲上限：同社DB照合なしに個人特定できないデータ",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "損保ジャパンの件数は区分別の対象データの上限で、流出が確認済みの固有顧客数ではない。名寄せ継続中。最大値の横断合算はしない。",
+    "損保ジャパンは口座情報、クレジットカード情報、マイナンバーの漏えいを確認しておらず、自社システムへの不正アクセスも未確認。",
+    "認証・データベースを共用しない別システムのため、10月のi-ask事案と分ける。関連性は調査中。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf",
+      "title": "損保ジャパン：委託先i-entryへの不正アクセス（第1報）",
+      "publishedDate": "2026-12-07"
+    },
+    {
+      "url": "https://scala-com.jp/news/2026/12-1/",
+      "title": "スカラコミュニケーションズ：i-entryの不正アクセス・情報流出",
+      "publishedDate": "2026-12-08"
+    },
+    {
+      "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf",
+      "title": "損保ジャパン：委託先i-entryへの不正アクセス（第2報）",
+      "publishedDate": "2026-12-21"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-04",
+      "label": "不正アクセス発生・検知",
+      "kind": "occurrence",
+      "summary": "提供元が検知・遮断し、i-entryの環境を停止。利用企業への連絡を開始。",
+      "sourceUrl": "https://scala-com.jp/news/2026/12-1/"
+    },
+    {
+      "date": "2026-12-07",
+      "label": "損保ジャパンが第1報",
+      "kind": "disclosure",
+      "summary": "委託先での顧客情報漏えいの可能性を公表。",
+      "sourceUrl": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261207_1.pdf"
+    },
+    {
+      "date": "2026-12-08",
+      "label": "提供元が公表",
+      "kind": "update",
+      "summary": "利用企業8社の環境における情報の外部流出を確認。",
+      "sourceUrl": "https://scala-com.jp/news/2026/12-1/"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "損保ジャパンが対象データの区分別上限を公表",
+      "kind": "update",
+      "summary": "顧客の特定と名寄せは継続中。",
+      "sourceUrl": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-04",
+      "note": "提供元が公表した当日内の不正アクセス期間（3時28分頃〜18時11分頃）。",
+      "sourceUrl": "https://scala-com.jp/news/2026/12-1/",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-12-04"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "データの持ち出し自体は確認したが、発生日・検知日と別の初確認日の記載は確認できない。",
+      "sourceUrl": "https://scala-com.jp/news/2026/12-1/",
+      "reviewedDate": "2026-12-22"
+    }
+  },
+  "detectedDate": "2026-12-04"
+}

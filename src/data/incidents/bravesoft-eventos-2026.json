@@ -4,9 +4,9 @@
   "geography": "日本",
   "title": "イベント運営サービス「eventos」への不正アクセス",
   "announcementDate": "2026-12-11",
-  "updatedDate": "2026-12-11",
-  "statusAsOfDate": "2026-12-11",
-  "lastVerifiedDate": "2026-12-13",
+  "updatedDate": "2026-12-21",
+  "statusAsOfDate": "2026-12-21",
+  "lastVerifiedDate": "2026-12-22",
   "occurredDate": "2026-12-08",
   "occurredDateLabel": "2026-12-08〜2026-12-09",
   "detectedDate": "2026-12-10",
@@ -21,7 +21,8 @@
   },
   "summary": "事業者は不正アクセスと情報流出を確認。個人情報約198万件は漏えいした可能性のある範囲で、確定件数・人数ではない。",
   "affectedData": [
-    "利用企業担当者と会員の氏名、連絡先、イベント登録情報など。"
+    "利用企業担当者と会員の氏名、連絡先、イベント登録情報など。",
+    "KDDI SUMMIT 2026は企業名、部署名、氏名、電話番号、メールアドレスの漏えいをKDDIが確認。アンケート回答や講演視聴履歴などは漏えいの可能性。"
   ],
   "counts": [
     {
@@ -34,13 +35,31 @@
   ],
   "caveats": [
     "74社は接続用の鍵を通じた会員情報の取得を確認した利用企業数で、漏えい人数ではない。",
-    "カード番号とパスワードは流出対象外と公表。情報の不正利用は公表時点で未確認。"
+    "カード番号とパスワードは流出対象外と公表。情報の不正利用は公表時点で未確認。",
+    "以下は同じeventos事案の利用企業別の範囲で、全体の概数に加算しない。KDDIは参加者の一部について漏えい確認の範囲を最大12,887件と公表。人数ではなく上限。KDDIの通信・サービス設備への影響はないと公表。",
+    "朝日新聞社は朝日地球会議と関連イベントで26,413人分の漏えいを確認、影響可能性のある範囲は最大26,547人（重複加算しない）。別イベントのReライフフェス2027では132人の漏えいを確認。",
+    "bravesoftの年末年始の計画停止は予防措置で、本件による業務停止として扱わない。"
   ],
   "sources": [
     {
       "title": "bravesoft株式会社：12月11日公表",
       "url": "https://bravesoft.co.jp/news/20261211/",
       "publishedDate": "2026-12-11"
+    },
+    {
+      "title": "bravesoft：専用ページ（12月17日開設・12月21日更新）",
+      "url": "https://eventos.tokyo/incident/",
+      "publishedDate": "2026-12-17"
+    },
+    {
+      "title": "KDDI：12月18日公表（KDDI SUMMIT 2026）",
+      "url": "https://www.kddi.com/important-news/20261217",
+      "publishedDate": "2026-12-18"
+    },
+    {
+      "title": "朝日新聞社：12月18日公表（主催イベント）",
+      "url": "https://www.asahi.com/corporate/info/17144776",
+      "publishedDate": "2026-12-18"
     }
   ],
   "timeline": [
@@ -64,6 +83,34 @@
       "kind": "disclosure",
       "summary": "個人情報の影響範囲は調査中。",
       "sourceUrl": "https://bravesoft.co.jp/news/20261211/"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "事業者が専用案内ページを公開",
+      "kind": "update",
+      "summary": "確報に向けた案内をまとめた専用ページを開設。",
+      "sourceUrl": "https://eventos.tokyo/incident/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "KDDIが自社イベント参加者の影響を公表",
+      "kind": "update",
+      "summary": "12月11日に通知を受領し、同日に漏えいを確認したと公表。二次被害は公表時点で未確認。",
+      "sourceUrl": "https://www.kddi.com/important-news/20261217"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "朝日新聞社が主催イベントの影響を公表",
+      "kind": "update",
+      "summary": "朝日地球会議・関連イベントとReライフフェス2027で影響範囲を公表。",
+      "sourceUrl": "https://www.asahi.com/corporate/info/17144776"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "事業者が利用企業別の連絡開始を公表",
+      "kind": "update",
+      "summary": "利用企業に自社分の件数・項目を順次連絡する旨を更新。全体の件数は概数のまま調査中。",
+      "sourceUrl": "https://eventos.tokyo/incident/"
     }
   ],
   "eventDates": {

@@ -1,0 +1,77 @@
+{
+  "id": "milbon-order-shipping-server-2026",
+  "company": "株式会社ミルボン",
+  "geography": "日本",
+  "title": "受発注・出荷データ連携サーバーへの不正アクセス",
+  "announcementDate": "2026-12-21",
+  "updatedDate": "2026-12-21",
+  "statusAsOfDate": "2026-12-21",
+  "lastVerifiedDate": "2026-12-22",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月10日に自社の受発注・出荷データ連携サーバーへの不正アクセスを確認。公式通販の出荷情報が漏えいした可能性を公表した。",
+  "affectedData": [
+    "2023年1月6日〜2026年12月9日出荷分の納品先氏名、商品情報、出荷日、美容室名、送り状番号など。"
+  ],
+  "counts": [],
+  "caveats": [
+    "出荷日は対象データの期間。住所、電話番号、メールアドレス、カード番号は対象外。外部送信は未確認、件数は調査中。",
+    "公式通販のログイン、購入、発送への影響はないと公表。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.milbon.com/ja/news/detail_003255.html",
+      "title": "ミルボン：受発注・出荷データ連携サーバーの不正アクセス（第1報）",
+      "publishedDate": "2026-12-21"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "label": "不正アクセスを確認",
+      "kind": "update",
+      "summary": "同日、関連サーバーの通信を遮断。",
+      "sourceUrl": "https://www.milbon.com/ja/news/detail_003255.html"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "個人情報保護委員会に報告",
+      "kind": "update",
+      "summary": "漏えいの有無を調査中。",
+      "sourceUrl": "https://www.milbon.com/ja/news/detail_003255.html"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "第1報を公表",
+      "kind": "disclosure",
+      "summary": "外部に送信された事実は未確認。",
+      "sourceUrl": "https://www.milbon.com/ja/news/detail_003255.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "12月10日はアクセスが判明した日。開始日・期間は資料に明示されない。",
+      "sourceUrl": "https://www.milbon.com/ja/news/detail_003255.html",
+      "reviewedDate": "2026-12-22"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えいは可能性で、調査中。",
+      "sourceUrl": "https://www.milbon.com/ja/news/detail_003255.html",
+      "reviewedDate": "2026-12-22"
+    }
+  },
+  "detectedDate": "2026-12-10"
+}

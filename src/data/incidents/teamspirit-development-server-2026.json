@@ -1,0 +1,115 @@
+{
+  "id": "teamspirit-development-server-2026",
+  "company": "株式会社チームスピリット",
+  "geography": "日本",
+  "title": "開発用サーバーへの不正アクセスに伴う個人情報流出",
+  "announcementDate": "2026-11-06",
+  "updatedDate": "2026-12-18",
+  "statusAsOfDate": "2026-12-18",
+  "lastVerifiedDate": "2026-12-22",
+  "occurredDate": "2026-10-27",
+  "occurredDateLabel": "2026-10-27",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "開発用サーバーの設定および情報管理の不備",
+    "status": "confirmed"
+  },
+  "summary": "開発用サーバーへの不正ログインに関連し、同社管理のクラウドからデータが取得された。12月18日の続報は重複除外後28,824件を維持し、要配慮個人情報の内数を35件から28件に修正した。",
+  "affectedData": [
+    "顧客担当者・利用者、問い合わせをした人、退職者を含む従業員の情報。",
+    "勤怠記録の流出は本番と別の同社管理環境で保管していたデータ。"
+  ],
+  "counts": [
+    {
+      "value": 28824,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "確認された重複除外後の流出件数",
+      "approximate": false
+    },
+    {
+      "value": 28,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "うち要配慮個人情報の件数（訂正後）",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "28,824件は重複を除いた情報の件数であり、人数とは断定しない。要配慮個人情報28件は内数。",
+    "顧客のTeamSpirit本番利用データへの不正アクセス、流出情報の不正利用は公表時点で未確認。",
+    "確認できる調査記録には10月27日より前の侵入痕跡がないが、それ以前の侵入不存在まで断定しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.teamspirit.com/news/information/2026/11/2026_1106_01/",
+      "title": "チームスピリット：開発用サーバーへの不正アクセスと情報流出（11月16日FAQ訂正を含む）",
+      "publishedDate": "2026-11-06"
+    },
+    {
+      "url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/",
+      "title": "チームスピリット：調査および再発防止策の続報",
+      "publishedDate": "2026-12-18"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-10-27",
+      "label": "不正アクセスと社内クラウドからのデータ取得を確認",
+      "kind": "occurrence",
+      "summary": "開発用サーバーを停止し、外部からの接続を遮断。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/11/2026_1106_01/"
+    },
+    {
+      "date": "2026-10-30",
+      "label": "個人情報保護委員会へ報告",
+      "kind": "update",
+      "summary": "以後、進捗に応じて説明。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+    },
+    {
+      "date": "2026-11-06",
+      "label": "初報で流出を公表",
+      "kind": "disclosure",
+      "summary": "重複を除く28,824件。初報の要配慮個人情報は35件。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/11/2026_1106_01/"
+    },
+    {
+      "date": "2026-11-16",
+      "label": "利用企業へのFAQ回答を訂正",
+      "kind": "update",
+      "summary": "報告等の要否は利用企業自身が判断する旨に修正。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/11/2026_1106_01/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "続報で一部内数を訂正",
+      "kind": "update",
+      "summary": "全体28,824件は不変。要配慮個人情報は28件へ訂正。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-10-27",
+      "note": "初報の記載日。続報では調査可能な記録に同日より前の侵入痕跡はなかったとした。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/11/2026_1106_01/",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-10-27"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-10-27",
+      "note": "会社が外部からのデータ取得と同日の遮断を記載した日。",
+      "sourceUrl": "https://corp.teamspirit.com/news/information/2026/11/2026_1106_01/",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-10-27"
+    }
+  },
+  "detectedDate": "2026-10-27"
+}

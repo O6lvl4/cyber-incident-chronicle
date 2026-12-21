@@ -4,9 +4,9 @@
   "geography": "日本",
   "title": "ウェブサイトへの不正アクセスで受講者情報の漏えいを確認",
   "announcementDate": "2026-11-29",
-  "updatedDate": "2026-11-29",
-  "statusAsOfDate": "2026-11-29",
-  "lastVerifiedDate": "2026-12-02",
+  "updatedDate": "2026-12-21",
+  "statusAsOfDate": "2026-12-21",
+  "lastVerifiedDate": "2026-12-22",
   "occurredDate": null,
   "occurredDateLabel": "未公表",
   "detectedDate": "2026-11-28",
@@ -17,30 +17,45 @@
   ],
   "disclosureStatus": "confirmed",
   "attackMethod": {
-    "label": "第三者による不正アクセス",
+    "label": "公式サイトのシステムの脆弱性が悪用された",
     "status": "confirmed"
   },
-  "summary": "保守業者の連絡後にウェブサイトを停止。11月29日、保管データのダウンロードと漏えいを確認。保管されていた全件にあたる約121万人分が対象とみられるが、詳細は調査中。",
+  "summary": "11月29日にウェブサイトからのデータ持ち出しを確認。12月21日の第3報は、持ち出し記録に基づく推定を1,214,586件（無効・重複除外後は約118万件）とし、22日からの個別通知を案内した。",
   "affectedData": [
-    "会員番号・氏名・住所・電話番号・生年月日等。銀行口座やカード情報は対象外。"
+    "顧客番号・氏名・住所・電話番号・生年月日・性別・メールアドレスなど。",
+    "容易に元へ戻せないよう加工したパスワードが含まれる。口座・カード情報は対象外。"
   ],
   "counts": [
     {
-      "value": 1210000,
-      "unit": "人",
-      "status": "possible",
-      "label": "保管全件に相当する推定対象者数",
+      "value": 1214586,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "持ち出し記録から推定した漏えい件数",
+      "approximate": true
+    },
+    {
+      "value": 1180000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "うち無効・重複データを除いた推定件数",
       "approximate": true
     }
   ],
   "caveats": [
-    "漏えいの発生確認と対象人数の推定は区別。"
+    "漏えい自体は確認済みだが、件数は記録からの推定で、人数ではない。無効・重複除外後の件数は総数へ加算しない。",
+    "初報・第2報の約121万人相当という記載ではなく、第3報の単位・推計を採用。2020年1月期以降の講座申込者およびサイト利用登録者が対象。",
+    "別システムへの侵入拡大の痕跡は確認されていない。個別メール通知は12月22日から、連絡不能者の郵送は2027年1月中旬以降の予定。"
   ],
   "sources": [
     {
       "url": "https://www.nhk-cul-online.jp/ondemandseminar/mypage.php",
       "title": "ウェブサイトへの不正アクセスで受講者情報の漏えいを確認",
       "publishedDate": "2026-11-29"
+    },
+    {
+      "url": "https://www.nhk-cul-online.jp/ondemandseminar/index.php?t=f130aa10cd942c89a480f7ac49e179b3f7788dfa19ab2c0aa298401e5fa0b051",
+      "title": "NHK文化センター：第1〜第3報（調査結果と個別通知）",
+      "publishedDate": "2026-12-21"
     }
   ],
   "timeline": [
@@ -57,6 +72,20 @@
       "kind": "disclosure",
       "summary": "実際の外部ダウンロードを確認。対象数の詳細は調査中。",
       "sourceUrl": "https://www.nhk-cul-online.jp/ondemandseminar/mypage.php"
+    },
+    {
+      "date": "2026-12-02",
+      "label": "第2報を公表",
+      "kind": "update",
+      "summary": "以前の対象推定と一部対象者へのメール通知を案内。",
+      "sourceUrl": "https://www.nhk-cul-online.jp/ondemandseminar/index.php?t=f130aa10cd942c89a480f7ac49e179b3f7788dfa19ab2c0aa298401e5fa0b051"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "第3報で調査結果を公表",
+      "kind": "update",
+      "summary": "件数を1,214,586件（推定）とし、無効・重複を除くと約118万件と公表。",
+      "sourceUrl": "https://www.nhk-cul-online.jp/ondemandseminar/index.php?t=f130aa10cd942c89a480f7ac49e179b3f7788dfa19ab2c0aa298401e5fa0b051"
     }
   ],
   "eventDates": {

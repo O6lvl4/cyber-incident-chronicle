@@ -1,0 +1,129 @@
+{
+  "id": "densan-barcode-payment-gateway-2026",
+  "company": "株式会社電算システム（成田市上下水道アプリ等）",
+  "geography": "日本",
+  "title": "決済ゲートウェイへの不正アクセス、成田市の利用者情報漏えい",
+  "announcementDate": "2026-12-15",
+  "updatedDate": "2026-12-21",
+  "statusAsOfDate": "2026-12-21",
+  "lastVerifiedDate": "2026-12-22",
+  "occurredDate": "2026-12-10",
+  "occurredDateLabel": "2026-12-10〜2026-12-11",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "決済ゲートウェイの設定不備が確認された",
+    "status": "confirmed"
+  },
+  "summary": "12月10〜11日に決済ゲートウェイへ不正アクセス。提供元は12月15日に注文情報・加盟店情報の漏えい可能性を公表し、成田市は21日に市の決済利用者情報100件の漏えいを確認したと公表。",
+  "affectedData": [
+    "電子バーコード決済関連の注文・支払情報。成田市の対象は氏名、電話番号、決済金額、支払期限、決済用データ。",
+    "提供元によると一部加盟店の情報も漏えいした可能性がある。"
+  ],
+  "counts": [
+    {
+      "value": 9435,
+      "unit": "件",
+      "status": "possible",
+      "label": "提供元：漏えいのおそれのある注文情報の上限",
+      "approximate": false
+    },
+    {
+      "value": 1016,
+      "unit": "社",
+      "status": "possible",
+      "label": "提供元：加盟店情報の対象範囲上限",
+      "approximate": false
+    },
+    {
+      "value": 100,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "成田市：漏えいを確認した対象件数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "最大9,435件・最大1,016社は提供元の対象範囲の可能性で、確定件数・人数ではない。成田市の100件は同一事案の一部で、全体に加算しない。",
+    "成田市の口座振替利用者は対象外。ログが記録された期間は攻撃時期とは異なる。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf",
+      "title": "電算システム：決済ゲートウェイへの不正アクセス",
+      "publishedDate": "2026-12-15"
+    },
+    {
+      "url": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html",
+      "title": "成田市：電子バーコード決済利用者への第1・第2報",
+      "publishedDate": "2026-12-21"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "label": "不正アクセス開始",
+      "kind": "occurrence",
+      "summary": "委託先の決済ゲートウェイが12月11日まで不正アクセスを受けた。",
+      "sourceUrl": "https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "事業者が異常を検知",
+      "kind": "update",
+      "summary": "同日中にアクセス防止措置を講じた。",
+      "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "委託業者が外部漏えいを確認",
+      "kind": "update",
+      "summary": "15日に委託業者から成田市へ報告した。",
+      "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "提供元が公表",
+      "kind": "disclosure",
+      "summary": "注文情報・加盟店情報の閲覧または取得の可能性を公表。",
+      "sourceUrl": "https://www.densan-s.co.jp/wp/wp-content/uploads/2026/12/20261215.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "成田市第1報",
+      "kind": "update",
+      "summary": "市の対象は暫定推計で100件。",
+      "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "成田市第2報",
+      "kind": "update",
+      "summary": "対象5日分のログに含まれた100件の漏えいを確認したと公表。",
+      "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-10〜2026-12-11",
+      "note": "成田市が公表した攻撃期間。",
+      "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-11"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-14",
+      "note": "成田市の説明による委託事業者での外部漏えい判明日。市への連絡は15日。",
+      "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-12-14"
+    }
+  },
+  "detectedDate": "2026-12-11"
+}
