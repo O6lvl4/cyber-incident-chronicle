@@ -75,31 +75,31 @@ import record71 from './entities/daiso-store-order-2026.json' with { type: 'json
 import record72 from './entities/daiwa-institute-research.json' with { type: 'json' };
 import record73 from './entities/daiwa-securities.json' with { type: 'json' };
 import record74 from './entities/dennys-japan.json' with { type: 'json' };
-import record75 from './entities/dentsu-digital.json' with { type: 'json' };
-import record76 from './entities/dentsu-soken.json' with { type: 'json' };
-import record77 from './entities/dhc.json' with { type: 'json' };
-import record78 from './entities/digital-agency.json' with { type: 'json' };
-import record79 from './entities/digital-arts.json' with { type: 'json' };
-import record80 from './entities/dip.json' with { type: 'json' };
-import record81 from './entities/dirigio.json' with { type: 'json' };
-import record82 from './entities/doutor-coffee.json' with { type: 'json' };
-import record83 from './entities/dwango.json' with { type: 'json' };
-import record84 from './entities/enecom.json' with { type: 'json' };
-import record85 from './entities/ensapia-tokyo.json' with { type: 'json' };
-import record86 from './entities/epark-relax.json' with { type: 'json' };
-import record87 from './entities/eplus.json' with { type: 'json' };
-import record88 from './entities/estore.json' with { type: 'json' };
-import record89 from './entities/evergreen-marketing.json' with { type: 'json' };
-import record90 from './entities/familymart.json' with { type: 'json' };
-import record91 from './entities/fancl.json' with { type: 'json' };
-import record92 from './entities/fdma.json' with { type: 'json' };
-import record93 from './entities/felissimo.json' with { type: 'json' };
-import record94 from './entities/fines.json' with { type: 'json' };
-import record95 from './entities/flex-gallery.json' with { type: 'json' };
-import record96 from './entities/fuji-television.json' with { type: 'json' };
-import record97 from './entities/fujicco.json' with { type: 'json' };
-import record98 from './entities/fujikura.json' with { type: 'json' };
-import record99 from './entities/fujitsu.json' with { type: 'json' };
+import record75 from './entities/densan-system.json' with { type: 'json' };
+import record76 from './entities/dentsu-digital.json' with { type: 'json' };
+import record77 from './entities/dentsu-soken.json' with { type: 'json' };
+import record78 from './entities/dhc.json' with { type: 'json' };
+import record79 from './entities/digital-agency.json' with { type: 'json' };
+import record80 from './entities/digital-arts.json' with { type: 'json' };
+import record81 from './entities/dip.json' with { type: 'json' };
+import record82 from './entities/dirigio.json' with { type: 'json' };
+import record83 from './entities/doutor-coffee.json' with { type: 'json' };
+import record84 from './entities/dwango.json' with { type: 'json' };
+import record85 from './entities/enecom.json' with { type: 'json' };
+import record86 from './entities/ensapia-tokyo.json' with { type: 'json' };
+import record87 from './entities/epark-relax.json' with { type: 'json' };
+import record88 from './entities/eplus.json' with { type: 'json' };
+import record89 from './entities/estore.json' with { type: 'json' };
+import record90 from './entities/evergreen-marketing.json' with { type: 'json' };
+import record91 from './entities/familymart.json' with { type: 'json' };
+import record92 from './entities/fancl.json' with { type: 'json' };
+import record93 from './entities/fdma.json' with { type: 'json' };
+import record94 from './entities/felissimo.json' with { type: 'json' };
+import record95 from './entities/fines.json' with { type: 'json' };
+import record96 from './entities/flex-gallery.json' with { type: 'json' };
+import record97 from './entities/fuji-television.json' with { type: 'json' };
+import record98 from './entities/fujicco.json' with { type: 'json' };
+import record99 from './entities/fujikura.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -177,29 +177,29 @@ export const ENTITIES_PART_1 = {
   "daiwa-institute-research": record72,
   "daiwa-securities": record73,
   "dennys-japan": record74,
-  "dentsu-digital": record75,
-  "dentsu-soken": record76,
-  "dhc": record77,
-  "digital-agency": record78,
-  "digital-arts": record79,
-  "dip": record80,
-  "dirigio": record81,
-  "doutor-coffee": record82,
-  "dwango": record83,
-  "enecom": record84,
-  "ensapia-tokyo": record85,
-  "epark-relax": record86,
-  "eplus": record87,
-  "estore": record88,
-  "evergreen-marketing": record89,
-  "familymart": record90,
-  "fancl": record91,
-  "fdma": record92,
-  "felissimo": record93,
-  "fines": record94,
-  "flex-gallery": record95,
-  "fuji-television": record96,
-  "fujicco": record97,
-  "fujikura": record98,
-  "fujitsu": record99,
+  "densan-system": record75,
+  "dentsu-digital": record76,
+  "dentsu-soken": record77,
+  "dhc": record78,
+  "digital-agency": record79,
+  "digital-arts": record80,
+  "dip": record81,
+  "dirigio": record82,
+  "doutor-coffee": record83,
+  "dwango": record84,
+  "enecom": record85,
+  "ensapia-tokyo": record86,
+  "epark-relax": record87,
+  "eplus": record88,
+  "estore": record89,
+  "evergreen-marketing": record90,
+  "familymart": record91,
+  "fancl": record92,
+  "fdma": record93,
+  "felissimo": record94,
+  "fines": record95,
+  "flex-gallery": record96,
+  "fuji-television": record97,
+  "fujicco": record98,
+  "fujikura": record99,
 } as Record<string, EntityClassification>;

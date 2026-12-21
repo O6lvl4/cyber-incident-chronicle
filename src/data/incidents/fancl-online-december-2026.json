@@ -1,0 +1,88 @@
+{
+  "id": "fancl-online-december-2026",
+  "company": "株式会社ファンケル",
+  "geography": "日本",
+  "title": "ファンケルオンラインで会員情報の第三者閲覧を確認",
+  "announcementDate": "2026-12-21",
+  "updatedDate": "2026-12-21",
+  "statusAsOfDate": "2026-12-21",
+  "lastVerifiedDate": "2026-12-22",
+  "occurredDate": "2026-12-15",
+  "occurredDateLabel": "2026-12-15〜2026-12-16",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス（具体的手法・初期侵入経路は未公表）",
+    "status": "unknown"
+  },
+  "summary": "12月15〜16日の不正アクセスで会員情報の一部が第三者に閲覧されたことが17日に判明。21日公表の対象は670,712名。",
+  "affectedData": [
+    "氏名、住所、電話番号、メールアドレス、生年月日、性別、顧客番号。"
+  ],
+  "counts": [
+    {
+      "value": 670712,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "閲覧対象の顧客数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "確認した被害は第三者による閲覧。外部への持ち出しや再配布を確認したとまでは公表していない。決済情報は対象外。",
+    "10月公表のファンケル／アテニア事案とは発生期間・対象範囲が異なる。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.fancl.jp/news/pdf/20261221_1.pdf",
+      "title": "ファンケル：ファンケルオンラインへの不正アクセス",
+      "publishedDate": "2026-12-21"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-15",
+      "label": "第三者による会員情報閲覧",
+      "kind": "occurrence",
+      "summary": "閲覧があった期間は12月15日から16日まで。",
+      "sourceUrl": "https://www.fancl.jp/news/pdf/20261221_1.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "閲覧の事実が判明",
+      "kind": "update",
+      "summary": "拡大防止措置をとり、関係当局へ報告・相談。",
+      "sourceUrl": "https://www.fancl.jp/news/pdf/20261221_1.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "対象人数を公表",
+      "kind": "disclosure",
+      "summary": "対象顧客670,712名。",
+      "sourceUrl": "https://www.fancl.jp/news/pdf/20261221_1.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-15〜2026-12-16",
+      "note": "会社が記載した第三者による閲覧の発生期間。",
+      "sourceUrl": "https://www.fancl.jp/news/pdf/20261221_1.pdf",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-16"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "note": "第三者による会員情報の閲覧が判明した日。",
+      "sourceUrl": "https://www.fancl.jp/news/pdf/20261221_1.pdf",
+      "reviewedDate": "2026-12-22",
+      "startDate": "2026-12-17"
+    }
+  },
+  "detectedDate": "2026-12-17"
+}
