@@ -7,9 +7,9 @@
   "announcementDateLabel": "確認できた公式公表日",
   "occurredDate": null,
   "occurredDateLabel": "攻撃開始日未公表",
-  "updatedDate": "2026-12-04",
-  "statusAsOfDate": "2026-12-04",
-  "lastVerifiedDate": "2026-12-06",
+  "updatedDate": "2026-12-22",
+  "statusAsOfDate": "2026-12-22",
+  "lastVerifiedDate": "2026-12-23",
   "impactTypes": [
     "unauthorizedAccess",
     "leak",
@@ -20,7 +20,7 @@
     "label": "サーバーの脆弱性を悪用した不正アクセス",
     "status": "confirmed"
   },
-  "summary": "12月4日公表の外部調査結果で、流出したメールアドレスは区分間の重複を除き82,035,384件、契約企業369社で確定した。件数は人数とは一致しない。旧環境の提供を終了し、新サービスは12月8日から順次提供予定。",
+  "summary": "12月4日公表の外部調査結果で、流出したメールアドレスは区分間の重複を除き82,035,384件、契約企業369社で確定した。件数は人数とは一致しない。旧環境の提供を終了し、新サービスは12月8日から順次提供予定。 郡山市は22日に市の2システム別の対象件数を公表。",
   "affectedData": [
     "メールアドレスと契約企業が登録した氏名・性別・生年月日・電話番号・会員番号・住所等（企業ごとに異なる）",
     "配信宛先等の記録",
@@ -96,6 +96,20 @@
       "status": "confirmed",
       "label": "ベルクのメールアドレス確定値。提供元全体値へ加算しない",
       "approximate": false
+    },
+    {
+      "value": 7486,
+      "unit": "件",
+      "label": "郡山市：オンライン申請の対象メールアドレス",
+      "approximate": false,
+      "status": "confirmed"
+    },
+    {
+      "value": 1385,
+      "unit": "件",
+      "label": "郡山市：マイナンバーカード交付予約の対象メールアドレス",
+      "approximate": false,
+      "status": "confirmed"
     }
   ],
   "caveats": [
@@ -111,7 +125,8 @@
     "セガの数値はメールアドレス件数で人数ではない。対象メール11通の配信期間を攻撃期間と扱わない。アーケードネットワークの別事案とは混同しない。",
     "Payどんの125,972件は下流サービスのメールアドレスの件数で、提供元の全体値へ加算しない。通知再開の目処はアララメッセージの再開とは無関係。11月のWallet Station事案とは別。",
     "ベルクの11月3日速報にあった氏名2,352件は取り消し。提供元全体の訂正ではない。",
-    "12月2日の3社共同発表はアララの同一事案。11月27日公表の3社データ領域事案とは別。"
+    "12月2日の3社共同発表はアララの同一事案。11月27日公表の3社データ領域事案とは別。",
+    "市の2件数は重複除外済みの人数ではなく、アララの全体件数に加算しない。"
   ],
   "sources": [
     {
@@ -168,6 +183,11 @@
       "url": "https://www.arara.com/dcms_media/other/arara_20261204.pdf",
       "title": "アララ：調査結果および再発防止策",
       "publishedDate": "2026-12-04"
+    },
+    {
+      "publishedDate": "2026-12-22",
+      "title": "郡山市：オンライン申請とカード交付予約の対象範囲",
+      "url": "https://www.city.koriyama.lg.jp/soshiki/999/201378.html"
     }
   ],
   "timeline": [
@@ -261,6 +281,13 @@
       "kind": "update",
       "summary": "前報81,329,467件を82,035,384件に訂正。対象企業は最大約380社から369社で確定。起点はサーバーの脆弱性といい、新サービス提供は12月8日以降の予定。",
       "sourceUrl": "https://www.arara.com/dcms_media/other/arara_20261204.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "郡山市が対象件数を公表",
+      "kind": "update",
+      "summary": "7〜10月の通知メール宛先が対象。",
+      "sourceUrl": "https://www.city.koriyama.lg.jp/soshiki/999/201378.html"
     }
   ],
   "eventDates": {

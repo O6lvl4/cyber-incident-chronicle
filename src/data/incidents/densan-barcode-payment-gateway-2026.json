@@ -4,9 +4,9 @@
   "geography": "日本",
   "title": "決済ゲートウェイへの不正アクセス、成田市の利用者情報漏えい",
   "announcementDate": "2026-12-15",
-  "updatedDate": "2026-12-21",
-  "statusAsOfDate": "2026-12-21",
-  "lastVerifiedDate": "2026-12-22",
+  "updatedDate": "2026-12-22",
+  "statusAsOfDate": "2026-12-22",
+  "lastVerifiedDate": "2026-12-23",
   "occurredDate": "2026-12-10",
   "occurredDateLabel": "2026-12-10〜2026-12-11",
   "impactTypes": [
@@ -18,10 +18,11 @@
     "label": "決済ゲートウェイの設定不備が確認された",
     "status": "confirmed"
   },
-  "summary": "12月10〜11日に決済ゲートウェイへ不正アクセス。提供元は12月15日に注文情報・加盟店情報の漏えい可能性を公表し、成田市は21日に市の決済利用者情報100件の漏えいを確認したと公表。",
+  "summary": "12月10〜11日に決済ゲートウェイへ不正アクセス。提供元は12月15日に注文情報・加盟店情報の漏えい可能性を公表し、成田市は21日に市の決済利用者情報100件の漏えいを確認したと公表。 千葉県営水道は22日に請求情報519件の漏えいを公表。",
   "affectedData": [
     "電子バーコード決済関連の注文・支払情報。成田市の対象は氏名、電話番号、決済金額、支払期限、決済用データ。",
-    "提供元によると一部加盟店の情報も漏えいした可能性がある。"
+    "提供元によると一部加盟店の情報も漏えいした可能性がある。",
+    "千葉県営水道：2026年10月26日および12月8〜11日付の請求情報（氏名カタカナ、請求額、支払期限）。電話番号、住所、メール、口座情報等は対象外。"
   ],
   "counts": [
     {
@@ -44,11 +45,19 @@
       "status": "confirmed",
       "label": "成田市：漏えいを確認した対象件数",
       "approximate": false
+    },
+    {
+      "value": 519,
+      "unit": "件",
+      "label": "千葉県営水道：対象請求情報",
+      "approximate": false,
+      "status": "confirmed"
     }
   ],
   "caveats": [
     "最大9,435件・最大1,016社は提供元の対象範囲の可能性で、確定件数・人数ではない。成田市の100件は同一事案の一部で、全体に加算しない。",
-    "成田市の口座振替利用者は対象外。ログが記録された期間は攻撃時期とは異なる。"
+    "成田市の口座振替利用者は対象外。ログが記録された期間は攻撃時期とは異なる。",
+    "519件は委託元別の件数で、提供元の公表範囲には加算しない。"
   ],
   "sources": [
     {
@@ -60,6 +69,11 @@
       "url": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html",
       "title": "成田市：電子バーコード決済利用者への第1・第2報",
       "publishedDate": "2026-12-21"
+    },
+    {
+      "publishedDate": "2026-12-22",
+      "title": "千葉県：電子バーコード決済利用者に関する公表",
+      "url": "https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/rouei1222.html"
     }
   ],
   "timeline": [
@@ -104,6 +118,13 @@
       "kind": "update",
       "summary": "対象5日分のログに含まれた100件の漏えいを確認したと公表。",
       "sourceUrl": "https://www.city.narita.chiba.jp/kurashi/page0159_00051.html"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "千葉県営水道が対象519件を公表",
+      "kind": "update",
+      "summary": "12月18日に漏えい報告を受領。",
+      "sourceUrl": "https://www.pref.chiba.lg.jp/suidou/gyoumu/press/2026/rouei1222.html"
     }
   ],
   "eventDates": {
