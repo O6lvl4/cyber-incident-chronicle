@@ -2,35 +2,71 @@
   "id": "united-arrows-store-management-2026",
   "company": "株式会社ユナイテッドアローズ",
   "geography": "日本",
-  "title": "オンラインストア管理用の業務システムに不正アクセス",
+  "title": "オンラインストアの管理・分析システムから情報漏えい",
   "announcementDate": "2026-12-07",
-  "updatedDate": "2026-12-07",
-  "statusAsOfDate": "2026-12-07",
-  "lastVerifiedDate": "2026-12-09",
+  "updatedDate": "2026-12-22",
+  "statusAsOfDate": "2026-12-22",
+  "lastVerifiedDate": "2026-12-23",
   "occurredDate": null,
   "impactTypes": [
     "leak",
     "unauthorizedAccess"
   ],
-  "disclosureStatus": "possible",
+  "disclosureStatus": "confirmed",
   "attackMethod": {
     "label": "第三者による不正アクセス（詳細手法未公表）",
     "status": "unknown"
   },
-  "summary": "オンラインストアの管理に使う業務システムで不正アクセスを確認。12月5〜6日に管理する外部企業から報告を受け、通信遮断等を実施した。",
+  "summary": "12月5〜6日の不正アクセスで管理・分析用サーバーから情報が持ち出された。管理のみ約131万人、分析のみ約275万人、両方約136万人と公表。",
   "affectedData": [
-    "顧客情報が漏えいした可能性。情報項目・対象範囲は調査中。"
+    "管理システム：氏名・連絡先、ハッシュ化パスワード、購入時のカード情報の一部など。",
+    "分析システム：会員識別情報、閲覧・購入履歴、端末やサイト操作の情報など。"
   ],
-  "counts": [],
+  "counts": [
+    {
+      "value": 1310000,
+      "unit": "人",
+      "label": "管理のみ",
+      "approximate": true,
+      "status": "confirmed"
+    },
+    {
+      "value": 2750000,
+      "unit": "人",
+      "label": "分析のみ",
+      "approximate": true,
+      "status": "confirmed"
+    },
+    {
+      "value": 1360000,
+      "unit": "人",
+      "label": "管理・分析の両方",
+      "approximate": true,
+      "status": "confirmed"
+    },
+    {
+      "value": 569,
+      "unit": "人",
+      "label": "管理対象者のうち旧ストアの問い合わせ履歴も対象",
+      "approximate": false,
+      "status": "confirmed"
+    }
+  ],
   "caveats": [
     "オンラインストアを直接侵害したものではない。決済に利用可能なカード情報やログインパスワードの漏えいは初報時点で未確認。",
-    "オンラインストアとアプリは営業を継続。"
+    "オンラインストアとアプリは営業を継続。",
+    "569人は管理対象者の内数。カード番号全桁・セキュリティコードは対象外。購入サイトとアプリは別システム。"
   ],
   "sources": [
     {
       "url": "https://www.united-arrows.co.jp/news/16752/",
       "title": "ユナイテッドアローズ：業務システムへの不正アクセス第一報",
       "publishedDate": "2026-12-07"
+    },
+    {
+      "publishedDate": "2026-12-22",
+      "title": "ユナイテッドアローズ：第2報",
+      "url": "https://www.united-arrows.co.jp/news/16762/"
     }
   ],
   "timeline": [
@@ -40,15 +76,24 @@
       "kind": "disclosure",
       "summary": "業務システムに対する不正アクセスと調査状況を公表。",
       "sourceUrl": "https://www.united-arrows.co.jp/news/16752/"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "管理・分析システムの情報流出を確認",
+      "kind": "update",
+      "summary": "管理のみ、分析のみ、両方を分けて公表。",
+      "sourceUrl": "https://www.united-arrows.co.jp/news/16762/"
     }
   ],
   "eventDates": {
     "attack": {
-      "precision": "unknown",
-      "label": "未公表・不明",
-      "note": "攻撃時期は資料で特定できない。",
-      "sourceUrl": "https://www.united-arrows.co.jp/news/16752/",
-      "reviewedDate": "2026-12-09"
+      "precision": "period",
+      "label": "2026-12-05〜2026-12-06",
+      "startDate": "2026-12-05",
+      "note": "第2報が記載する不正アクセス期間。",
+      "sourceUrl": "https://www.united-arrows.co.jp/news/16762/",
+      "reviewedDate": "2026-12-23",
+      "endDate": "2026-12-06"
     },
     "damageConfirmed": {
       "precision": "unknown",
