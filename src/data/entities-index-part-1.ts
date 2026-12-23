@@ -94,12 +94,12 @@ import record90 from './entities/epark-relax.json' with { type: 'json' };
 import record91 from './entities/eplus.json' with { type: 'json' };
 import record92 from './entities/estore.json' with { type: 'json' };
 import record93 from './entities/evergreen-marketing.json' with { type: 'json' };
-import record94 from './entities/familymart.json' with { type: 'json' };
-import record95 from './entities/fancl.json' with { type: 'json' };
-import record96 from './entities/fdma.json' with { type: 'json' };
-import record97 from './entities/felissimo.json' with { type: 'json' };
-import record98 from './entities/fines.json' with { type: 'json' };
-import record99 from './entities/flex-gallery.json' with { type: 'json' };
+import record94 from './entities/f-code-hachidori.json' with { type: 'json' };
+import record95 from './entities/familymart.json' with { type: 'json' };
+import record96 from './entities/fancl.json' with { type: 'json' };
+import record97 from './entities/fdma.json' with { type: 'json' };
+import record98 from './entities/felissimo.json' with { type: 'json' };
+import record99 from './entities/fines.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -196,10 +196,10 @@ export const ENTITIES_PART_1 = {
   "eplus": record91,
   "estore": record92,
   "evergreen-marketing": record93,
-  "familymart": record94,
-  "fancl": record95,
-  "fdma": record96,
-  "felissimo": record97,
-  "fines": record98,
-  "flex-gallery": record99,
+  "f-code-hachidori": record94,
+  "familymart": record95,
+  "fancl": record96,
+  "fdma": record97,
+  "felissimo": record98,
+  "fines": record99,
 } as Record<string, EntityClassification>;

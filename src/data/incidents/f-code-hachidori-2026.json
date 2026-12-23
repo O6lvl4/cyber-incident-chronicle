@@ -1,0 +1,85 @@
+{
+  "id": "f-code-hachidori-2026",
+  "company": "株式会社エフ・コード",
+  "geography": "日本",
+  "title": "終了済みチャットボットのストレージへの不正アクセス",
+  "announcementDate": "2026-12-23",
+  "updatedDate": "2026-12-23",
+  "statusAsOfDate": "2026-12-23",
+  "lastVerifiedDate": "2026-12-24",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス。具体的な侵入経路は未公表。",
+    "status": "unknown"
+  },
+  "summary": "12月17日検知。旧hachidori basicの保管データの閲覧・変更・削除を確認。登録メールアドレス想定8,383件などが漏えいのおそれ。",
+  "affectedData": [
+    "利用者のメールアドレス、アップロードファイル、エラー報告や旧問い合わせフォームの情報。"
+  ],
+  "counts": [
+    {
+      "value": 8383,
+      "unit": "件",
+      "status": "possible",
+      "label": "登録メールアドレスの想定件数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "削除されたデータの存否を調査中。一般消費者の会話履歴等は通常保存されず漏えい未確認。ログインパスワード・カード情報は保存なし。現行hachidori plusは別ストレージ。"
+  ],
+  "sources": [
+    {
+      "url": "https://f-code.co.jp/news/news_2237/",
+      "publishedDate": "2026-12-23",
+      "title": "終了済みチャットボットのストレージへの不正アクセス"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "label": "検知・被害判明",
+      "kind": "occurrence",
+      "summary": "保管データの参照・変更・削除を確認。",
+      "sourceUrl": "https://f-code.co.jp/news/news_2237/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "権限無効化",
+      "kind": "update",
+      "summary": "不正利用権限を無効化。",
+      "sourceUrl": "https://f-code.co.jp/news/news_2237/"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月17日検知。旧hachidori basicの保管データの閲覧・変更・削除を確認。登録メールアドレス想定8,383件などが漏えいのおそれ。",
+      "sourceUrl": "https://f-code.co.jp/news/news_2237/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://f-code.co.jp/news/news_2237/",
+      "reviewedDate": "2026-12-24",
+      "note": "攻撃開始日は特定できない。"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "sourceUrl": "https://f-code.co.jp/news/news_2237/",
+      "reviewedDate": "2026-12-24",
+      "note": "公表資料による。",
+      "startDate": "2026-12-17"
+    }
+  },
+  "detectedDate": "2026-12-17"
+}

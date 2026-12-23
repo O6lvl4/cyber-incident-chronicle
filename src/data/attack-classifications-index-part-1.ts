@@ -91,15 +91,15 @@ import record87 from './attack-classifications/eplus-sumaticket-refund-2026.json
 import record88 from './attack-classifications/estore-2026-08-01.json' with { type: 'json' };
 import record89 from './attack-classifications/etc-meisai-2023.json' with { type: 'json' };
 import record90 from './attack-classifications/evergreen-marketing-mail-2026.json' with { type: 'json' };
-import record91 from './attack-classifications/familymart-network-print-2026.json' with { type: 'json' };
-import record92 from './attack-classifications/fancl-attenir-ec-2026.json' with { type: 'json' };
-import record93 from './attack-classifications/fancl-online-december-2026.json' with { type: 'json' };
-import record94 from './attack-classifications/fdma-anpi-system-2026.json' with { type: 'json' };
-import record95 from './attack-classifications/felissimo-mail-legacy-systems-2026.json' with { type: 'json' };
-import record96 from './attack-classifications/fines-reservation-2026.json' with { type: 'json' };
-import record97 from './attack-classifications/flex-gallery-2026.json' with { type: 'json' };
-import record98 from './attack-classifications/fujicco-campaign-form-2026.json' with { type: 'json' };
-import record99 from './attack-classifications/fujikura-2024.json' with { type: 'json' };
+import record91 from './attack-classifications/f-code-hachidori-2026.json' with { type: 'json' };
+import record92 from './attack-classifications/familymart-network-print-2026.json' with { type: 'json' };
+import record93 from './attack-classifications/fancl-attenir-ec-2026.json' with { type: 'json' };
+import record94 from './attack-classifications/fancl-online-december-2026.json' with { type: 'json' };
+import record95 from './attack-classifications/fdma-anpi-system-2026.json' with { type: 'json' };
+import record96 from './attack-classifications/felissimo-mail-legacy-systems-2026.json' with { type: 'json' };
+import record97 from './attack-classifications/fines-reservation-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/flex-gallery-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/fujicco-campaign-form-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_1 = {
   "2rinkan-2026": record0,
@@ -193,13 +193,13 @@ export const ATTACKS_PART_1 = {
   "estore-2026-08-01": record88,
   "etc-meisai-2023": record89,
   "evergreen-marketing-mail-2026": record90,
-  "familymart-network-print-2026": record91,
-  "fancl-attenir-ec-2026": record92,
-  "fancl-online-december-2026": record93,
-  "fdma-anpi-system-2026": record94,
-  "felissimo-mail-legacy-systems-2026": record95,
-  "fines-reservation-2026": record96,
-  "flex-gallery-2026": record97,
-  "fujicco-campaign-form-2026": record98,
-  "fujikura-2024": record99,
+  "f-code-hachidori-2026": record91,
+  "familymart-network-print-2026": record92,
+  "fancl-attenir-ec-2026": record93,
+  "fancl-online-december-2026": record94,
+  "fdma-anpi-system-2026": record95,
+  "felissimo-mail-legacy-systems-2026": record96,
+  "fines-reservation-2026": record97,
+  "flex-gallery-2026": record98,
+  "fujicco-campaign-form-2026": record99,
 } as Record<string, AttackClassification>;

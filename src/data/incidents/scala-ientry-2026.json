@@ -4,9 +4,9 @@
   "geography": "日本",
   "title": "アンケートフォーム「i-entry」への不正アクセスによる情報流出",
   "announcementDate": "2026-12-07",
-  "updatedDate": "2026-12-21",
-  "statusAsOfDate": "2026-12-21",
-  "lastVerifiedDate": "2026-12-22",
+  "updatedDate": "2026-12-23",
+  "statusAsOfDate": "2026-12-23",
+  "lastVerifiedDate": "2026-12-24",
   "occurredDate": "2026-12-04",
   "occurredDateLabel": "2026-12-04",
   "impactTypes": [
@@ -80,12 +80,20 @@
       "status": "possible",
       "label": "損保ジャパンの別掲上限：同社DB照合なしに個人特定できないデータ",
       "approximate": false
+    },
+    {
+      "value": 32622,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "ジャックス精査後の漏えい件数（一部画像データ含む）",
+      "approximate": false
     }
   ],
   "caveats": [
     "損保ジャパンの件数は区分別の対象データの上限で、流出が確認済みの固有顧客数ではない。名寄せ継続中。最大値の横断合算はしない。",
     "損保ジャパンは口座情報、クレジットカード情報、マイナンバーの漏えいを確認しておらず、自社システムへの不正アクセスも未確認。",
-    "認証・データベースを共用しない別システムのため、10月のi-ask事案と分ける。関連性は調査中。"
+    "認証・データベースを共用しない別システムのため、10月のi-ask事案と分ける。関連性は調査中。",
+    "ジャックスの初報最大48,521件は精査後の32,622件へ更新。提供元全体や損保ジャパン分と合算しない。"
   ],
   "sources": [
     {
@@ -102,6 +110,11 @@
       "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf",
       "title": "損保ジャパン：委託先i-entryへの不正アクセス（第2報）",
       "publishedDate": "2026-12-21"
+    },
+    {
+      "url": "https://www.jaccs.co.jp/information/emerge/page_01242.html",
+      "publishedDate": "2026-12-23",
+      "title": "ジャックス：流出範囲の精査結果"
     }
   ],
   "timeline": [
@@ -132,6 +145,13 @@
       "kind": "update",
       "summary": "顧客の特定と名寄せは継続中。",
       "sourceUrl": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "ジャックス：流出範囲の精査結果",
+      "kind": "update",
+      "summary": "初報の最大48,521件から精査した32,622件の漏えいを確認。",
+      "sourceUrl": "https://www.jaccs.co.jp/information/emerge/page_01242.html"
     }
   ],
   "eventDates": {
