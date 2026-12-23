@@ -1,0 +1,121 @@
+{
+  "id": "suntory-shipping-system-2026",
+  "company": "サントリーグループ",
+  "geography": "日本",
+  "title": "出荷管理システムを含むサーバーへの不正アクセス",
+  "announcementDate": "2026-12-23",
+  "updatedDate": "2026-12-23",
+  "statusAsOfDate": "2026-12-23",
+  "lastVerifiedDate": "2026-12-24",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス。具体的な侵入経路は未公表。",
+    "status": "unknown"
+  },
+  "summary": "12月10日検知。物流乗務員約3,000名の漏えいを確認、従業員・家族等は漏えい可能性。11日に出荷停止、12日から再開を決定。",
+  "affectedData": [
+    "物流乗務員の氏名・所属・電話番号。国内37法人の従業員・家族の氏名等、ダイナック従業員の勤怠等。"
+  ],
+  "counts": [
+    {
+      "value": 3000,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "物流乗務員",
+      "approximate": true
+    },
+    {
+      "value": 31000,
+      "unit": "名",
+      "status": "possible",
+      "label": "37法人従業員",
+      "approximate": true
+    },
+    {
+      "value": 102000,
+      "unit": "名",
+      "status": "possible",
+      "label": "37法人従業員の家族",
+      "approximate": true
+    },
+    {
+      "value": 900,
+      "unit": "名",
+      "status": "possible",
+      "label": "ダイナック従業員",
+      "approximate": true
+    },
+    {
+      "value": 8,
+      "unit": "名",
+      "status": "possible",
+      "label": "ダイナック従業員のうち生年月日・給与振込口座情報を含む内数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "区分間の横断合算はしない。11月公表の外部クラウド侵害とは発生時期・対象システムが異なる。二次被害未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.suntory.co.jp/note/detail/261223_008220.html",
+      "publishedDate": "2026-12-23",
+      "title": "出荷管理システムを含むサーバーへの不正アクセス"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "label": "検知・遮断",
+      "kind": "update",
+      "summary": "出荷停止を決定。",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261223_008220.html"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "代替システム構築",
+      "kind": "update",
+      "summary": "12日からの出荷再開を決定。",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261223_008220.html"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "対象情報特定",
+      "kind": "update",
+      "summary": "漏えい・可能性情報を特定。",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261223_008220.html"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月10日検知。物流乗務員約3,000名の漏えいを確認、従業員・家族等は漏えい可能性。11日に出荷停止、12日から再開を決定。",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261223_008220.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261223_008220.html",
+      "reviewedDate": "2026-12-24",
+      "note": "攻撃開始日は特定できない。"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "sourceUrl": "https://www.suntory.co.jp/note/detail/261223_008220.html",
+      "reviewedDate": "2026-12-24",
+      "note": "公表資料による。",
+      "startDate": "2026-12-17"
+    }
+  },
+  "detectedDate": "2026-12-10"
+}

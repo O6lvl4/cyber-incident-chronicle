@@ -11,16 +11,16 @@
   "product": "Movable Type",
   "productKey": "movable-type",
   "title": "Movable Typeにおける複数の脆弱性",
-  "summary": "シックス・アパートは4件の修正版を公開。実悪用の観測を公表したのはCVE-2026-144980のみ。",
+  "summary": "シックス・アパートは4件の修正版を公開。実悪用の観測を公表したのはCVE-2026-144980のみ。 CISAはCVE-2026-144980を12月23日にKEV掲載。",
   "publishedDate": "2026-12-22",
   "publishedAt": null,
   "dateSourceUrl": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
   "dateNote": "開発元告知が示す公開日。",
   "listedDate": "2026-12-22",
   "listedNote": "同日の開発元公表、実悪用報告、公的注意喚起。",
-  "modifiedAt": null,
+  "modifiedAt": "2026-12-23T20:58:24.649Z",
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-12-22T21:45:42Z",
+  "lastVerifiedAt": "2026-12-23T21:56:36Z",
   "affected": [
     {
       "name": "Movable Type 9.3系",
@@ -98,10 +98,10 @@
     "sourceUrl": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
   },
   "kev": {
-    "status": "unknown",
-    "sourceUrl": null,
-    "checkedAt": null,
-    "addedDate": null
+    "status": "listed",
+    "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
+    "checkedAt": "2026-12-23T21:56:36Z",
+    "addedDate": "2026-12-23"
   },
   "poc": {
     "status": "unknown",
@@ -150,7 +150,8 @@
   "inclusion": [
     "critical",
     "exploited",
-    "alert"
+    "alert",
+    "kev"
   ],
   "mitigations": [
     {
@@ -182,11 +183,50 @@
       "url": "https://jvn.jp/en/jp/JVN87281170/index.html",
       "title": "JVN#87281170",
       "publishedDate": "2026-12-22"
+    },
+    {
+      "type": "kev",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-144980",
+      "title": "CISA KEV 2026.12.23",
+      "publishedDate": "2026-12-23"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-144980",
+      "title": "JPCERT CNA / CISA ADP CVE-2026-144980",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:51:56.575Z",
+      "modifiedAt": "2026-12-23T20:58:24.649Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-139968",
+      "title": "jpcert CNA CVE-2026-139968",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:52:17.190Z",
+      "modifiedAt": "2026-12-23T17:13:06.023Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-150519",
+      "title": "jpcert CNA CVE-2026-150519",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:52:05.275Z",
+      "modifiedAt": "2026-12-23T17:13:06.318Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-154040",
+      "title": "jpcert CNA CVE-2026-154040",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T05:52:11.391Z",
+      "modifiedAt": "2026-12-23T17:13:06.182Z"
     }
   ],
   "caveats": [
     "表示したCVSSはCVE-2026-139968の評価。JVNのv4.0／v3.0評価はCVE-2026-144980が8.7／7.5、CVE-2026-150519が6.9／5.3、CVE-2026-154040が6.9／7.3。",
     "開発元による実悪用の観測はCVE-2026-144980のみ。他の3件の悪用は未確認。",
-    "4件のCNA JSONは取得できず、開発元・JPCERT/CC・IPA・JVNで確認。"
+    "CISA公式JSONは直接取得HTTP 403。公式ミラー2026.12.23とCISA ADPでCVE-2026-144980の12月23日追加を照合。",
+    "12月23日に4件のCNA JSON取得。Premium 2.21がCNAの構造化対象表ではaffectedとされる不一致があるため、修正境界は開発元・JVNを保持。集約告知のKEV掲載はCVE-2026-144980のみ。"
   ]
 }
