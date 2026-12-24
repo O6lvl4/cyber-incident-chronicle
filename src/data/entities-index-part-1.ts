@@ -84,22 +84,22 @@ import record80 from './entities/dentsu-soken.json' with { type: 'json' };
 import record81 from './entities/dhc.json' with { type: 'json' };
 import record82 from './entities/digital-agency.json' with { type: 'json' };
 import record83 from './entities/digital-arts.json' with { type: 'json' };
-import record84 from './entities/dip.json' with { type: 'json' };
-import record85 from './entities/dirigio.json' with { type: 'json' };
-import record86 from './entities/doutor-coffee.json' with { type: 'json' };
-import record87 from './entities/dwango.json' with { type: 'json' };
-import record88 from './entities/enecom.json' with { type: 'json' };
-import record89 from './entities/ensapia-tokyo.json' with { type: 'json' };
-import record90 from './entities/epark-relax.json' with { type: 'json' };
-import record91 from './entities/eplus.json' with { type: 'json' };
-import record92 from './entities/estore.json' with { type: 'json' };
-import record93 from './entities/evergreen-marketing.json' with { type: 'json' };
-import record94 from './entities/f-code-hachidori.json' with { type: 'json' };
-import record95 from './entities/familymart.json' with { type: 'json' };
-import record96 from './entities/fancl.json' with { type: 'json' };
-import record97 from './entities/fdma.json' with { type: 'json' };
-import record98 from './entities/felissimo.json' with { type: 'json' };
-import record99 from './entities/fines.json' with { type: 'json' };
+import record84 from './entities/dinos-flower-network-2026.json' with { type: 'json' };
+import record85 from './entities/dip.json' with { type: 'json' };
+import record86 from './entities/dirigio.json' with { type: 'json' };
+import record87 from './entities/doutor-coffee.json' with { type: 'json' };
+import record88 from './entities/dwango.json' with { type: 'json' };
+import record89 from './entities/enecom.json' with { type: 'json' };
+import record90 from './entities/ensapia-tokyo.json' with { type: 'json' };
+import record91 from './entities/epark-relax.json' with { type: 'json' };
+import record92 from './entities/eplus.json' with { type: 'json' };
+import record93 from './entities/estore.json' with { type: 'json' };
+import record94 from './entities/evergreen-marketing.json' with { type: 'json' };
+import record95 from './entities/f-code-hachidori.json' with { type: 'json' };
+import record96 from './entities/familymart.json' with { type: 'json' };
+import record97 from './entities/fancl.json' with { type: 'json' };
+import record98 from './entities/fdma.json' with { type: 'json' };
+import record99 from './entities/felissimo.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -186,20 +186,20 @@ export const ENTITIES_PART_1 = {
   "dhc": record81,
   "digital-agency": record82,
   "digital-arts": record83,
-  "dip": record84,
-  "dirigio": record85,
-  "doutor-coffee": record86,
-  "dwango": record87,
-  "enecom": record88,
-  "ensapia-tokyo": record89,
-  "epark-relax": record90,
-  "eplus": record91,
-  "estore": record92,
-  "evergreen-marketing": record93,
-  "f-code-hachidori": record94,
-  "familymart": record95,
-  "fancl": record96,
-  "fdma": record97,
-  "felissimo": record98,
-  "fines": record99,
+  "dinos-flower-network-2026": record84,
+  "dip": record85,
+  "dirigio": record86,
+  "doutor-coffee": record87,
+  "dwango": record88,
+  "enecom": record89,
+  "ensapia-tokyo": record90,
+  "epark-relax": record91,
+  "eplus": record92,
+  "estore": record93,
+  "evergreen-marketing": record94,
+  "f-code-hachidori": record95,
+  "familymart": record96,
+  "fancl": record97,
+  "fdma": record98,
+  "felissimo": record99,
 } as Record<string, EntityClassification>;

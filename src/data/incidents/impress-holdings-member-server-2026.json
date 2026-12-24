@@ -3,16 +3,17 @@
   "company": "株式会社インプレスホールディングス（株式会社インプレス等）",
   "geography": "日本",
   "title": "会員管理サーバーへの不正アクセスと情報漏えいのおそれ",
-  "summary": "12月16日に社内サーバーで異常があり、調査で不正アクセスを確認。12月21日に運営会社がCLUB Impress・GANREFの会員情報に漏えいのおそれがあると公表。",
+  "summary": "12月16日に社内サーバーで異常があり、調査で不正アクセスを確認。12月21日に運営会社がCLUB Impress・GANREFの会員情報に漏えいのおそれがあると公表。 12月23日第2報でWatch+とインプレスIDにも漏えいのおそれが判明し、一部サイトの公開を停止。",
   "announcementDate": "2026-12-18",
-  "updatedDate": "2026-12-21",
-  "statusAsOfDate": "2026-12-21",
-  "lastVerifiedDate": "2026-12-23",
+  "updatedDate": "2026-12-23",
+  "statusAsOfDate": "2026-12-23",
+  "lastVerifiedDate": "2026-12-25",
   "occurredDate": null,
   "occurredDateLabel": "未確認",
   "impactTypes": [
     "leak",
-    "unauthorizedAccess"
+    "unauthorizedAccess",
+    "outage"
   ],
   "disclosureStatus": "possible",
   "attackMethod": {
@@ -20,7 +21,9 @@
     "status": "unknown"
   },
   "affectedData": [
-    "会員ID、氏名、メールアドレス、住所、電話番号、生年月、ハッシュ化パスワード、登録・購入履歴。"
+    "会員ID、氏名、メールアドレス、住所、電話番号、生年月、ハッシュ化パスワード、登録・購入履歴。",
+    "Watch+のメールアドレスと生年月。",
+    "インプレスIDの氏名・勤務先の連絡先・所属・役職・性別・生年等。"
   ],
   "counts": [],
   "sources": [
@@ -33,6 +36,11 @@
       "publishedDate": "2026-12-21",
       "title": "インプレス：対象サービスの速報",
       "url": "https://www.impress.co.jp/newsrelease/2026/12/info20261221.html"
+    },
+    {
+      "url": "https://www.impress.co.jp/newsrelease/2026/12/info20261223.html",
+      "title": "インプレス：第2報",
+      "publishedDate": "2026-12-23"
     }
   ],
   "timeline": [
@@ -56,9 +64,17 @@
       "kind": "update",
       "summary": "CLUB ImpressとGANREFの会員情報が対象の可能性。",
       "sourceUrl": "https://www.impress.co.jp/newsrelease/2026/12/info20261221.html"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "対象サービス追加・公開停止",
+      "kind": "update",
+      "summary": "Watch+とインプレスIDに対象を拡大。一部サイト公開・ログイン機能の停止。",
+      "sourceUrl": "https://www.impress.co.jp/newsrelease/2026/12/info20261223.html"
     }
   ],
   "caveats": [
-    "件数・侵入経路は未確認。決済情報は当該サーバーに保存されていない。"
+    "件数・侵入経路は未確認。決済情報は当該サーバーに保存されていない。",
+    "サービスごとに対象項目が異なる。件数は未公表。"
   ]
 }

@@ -1,0 +1,132 @@
+{
+  "reportDateJst": "2026-12-25",
+  "checkedAt": "2026-12-24T21:47:05Z",
+  "corporate": {
+    "overlapStart": "2026-12-17",
+    "checkedScope": "12月17日以降を重複期間として選定公式資料を本文確認。全事案の再点検ではない。",
+    "added": [
+      {
+        "id": "next-brain-schooldb-2026",
+        "sources": [
+          "https://www.pref.saitama.lg.jp/f2208/news/page/news2026122401.html"
+        ]
+      },
+      {
+        "id": "panjo-point-2026",
+        "sources": [
+          "https://www.panjo.co.jp/pdf/oshirase.pdf"
+        ]
+      },
+      {
+        "id": "dinos-flower-network-2026",
+        "sources": [
+          "https://www.dinos.co.jp/guide_s/info/20261224/"
+        ]
+      },
+      {
+        "id": "odk-kokusen-training-2026",
+        "sources": [
+          "https://ssl4.eir-parts.net/doc/3839/tdnet/2933899/00.pdf",
+          "https://www.kokusen.go.jp/hello/data/kk-20261224.html"
+        ]
+      },
+      {
+        "id": "jr-east-jre-id-second-2026",
+        "sources": [
+          "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf"
+        ]
+      },
+      {
+        "id": "rocket-studio-ransomware-2026",
+        "sources": [
+          "https://www.rocketstd.co.jp/news/incident-news/"
+        ]
+      }
+    ],
+    "updated": [
+      {
+        "id": "impress-holdings-member-server-2026",
+        "sources": [
+          "https://www.impress.co.jp/newsrelease/2026/12/info20261223.html"
+        ]
+      }
+    ],
+    "pending": [
+      "前回保留のWADAX第3報・SBIネオバンキング委託元の範囲は未再確認。",
+      "索引上の東北電力フロンティア・福岡看護大学・コアコンセプト・テクノロジー・デジタル庁は公式本文未照合につき保留。"
+    ]
+  },
+  "library": {
+    "previousCount": 20957,
+    "count": 20963,
+    "eligibleAdvisories": 20782,
+    "withdrawnAdvisories": 1001,
+    "snapshotSha": "26ff154156b94e4ce3f79952f205989c0276a8aa",
+    "sourceAudit": "library-source-audit-2026-12-25.json",
+    "scope": "固定Reviewed全38877ファイル・全7エコシステムOSV差分を照合。Reviewed4件追加、開発元確認済みetherparse 2件を個別追加。前回保留は維持。"
+  },
+  "products": {
+    "overlapStart": "2026-12-19",
+    "previousCount": 149,
+    "count": 149,
+    "added": [],
+    "updated": [
+      "MOVABLE-TYPE-2026-12-22"
+    ],
+    "sources": {
+      "JPCERT/CC": {
+        "status": "checked",
+        "latest": "2026-12-24",
+        "items": 43,
+        "url": "https://www.jpcert.or.jp/at/2026.html",
+        "followup": "https://www.jpcert.or.jp/at/2026/at260042.html"
+      },
+      "IPA": {
+        "status": "checked",
+        "latest": "2026-12-22",
+        "items": 44,
+        "url": "https://www.ipa.go.jp/security/security-alert/2026/index.html"
+      },
+      "JVN": {
+        "status": "ok",
+        "url": "https://jvn.jp/rss/jvn.rdf",
+        "items": 20,
+        "newest": "2026-12-24T15:30:00+09:00",
+        "sha256": "f0ad4379a17ec739310e3b04ff4d562c0627c800ad03484bb7394ca492d8a76b"
+      },
+      "CISA KEV": {
+        "directStatus": "failed",
+        "directHttp": 403,
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+        "mirrorStatus": "verified-unchanged",
+        "mirrorUrl": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+        "mirrorBlob": "99e8752aa439fd63194b337641fd2dfa27876404",
+        "version": "2026.12.23",
+        "count": 1867,
+        "added": [],
+        "corroboration": "前回の固定ミラーと同一コミット、Git blob、件数。本体の成功取得点は更新しない。"
+      }
+    },
+    "followupEvidence": {
+      "MOVABLE-TYPE-2026-12-22": {
+        "vendor": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+        "jpcert": "https://www.jpcert.or.jp/at/2026/at260042.html",
+        "jvn": "https://jvn.jp/en/jp/JVN87281170/index.html",
+        "cna": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/139xxx/CVE-2026-139968.json",
+        "decision": "12月24日15時JST開発元追記、同日JPCERT/CC・JVN追記によりCVE-2026-139968実悪用を既存の4 CVE集約記録に追加。修正版境界・CVSS評価変更なし、CNA更新日時不変。既収録CVE-2026-144980のみ12月23日KEV掲載。"
+      }
+    },
+    "holds": [
+      "Quantum CatDV CVE-2026-156441/156442：KEV前回ミラーに掲載済み。開発元告知の厳密な公開日なし（12月の記載のみ）、告知の修正版10.8.1と実悪用を再確認。公開日推測せず保留。 https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability",
+      "KEYENCE Safety Device Configurator CVE-2026-156479：JVN 3.5.2.1以前、修正版3.5.3.0以降、CVSS 4.0 6.7/3.1 5.5、暫定回避策あり。開発元 https://www.keyence.co.jp/mi26120701 本文取得不可、厳密な公表日未確認のため保留。 https://jvn.jp/vu/JVNVU92853521/",
+      "ASTEMPO SMART plus CVE-2026-149253：JVN・JPCERT CNA 12月24日公表、Android/iOSポニークリーニング10.0.1以前、CVSS v4.0 5.1/v3.0 4.6、最新版へ更新推奨。製品案内は告知ではなく、開発元公表日と固定修正版未確認。 https://jvn.jp/jp/JVN57662308/index.html https://www.digi-cleaning.com/product/astempo-smart-plus/"
+    ],
+    "excluded": [
+      "Trend Micro Maximum Security CVE-2026-156545：開発元12月22日公表High 7.1、実悪用報告なし、他の収録契機確認なし。 https://helpcenter.trendlife.com/en-us/article/tmka-13490",
+      "TP-Link Tapo CVE-2026-155258/155259/155260：開発元12月23日更新High 8.5/7.1/7.1、他の収録契機確認なし。 https://www.tp-link.com/us/support/faq/5449/",
+      "Ninja Forms/YoastはWordPressプラグイン、既存ライブラリカテゴリ側の対象。"
+    ],
+    "scope": "JPCERT/IPA候補スクリプトは照合済み、CISAのみ失敗。更新一覧・JVN RSSと選定製品の開発元を独立確認。全開発元のCritical等を網羅したとはしない。",
+    "checkedAt": "2026-12-24T21:45:55Z"
+  }
+}
