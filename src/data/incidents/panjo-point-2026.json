@@ -1,0 +1,78 @@
+{
+  "id": "panjo-point-2026",
+  "company": "株式会社パンジョ（日本リテイルシステム株式会社）",
+  "geography": "日本",
+  "title": "パンジョポイントの委託先システム不正アクセス",
+  "announcementDate": "2026-12-24",
+  "updatedDate": "2026-12-24",
+  "statusAsOfDate": "2026-12-24",
+  "lastVerifiedDate": "2026-12-25",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "第三者による不正アクセス。詳細な侵入手法は未公表。",
+    "status": "unknown"
+  },
+  "summary": "委託先環境を経由してポイント会員DBへの不正アクセスを確認。会員及び9月1日以降の退会者約8.4万人に漏えいのおそれ。",
+  "affectedData": [
+    "会員の属性情報・連絡先・会員番号・ログインパスワード・ポイント残高等。"
+  ],
+  "counts": [
+    {
+      "value": 84000,
+      "unit": "名",
+      "status": "possible",
+      "label": "対象会員等",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "外部持ち出しは未確認。クレジットカード情報は保管していない。二次被害未確認。DMは2027年1月下旬の到着予定。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.panjo.co.jp/pdf/oshirase.pdf",
+      "title": "パンジョ：パンジョポイントのシステムに対する不正アクセスに関するお詫びとお知らせ",
+      "publishedDate": "2026-12-24"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "不正アクセスを確認",
+      "kind": "update",
+      "summary": "委託先環境からの不正接続を確認。",
+      "sourceUrl": "https://www.panjo.co.jp/pdf/oshirase.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "委託先環境を経由してポイント会員DBへの不正アクセスを確認。会員及び9月1日以降の退会者約8.4万人に漏えいのおそれ。",
+      "sourceUrl": "https://www.panjo.co.jp/pdf/oshirase.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-10〜2026-12-16",
+      "sourceUrl": "https://www.panjo.co.jp/pdf/oshirase.pdf",
+      "reviewedDate": "2026-12-25",
+      "note": "委託先サーバへの不正アクセス期間。",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-16"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.panjo.co.jp/pdf/oshirase.pdf",
+      "reviewedDate": "2026-12-25",
+      "note": "公表資料から特定できない。"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-65xc-7fgh-9hr8",
+  "aliases": [
+    "RUSTSEC-2026-0720"
+  ],
+  "title": "etherparse：ARP読み込み時の未初期化メモリ",
+  "summary": "ARPアドレス読込時、初期化されていないバッファを読み取り処理へ渡すため未定義動作や情報露出の可能性がある。第三者への情報露出は利用側の動作に依存する。",
+  "publishedAt": "2026-12-23T12:00:00Z",
+  "modifiedAt": "2026-12-24T03:00:02.979397563Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-24T21:46:23Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0720",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "etherparse",
+      "ranges": [
+        {
+          "affected": ">= 0.17.0, < 0.17.2",
+          "fixed": "0.17.2",
+          "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8"
+        },
+        {
+          "affected": ">= 0.18.0, < 0.18.4",
+          "fixed": "0.18.4",
+          "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8"
+        },
+        {
+          "affected": ">= 0.19.0, < 0.19.2",
+          "fixed": "0.19.2",
+          "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8"
+        },
+        {
+          "affected": ">= 0.20.0, < 0.20.5",
+          "fixed": "0.20.5",
+          "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8"
+        },
+        {
+          "affected": ">= 0.21.0, < 0.21.2",
+          "fixed": "0.21.2",
+          "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.17.0"
+            },
+            {
+              "fixed": "0.17.2"
+            },
+            {
+              "introduced": "0.18.0-0"
+            },
+            {
+              "fixed": "0.18.4"
+            },
+            {
+              "introduced": "0.19.0-0"
+            },
+            {
+              "fixed": "0.19.2"
+            },
+            {
+              "introduced": "0.20.0-0"
+            },
+            {
+              "fixed": "0.20.5"
+            },
+            {
+              "introduced": "0.21.0-0"
+            },
+            {
+              "fixed": "0.21.2"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/etherparse"
+    }
+  ],
+  "severity": {
+    "label": "low",
+    "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 2.5,
+        "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+        "sourceUrl": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "checkedAt": null,
+    "sourceUrl": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2026-0720",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0720",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "modifiedAt": "2026-12-24T03:00:02.979397563Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "maintainer",
+      "title": "etherparse 開発元アドバイザリAPI",
+      "url": "https://api.github.com/repos/JulianSchmid/etherparse/security-advisories/GHSA-65xc-7fgh-9hr8",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T20:38:21Z",
+      "modifiedAt": "2026-12-23T20:38:21Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "maintainer",
+      "title": "etherparse 開発元公開アドバイザリ",
+      "url": "https://github.com/JulianSchmid/etherparse/security/advisories/GHSA-65xc-7fgh-9hr8",
+      "publishedDate": "2026-12-23"
+    }
+  ],
+  "caveats": [
+    "固定Reviewedスナップショット外の個別確認。OSVの明示別名と開発元アドバイザリを照合。",
+    "表示範囲は開発元、rawRangesはOSV SEMVER原文を保持。公開日時はOSV記録と開発元を区別。",
+    "std機能を使用する場合の問題。実悪用・KEVは未確認。"
+  ]
+}
