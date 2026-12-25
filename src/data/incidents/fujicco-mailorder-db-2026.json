@@ -1,0 +1,87 @@
+{
+  "id": "fujicco-mailorder-db-2026",
+  "company": "フジッコ株式会社",
+  "geography": "日本",
+  "title": "通信販売サイトの顧客DB不正アクセス",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-26",
+  "occurredDate": "2026-12-20",
+  "occurredDateLabel": "2026-12-20",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "不正なファイルを通じたDB操作。ファイル配置日・侵入経路は調査中。",
+    "status": "unknown"
+  },
+  "summary": "12月20日に顧客DBが操作され、21日に不正ファイルを発見、22日に通販サイトを閉鎖。12月23日時点で2,434,597件を外部漏えいと判断、カード情報の参照150件も確認。",
+  "affectedData": [
+    "顧客属性、連絡先、発送メモ・受注日など。",
+    "不正参照のみ：マスク・暗号化されたカード番号、認証情報、購入情報等。"
+  ],
+  "counts": [
+    {
+      "value": 2434597,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "外部漏えいと判断したデータ件数（実取得項目・件数と人数は調査中）",
+      "approximate": false
+    },
+    {
+      "value": 150,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "カード情報の不正参照を確認した件数、流出件数ではない",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "電話注文等も同じDBを使用。重複や贈答先の情報を含み得る。カード情報には持ち出し記録なし。別の12月14日のホームページ事案、10月の応募サーバー事案と区別。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf",
+      "title": "通信販売サイトの顧客DB不正アクセス",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "label": "検知・判明",
+      "kind": "update",
+      "summary": "公表資料に記載された確認日。",
+      "sourceUrl": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月20日に顧客DBが操作され、21日に不正ファイルを発見、22日に通販サイトを閉鎖。12月23日時点で2,434,597件を外部漏えいと判断、カード情報の参照150件も確認。",
+      "sourceUrl": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-20",
+      "sourceUrl": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf",
+      "reviewedDate": "2026-12-26",
+      "note": "公表資料から確認した不正アクセス期間。",
+      "startDate": "2026-12-20"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.fujicco.co.jp/corp/upload/pr_261225_3.pdf",
+      "reviewedDate": "2026-12-26",
+      "note": "確定被害の最初の確認日を特定できない。"
+    }
+  },
+  "detectedDate": "2026-12-21"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "granvista-membership-2026",
+  "company": "株式会社グランビスタ ホテル＆リゾート",
+  "geography": "日本",
+  "title": "会員本人確認機能への不正アクセス",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-26",
+  "occurredDate": "2026-12-03",
+  "occurredDateLabel": "2026-12-03",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "複数のアクセス元からの大量アクセスを十分遮断できなかった。",
+    "status": "unknown"
+  },
+  "summary": "12月3日に会員本人確認機能が不正アクセスを受け、24日に委託先の調査から92名の情報漏えいが判明。本人確認機能と会員用Webログイン・入会を停止。",
+  "affectedData": [
+    "氏名、カナ、性別、生年月日、住所、メール・電話番号、会員ランク、ポイント残高、利用実績。"
+  ],
+  "counts": [
+    {
+      "value": 92,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "現時点で確認済みの会員",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "決済情報は当該システムに保有せず対象外。委託先の報告では書き換えなし。スマホアプリのログイン・入会は通常稼働。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.granvista.co.jp/news/detail/1469",
+      "title": "会員本人確認機能への不正アクセス",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "label": "検知・判明",
+      "kind": "update",
+      "summary": "公表資料に記載された確認日。",
+      "sourceUrl": "https://www.granvista.co.jp/news/detail/1469"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月3日に会員本人確認機能が不正アクセスを受け、24日に委託先の調査から92名の情報漏えいが判明。本人確認機能と会員用Webログイン・入会を停止。",
+      "sourceUrl": "https://www.granvista.co.jp/news/detail/1469"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-03",
+      "sourceUrl": "https://www.granvista.co.jp/news/detail/1469",
+      "reviewedDate": "2026-12-26",
+      "note": "公表資料から確認した不正アクセス期間。",
+      "startDate": "2026-12-03"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-24",
+      "sourceUrl": "https://www.granvista.co.jp/news/detail/1469",
+      "reviewedDate": "2026-12-26",
+      "note": "漏えい確認の日付。",
+      "startDate": "2026-12-24"
+    }
+  },
+  "detectedDate": "2026-12-24"
+}
