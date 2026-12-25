@@ -1,0 +1,87 @@
+{
+  "id": "jp-bank-remittance-2026",
+  "company": "株式会社ゆうちょ銀行",
+  "geography": "日本",
+  "title": "国際送金Webサイトへの不正アクセス",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-26",
+  "occurredDate": "2026-12-20",
+  "occurredDateLabel": "2026-12-20〜2026-12-21",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "具体的な侵入手法は未公表。",
+    "status": "unknown"
+  },
+  "summary": "12月20〜21日の不正アクセスを24日に把握し、同サービスを一時停止。送金人379名、受取人360名の情報漏えい確認。",
+  "affectedData": [
+    "送金人のアルファベット氏名・住所・口座番号・電話番号、受取人の氏名・住所・受取銀行・送金内容・口座番号。"
+  ],
+  "counts": [
+    {
+      "value": 379,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "送金人",
+      "approximate": false
+    },
+    {
+      "value": 360,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "受取人",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "送金人と受取人の重複を検証せず加算しない。口座残高・暗証番号・利用パスワードの漏えい、不正送金や他サービス影響は未確認。約4.5万名は登録者母数。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf",
+      "title": "国際送金Webサイトへの不正アクセス",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "label": "検知・判明",
+      "kind": "update",
+      "summary": "公表資料に記載された確認日。",
+      "sourceUrl": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月20〜21日の不正アクセスを24日に把握し、同サービスを一時停止。送金人379名、受取人360名の情報漏えい確認。",
+      "sourceUrl": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-20〜2026-12-21",
+      "sourceUrl": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf",
+      "reviewedDate": "2026-12-26",
+      "note": "公表資料から確認した不正アクセス期間。",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-21"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf",
+      "reviewedDate": "2026-12-26",
+      "note": "確定被害の最初の確認日を特定できない。"
+    }
+  },
+  "detectedDate": "2026-12-24"
+}

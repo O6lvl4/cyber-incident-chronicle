@@ -1,0 +1,86 @@
+{
+  "id": "d-frontier-life-mypage-2026",
+  "company": "第一フロンティア生命保険株式会社",
+  "geography": "日本",
+  "title": "マイページの不正ログインと帳票取得",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-26",
+  "occurredDate": "2026-12-23",
+  "occurredDateLabel": "2026-12-23〜2026-12-24",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "不正に取得されたID・パスワードによるログイン。",
+    "status": "confirmed"
+  },
+  "summary": "12月23〜24日に不正取得された認証情報でログイン、帳票が取得された。一部顧客の外部漏えいが判明し、24日から帳票関連機能を停止。",
+  "affectedData": [
+    "契約者・受取人等の氏名、住所、証券番号、保障内容等。不正ログイン対象は性別、生年月日、電話番号も可能性あり。"
+  ],
+  "counts": [
+    {
+      "value": 73,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "公表時点で対象と判明した契約総数（人ではなく、全項目の漏えい確認ではない）",
+      "approximate": false
+    },
+    {
+      "value": 3,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "不正ログインされた契約。2件は帳票取得も確認。総数の内数",
+      "approximate": false
+    },
+    {
+      "value": 70,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "帳票不正取得の対象契約（不正ログイン3件を除く）。総数の内数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "12月25日14時30分時点。口座・カード・マイナンバー・健康情報等は含まれない。対象契約の全項目が漏えいしたと断定しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.d-frontier-life.co.jp/corporate/news/pdf/20261225_mypage.pdf",
+      "title": "マイページの不正ログインと帳票取得",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-25",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "12月23〜24日に不正取得された認証情報でログイン、帳票が取得された。一部顧客の外部漏えいが判明し、24日から帳票関連機能を停止。",
+      "sourceUrl": "https://www.d-frontier-life.co.jp/corporate/news/pdf/20261225_mypage.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-23〜2026-12-24",
+      "sourceUrl": "https://www.d-frontier-life.co.jp/corporate/news/pdf/20261225_mypage.pdf",
+      "reviewedDate": "2026-12-26",
+      "note": "公表資料から確認した不正アクセス期間。",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-24"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://www.d-frontier-life.co.jp/corporate/news/pdf/20261225_mypage.pdf",
+      "reviewedDate": "2026-12-26",
+      "note": "確定被害の最初の確認日を特定できない。"
+    }
+  }
+}
