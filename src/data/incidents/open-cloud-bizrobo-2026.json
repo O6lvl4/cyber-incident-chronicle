@@ -5,9 +5,9 @@
   "geography": "日本",
   "title": "オープンのクラウド環境から延べ8,868件の情報が流出",
   "announcementDate": "2026-11-18",
-  "updatedDate": "2026-12-03",
-  "statusAsOfDate": "2026-12-03",
-  "lastVerifiedDate": "2026-12-04",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-27",
   "detectedDate": "2026-11-16",
   "impactTypes": [
     "leak",
@@ -19,7 +19,7 @@
     "label": "第三者による不正アクセス（初期侵入経路は不明）",
     "status": "unknown"
   },
-  "summary": "クラウド環境への不正アクセス後、認証情報や会員情報などが外部へ送信された。第二報の延べ8,868件はサービス間の重複を含む。",
+  "summary": "第三報で調査完了。延べ8,868件の流出で確定し、クラウド環境の管理・運用体制の不備が原因と判断。BizRobo! mini以外は停止継続。",
   "affectedData": [
     "ログインID・ハッシュ化済みパスワード、会員の連絡先、診断の回答・評価結果、操作ログなど。"
   ],
@@ -69,7 +69,8 @@
   ],
   "caveats": [
     "延べ件数であり人数の合計ではない。公表時点で二次被害は未確認。",
-    "ROBOT-HUBとDX Passは第二報時点で停止。"
+    "ROBOT-HUBとDX Passは第二報時点で停止。",
+    "延べ8,868件はサービス間重複を含む確定範囲で、人数ではない。"
   ],
   "sources": [
     {
@@ -81,6 +82,11 @@
       "url": "https://open.co.jp/blog/202612031500/",
       "title": "オープン：クラウド環境への不正アクセス（第二報）",
       "publishedDate": "2026-12-03"
+    },
+    {
+      "url": "https://open-group.co.jp/info/2026/12/202611-unauthorized-access-3/",
+      "title": "オープングループ：第三報",
+      "publishedDate": "2026-12-25"
     }
   ],
   "timeline": [
@@ -111,6 +117,13 @@
       "kind": "update",
       "summary": "複数サービスの情報の流出が確認された。",
       "sourceUrl": "https://open.co.jp/blog/202612031500/"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "オープングループ：第三報",
+      "kind": "update",
+      "summary": "調査完了。延べ8,868件で確定（重複含む）。クラウドの管理・運用体制の不備が原因と判断。BizRobo! mini以外は停止継続。二次被害未確認。",
+      "sourceUrl": "https://open-group.co.jp/info/2026/12/202611-unauthorized-access-3/"
     }
   ],
   "eventDates": {

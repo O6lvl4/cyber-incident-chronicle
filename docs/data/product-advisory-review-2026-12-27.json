@@ -1,0 +1,74 @@
+{
+  "overlapStart": "2026-12-19",
+  "previousCount": 151,
+  "count": 152,
+  "added": [
+    "CVE-2026-159651"
+  ],
+  "updated": [],
+  "sources": {
+    "JPCERT/CC": {
+      "status": "checked",
+      "latest": "2026-12-24",
+      "items": 43,
+      "url": "https://www.jpcert.or.jp/at/2026.html",
+      "followup": "https://www.jpcert.or.jp/at/2026/at260042.html"
+    },
+    "IPA": {
+      "status": "checked",
+      "latest": "2026-12-22",
+      "items": 44,
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/index.html"
+    },
+    "JVN": {
+      "status": "ok",
+      "url": "https://jvn.jp/rss/jvn.rdf",
+      "items": 20,
+      "newest": "2026-12-25T12:00:00+09:00",
+      "sha256": "25ebbc4a8670e1c95889cf1aeab6adb67564767ed792ce389c555d0a9a05a010"
+    },
+    "CISA KEV": {
+      "directStatus": "failed",
+      "directHttp": 403,
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "mirrorStatus": "verified-unchanged",
+      "mirrorUrl": "https://github.com/cisagov/kev-data/blob/2907ab2297f5f3350e92cc0e1359bcc703371a57/known_exploited_vulnerabilities.json",
+      "mirrorBlob": "99e8752aa439fd63194b337641fd2dfa27876404",
+      "version": "2026.12.23",
+      "count": 1867,
+      "added": [],
+      "corroboration": "前回の固定ミラーと同一コミット、Git blob、件数。本体の成功取得点は更新しない。",
+      "sha256": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b"
+    },
+    "oss-security": {
+      "status": "checked-index",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/",
+      "latest": "2026-12-26",
+      "note": "12月25〜26日新着標題確認。anacron候補はSK-CERT、Debian、Ubuntu及びCNA本文を個別確認。その他の全告知・攻撃コードの網羅確認ではない。"
+    }
+  },
+  "checkedAt": "2026-12-26T21:45:29Z",
+  "followupEvidence": {
+    "CVE-2026-159651": {
+      "maintainer": "https://www.openwall.com/lists/oss-security/2026/12/24/20",
+      "debian": "https://security-tracker.debian.org/tracker/CVE-2026-159651",
+      "ubuntu": "https://ubuntu.com/security/notices/USN-9926-1",
+      "cna": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/159xxx/CVE-2026-159651.json",
+      "alert": "https://www.sk-cert.sk/sk/backdoor-v-linuxovom-baliku-anacron/index.html",
+      "decision": "12月24日Debianセキュリティ担当者の修正リリース公表、12月25日SK-CERT注意喚起を確認。Ubuntu 26.10修正版2.3-50ubuntu1.1、Debian/Kali修正版2.3-53.1。CNA 12月26日更新、CVSS v3.1 7.0 High。注意喚起時点の実悪用未確認、実ペイロード非公開。"
+    }
+  },
+  "holds": [
+    "Quantum CatDV CVE-2026-156441/156442：KEV前回ミラーに掲載済み。開発元告知の厳密な公開日なし（12月の記載のみ）、告知の修正版10.8.1と実悪用を再確認。公開日推測せず保留。 https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability",
+    "ASTEMPO SMART plus CVE-2026-149253：JVN・JPCERT CNA 12月24日公表、Android/iOSポニークリーニング10.0.1以前、CVSS v4.0 5.1/v3.0 4.6、最新版へ更新推奨。製品案内は告知ではなく、開発元公表日と固定修正版未確認。 https://jvn.jp/jp/JVN57662308/index.html https://www.digi-cleaning.com/product/astempo-smart-plus/",
+    "JPKI利用者ソフト CVE-2026-157056：JVN/CNA 12月25日公表、Android ver2.4.0以前、CVSS v4.0 7.1/v3.0 6.5、対応済み最新版への更新を案内。開発元のGoogle Play説明は11月2日更新・軽微な修正の表記だけで、脆弱性公表日及び明示修正版を特定できず保留。 https://jvn.jp/jp/JVN42431444/ https://play.google.com/store/apps/details?id=jp.go.jpki.mobile.utility&hl=ja",
+    "VotingWorks VxSuite：研究者公表は確認したが独立した公的注意喚起・開発元Critical・実悪用・KEV・攻撃コード公開根拠を確認できず保留。https://www.openwall.com/lists/oss-security/2026/12/25/2"
+  ],
+  "excluded": [
+    "Trend Micro Maximum Security CVE-2026-156545：開発元12月22日公表High 7.1、実悪用報告なし、他の収録契機確認なし。 https://helpcenter.trendlife.com/en-us/article/tmka-13490",
+    "TP-Link Tapo CVE-2026-155258/155259/155260：開発元12月23日更新High 8.5/7.1/7.1、他の収録契機確認なし。 https://www.tp-link.com/us/support/faq/5449/",
+    "Ninja Forms/YoastはWordPressプラグイン、既存ライブラリカテゴリ側の対象。",
+    "Apache Artemis 2.58.0公表分17件：開発元一覧の評価はLow/Moderate/Important/High、Criticalなし。確認した範囲でその他の収録契機なし。 https://artemis.apache.org/components/artemis/security"
+  ],
+  "scope": "12月19日重複期間で候補スクリプト0件・差分0件、JPCERT/IPA確認成功、JVN RSSは前回と同一SHA256、CISA本体のみ403・公式固定ミラー同一。既存Movable Type注意喚起、CatDV、ASTEMPO、JPKIの本文再確認、anacron一次資料で新規1件。全開発元CriticalやPoCを網羅したとはしない。"
+}

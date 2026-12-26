@@ -1,0 +1,70 @@
+{
+  "id": "sbi-neobanking-app-2026",
+  "company": "SBIネオバンキングシステム株式会社",
+  "geography": "日本",
+  "title": "金融機関向けバンキングアプリのログ情報漏えい",
+  "announcementDate": "2026-12-17",
+  "updatedDate": "2026-12-17",
+  "statusAsOfDate": "2026-12-17",
+  "lastVerifiedDate": "2026-12-27",
+  "occurredDate": null,
+  "detectedDate": "2026-12-16",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "ソフトウェアの脆弱性の悪用",
+    "status": "confirmed"
+  },
+  "summary": "12月16日に開発管理システムの不正アクセスを検知、一部利用者情報を含むログの取得を確認。金融機関への提供13社のうち8社は既に修正版を適用済みで、一部金融機関のシステムを停止した。",
+  "affectedData": [
+    "氏名、性別、生年月日、メールアドレス、口座番号、一部送金先情報、取引先メモ"
+  ],
+  "counts": [],
+  "caveats": [
+    "13社は提供先であり漏えい確認社数ではない。未適用先の数を被害社数としない。人数は未公表。不正な資金流出は公表時点で確認されていない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.sbineobanking.co.jp/news/20261217",
+      "title": "SBIネオバンキングシステム：顧客情報の漏えい",
+      "publishedDate": "2026-12-17"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "不正アクセス検知",
+      "kind": "occurrence",
+      "summary": "一部金融機関のシステムを停止。",
+      "sourceUrl": "https://www.sbineobanking.co.jp/news/20261217"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "ログ取得と一部個人情報の漏えい確認、調査継続を報告。",
+      "sourceUrl": "https://www.sbineobanking.co.jp/news/20261217"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "検知日から攻撃時期を推定しない。",
+      "sourceUrl": "https://www.sbineobanking.co.jp/news/20261217",
+      "reviewedDate": "2026-12-27"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-16",
+      "note": "漏えい確認日を明示。",
+      "sourceUrl": "https://www.sbineobanking.co.jp/news/20261217",
+      "reviewedDate": "2026-12-27",
+      "startDate": "2026-12-16"
+    }
+  }
+}

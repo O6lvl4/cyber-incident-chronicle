@@ -1,0 +1,96 @@
+{
+  "id": "digital-agency-mynaportal-2026",
+  "company": "デジタル庁",
+  "geography": "日本",
+  "title": "電子申請・法人設立ワンストップサービスの不正アクセス",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-27",
+  "occurredDate": null,
+  "detectedDate": "2026-12-19",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "具体的な侵入手法は不明",
+    "status": "unknown"
+  },
+  "summary": "12月19日に不正アクセスを検知して遮断、電子申請と法人設立等ワンストップサービスを停止。約30万人分の個人情報に漏えいの可能性があり、原因と対象者の調査を継続。",
+  "affectedData": [
+    "申請途上のデータ等に含まれる氏名・住所・電話番号・メールアドレス、一部の個人番号・口座番号"
+  ],
+  "counts": [
+    {
+      "value": 300000,
+      "unit": "人",
+      "status": "possible",
+      "label": "調査時点の対象総数",
+      "approximate": true
+    },
+    {
+      "value": 9000,
+      "unit": "人",
+      "status": "possible",
+      "label": "総数の内数：マイナンバー",
+      "approximate": false
+    },
+    {
+      "value": 11000,
+      "unit": "人",
+      "status": "possible",
+      "label": "総数の内数：口座番号",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "実流出人数ではなく今後の調査により変動しうる。内数は加算しない。預金額は対象外。通知は対象者特定後に予定。2027年1月の早期復旧は目標。9月公表のGSS事案との同一性は確認されていない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.digital.go.jp/press/20261225_01",
+      "title": "デジタル庁：電子申請等への不正アクセス",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "url": "https://www.digital.go.jp/press/20261225_01/FAQ",
+      "title": "デジタル庁：事案FAQ",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "label": "異常検知・停止",
+      "kind": "occurrence",
+      "summary": "異常の検知後に不正アクセスと判明し予防的停止。",
+      "sourceUrl": "https://www.digital.go.jp/press/20261225_01"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "対象規模と停止機能を公表。",
+      "sourceUrl": "https://www.digital.go.jp/press/20261225_01"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "検知日から攻撃時期を推定しない。",
+      "sourceUrl": "https://www.digital.go.jp/press/20261225_01",
+      "reviewedDate": "2026-12-27"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えいの初確認日を特定できない。",
+      "sourceUrl": "https://www.digital.go.jp/press/20261225_01",
+      "reviewedDate": "2026-12-27"
+    }
+  }
+}

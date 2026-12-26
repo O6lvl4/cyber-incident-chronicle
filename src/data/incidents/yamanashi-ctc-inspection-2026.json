@@ -1,0 +1,105 @@
+{
+  "id": "yamanashi-ctc-inspection-2026",
+  "company": "公益社団法人山梨県建設技術センター",
+  "geography": "日本",
+  "title": "確認検査受付システム登録情報の漏えい",
+  "announcementDate": "2026-12-22",
+  "updatedDate": "2026-12-22",
+  "statusAsOfDate": "2026-12-22",
+  "lastVerifiedDate": "2026-12-27",
+  "occurredDate": null,
+  "detectedDate": "2026-12-17",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "具体的な侵入手法は不明",
+    "status": "unknown"
+  },
+  "summary": "12月17日に不正アクセスを確認し停止、21日に情報漏えいを確認。電子申請利用者登録473件と、建築確認申請書等約1万件が対象。",
+  "affectedData": [
+    "利用者連絡先・ログインID",
+    "申請書の関係者の連絡先・建物情報・工事日程"
+  ],
+  "counts": [
+    {
+      "value": 473,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "電子申請利用者登録情報",
+      "approximate": false
+    },
+    {
+      "value": 10000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "建築確認申請書などの記載事項",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "登録期間は2018年2月1日〜2026年12月14日で攻撃期間ではない。2種の件数は人数と異なるため合算しない。侵入時期と原因は調査中。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf",
+      "title": "センター：確認検査受付システム登録情報の漏えい（添付資料）",
+      "publishedDate": "2026-12-22"
+    },
+    {
+      "url": "https://www.yctc.or.jp/6364",
+      "title": "センター：公式公表ページ",
+      "publishedDate": "2026-12-22"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-17",
+      "label": "検知と停止",
+      "kind": "occurrence",
+      "summary": "不正アクセスを確認して停止。",
+      "sourceUrl": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "関係者に連絡",
+      "kind": "update",
+      "summary": "漏えいの可能性を連絡。",
+      "sourceUrl": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "漏えい確認",
+      "kind": "update",
+      "summary": "情報の漏えいを確認。",
+      "sourceUrl": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "登録情報と申請書の件数を公表。",
+      "sourceUrl": "https://www.yctc.or.jp/6364"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "検知日から攻撃時期を推定しない。",
+      "sourceUrl": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf",
+      "reviewedDate": "2026-12-27"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-21",
+      "note": "漏えい確認日を明示。",
+      "sourceUrl": "https://www.yctc.or.jp/wp-content/uploads/2026/12/63df5cc89ea313a5a3c3b954bb664a68.pdf",
+      "reviewedDate": "2026-12-27",
+      "startDate": "2026-12-21"
+    }
+  }
+}
