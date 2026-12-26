@@ -40,66 +40,66 @@ import record36 from './entities/sakura-internet.json' with { type: 'json' };
 import record37 from './entities/sammy-networks.json' with { type: 'json' };
 import record38 from './entities/sankei-living-member-db.json' with { type: 'json' };
 import record39 from './entities/sankei-shimbun.json' with { type: 'json' };
-import record40 from './entities/scala-communications.json' with { type: 'json' };
-import record41 from './entities/schoo.json' with { type: 'json' };
-import record42 from './entities/second-retailing.json' with { type: 'json' };
-import record43 from './entities/seed.json' with { type: 'json' };
-import record44 from './entities/sega-fave.json' with { type: 'json' };
-import record45 from './entities/seibu-holdings-2026.json' with { type: 'json' };
-import record46 from './entities/seibu-prince-hotels-2026.json' with { type: 'json' };
-import record47 from './entities/seicomart.json' with { type: 'json' };
-import record48 from './entities/seidensha.json' with { type: 'json' };
-import record49 from './entities/seiko.json' with { type: 'json' };
-import record50 from './entities/seisen-university-systems-2026.json' with { type: 'json' };
-import record51 from './entities/sevennet-aidem.json' with { type: 'json' };
-import record52 from './entities/sharefull-internal-management.json' with { type: 'json' };
-import record53 from './entities/sharp-marketing-japan.json' with { type: 'json' };
-import record54 from './entities/sharp.json' with { type: 'json' };
-import record55 from './entities/shinchosha.json' with { type: 'json' };
-import record56 from './entities/shinwart-rizaen-care-2026.json' with { type: 'json' };
-import record57 from './entities/shippio.json' with { type: 'json' };
-import record58 from './entities/shirohato.json' with { type: 'json' };
-import record59 from './entities/shudo-gakuen.json' with { type: 'json' };
-import record60 from './entities/shutoko.json' with { type: 'json' };
-import record61 from './entities/signaltalk.json' with { type: 'json' };
-import record62 from './entities/smartnews-points-system.json' with { type: 'json' };
-import record63 from './entities/smbc-nikko.json' with { type: 'json' };
-import record64 from './entities/sofmap.json' with { type: 'json' };
-import record65 from './entities/softbank.json' with { type: 'json' };
-import record66 from './entities/sogo.json' with { type: 'json' };
-import record67 from './entities/solpac.json' with { type: 'json' };
-import record68 from './entities/sompo-japan.json' with { type: 'json' };
-import record69 from './entities/sony-life.json' with { type: 'json' };
-import record70 from './entities/sony-network-communications.json' with { type: 'json' };
-import record71 from './entities/sougyo.json' with { type: 'json' };
-import record72 from './entities/soumu-stat.json' with { type: 'json' };
-import record73 from './entities/sourcenext.json' with { type: 'json' };
-import record74 from './entities/spiral-locas.json' with { type: 'json' };
-import record75 from './entities/spool-glocal-kobe-waste.json' with { type: 'json' };
-import record76 from './entities/starts-publishing.json' with { type: 'json' };
-import record77 from './entities/studio.json' with { type: 'json' };
-import record78 from './entities/suntory-external-cloud.json' with { type: 'json' };
-import record79 from './entities/surugaya.json' with { type: 'json' };
-import record80 from './entities/system5.json' with { type: 'json' };
-import record81 from './entities/taiyo-audit.json' with { type: 'json' };
-import record82 from './entities/takamiya.json' with { type: 'json' };
-import record83 from './entities/takara-belmont.json' with { type: 'json' };
-import record84 from './entities/takenaka-business-system-2026.json' with { type: 'json' };
-import record85 from './entities/talentx-mytalent-crm.json' with { type: 'json' };
-import record86 from './entities/tci-us.json' with { type: 'json' };
-import record87 from './entities/teamspirit.json' with { type: 'json' };
-import record88 from './entities/teikoku-databank.json' with { type: 'json' };
-import record89 from './entities/teket.json' with { type: 'json' };
-import record90 from './entities/temairazu.json' with { type: 'json' };
-import record91 from './entities/temona.json' with { type: 'json' };
-import record92 from './entities/tepco-energy-partner.json' with { type: 'json' };
-import record93 from './entities/tges.json' with { type: 'json' };
-import record94 from './entities/thinca.json' with { type: 'json' };
-import record95 from './entities/thirdwave-dospara-system.json' with { type: 'json' };
-import record96 from './entities/times-mobility.json' with { type: 'json' };
-import record97 from './entities/tin-pan-alley-member.json' with { type: 'json' };
-import record98 from './entities/toda-corporation.json' with { type: 'json' };
-import record99 from './entities/tohogas-tohobiznex-2026.json' with { type: 'json' };
+import record40 from './entities/sbi-neobanking.json' with { type: 'json' };
+import record41 from './entities/scala-communications.json' with { type: 'json' };
+import record42 from './entities/schoo.json' with { type: 'json' };
+import record43 from './entities/second-retailing.json' with { type: 'json' };
+import record44 from './entities/seed.json' with { type: 'json' };
+import record45 from './entities/sega-fave.json' with { type: 'json' };
+import record46 from './entities/seibu-holdings-2026.json' with { type: 'json' };
+import record47 from './entities/seibu-prince-hotels-2026.json' with { type: 'json' };
+import record48 from './entities/seicomart.json' with { type: 'json' };
+import record49 from './entities/seidensha.json' with { type: 'json' };
+import record50 from './entities/seiko.json' with { type: 'json' };
+import record51 from './entities/seisen-university-systems-2026.json' with { type: 'json' };
+import record52 from './entities/sevennet-aidem.json' with { type: 'json' };
+import record53 from './entities/sharefull-internal-management.json' with { type: 'json' };
+import record54 from './entities/sharp-marketing-japan.json' with { type: 'json' };
+import record55 from './entities/sharp.json' with { type: 'json' };
+import record56 from './entities/shinchosha.json' with { type: 'json' };
+import record57 from './entities/shinwart-rizaen-care-2026.json' with { type: 'json' };
+import record58 from './entities/shippio.json' with { type: 'json' };
+import record59 from './entities/shirohato.json' with { type: 'json' };
+import record60 from './entities/shudo-gakuen.json' with { type: 'json' };
+import record61 from './entities/shutoko.json' with { type: 'json' };
+import record62 from './entities/signaltalk.json' with { type: 'json' };
+import record63 from './entities/smartnews-points-system.json' with { type: 'json' };
+import record64 from './entities/smbc-nikko.json' with { type: 'json' };
+import record65 from './entities/sofmap.json' with { type: 'json' };
+import record66 from './entities/softbank.json' with { type: 'json' };
+import record67 from './entities/sogo.json' with { type: 'json' };
+import record68 from './entities/solpac.json' with { type: 'json' };
+import record69 from './entities/sompo-japan.json' with { type: 'json' };
+import record70 from './entities/sony-life.json' with { type: 'json' };
+import record71 from './entities/sony-network-communications.json' with { type: 'json' };
+import record72 from './entities/sougyo.json' with { type: 'json' };
+import record73 from './entities/soumu-stat.json' with { type: 'json' };
+import record74 from './entities/sourcenext.json' with { type: 'json' };
+import record75 from './entities/spiral-locas.json' with { type: 'json' };
+import record76 from './entities/spool-glocal-kobe-waste.json' with { type: 'json' };
+import record77 from './entities/starts-publishing.json' with { type: 'json' };
+import record78 from './entities/studio.json' with { type: 'json' };
+import record79 from './entities/suntory-external-cloud.json' with { type: 'json' };
+import record80 from './entities/surugaya.json' with { type: 'json' };
+import record81 from './entities/system5.json' with { type: 'json' };
+import record82 from './entities/taiyo-audit.json' with { type: 'json' };
+import record83 from './entities/takamiya.json' with { type: 'json' };
+import record84 from './entities/takara-belmont.json' with { type: 'json' };
+import record85 from './entities/takenaka-business-system-2026.json' with { type: 'json' };
+import record86 from './entities/talentx-mytalent-crm.json' with { type: 'json' };
+import record87 from './entities/tci-us.json' with { type: 'json' };
+import record88 from './entities/teamspirit.json' with { type: 'json' };
+import record89 from './entities/teikoku-databank.json' with { type: 'json' };
+import record90 from './entities/teket.json' with { type: 'json' };
+import record91 from './entities/temairazu.json' with { type: 'json' };
+import record92 from './entities/temona.json' with { type: 'json' };
+import record93 from './entities/tepco-energy-partner.json' with { type: 'json' };
+import record94 from './entities/tges.json' with { type: 'json' };
+import record95 from './entities/thinca.json' with { type: 'json' };
+import record96 from './entities/thirdwave-dospara-system.json' with { type: 'json' };
+import record97 from './entities/times-mobility.json' with { type: 'json' };
+import record98 from './entities/tin-pan-alley-member.json' with { type: 'json' };
+import record99 from './entities/toda-corporation.json' with { type: 'json' };
 
 export const ENTITIES_PART_4 = {
   "paperlogic": record0,
@@ -142,64 +142,64 @@ export const ENTITIES_PART_4 = {
   "sammy-networks": record37,
   "sankei-living-member-db": record38,
   "sankei-shimbun": record39,
-  "scala-communications": record40,
-  "schoo": record41,
-  "second-retailing": record42,
-  "seed": record43,
-  "sega-fave": record44,
-  "seibu-holdings-2026": record45,
-  "seibu-prince-hotels-2026": record46,
-  "seicomart": record47,
-  "seidensha": record48,
-  "seiko": record49,
-  "seisen-university-systems-2026": record50,
-  "sevennet-aidem": record51,
-  "sharefull-internal-management": record52,
-  "sharp-marketing-japan": record53,
-  "sharp": record54,
-  "shinchosha": record55,
-  "shinwart-rizaen-care-2026": record56,
-  "shippio": record57,
-  "shirohato": record58,
-  "shudo-gakuen": record59,
-  "shutoko": record60,
-  "signaltalk": record61,
-  "smartnews-points-system": record62,
-  "smbc-nikko": record63,
-  "sofmap": record64,
-  "softbank": record65,
-  "sogo": record66,
-  "solpac": record67,
-  "sompo-japan": record68,
-  "sony-life": record69,
-  "sony-network-communications": record70,
-  "sougyo": record71,
-  "soumu-stat": record72,
-  "sourcenext": record73,
-  "spiral-locas": record74,
-  "spool-glocal-kobe-waste": record75,
-  "starts-publishing": record76,
-  "studio": record77,
-  "suntory-external-cloud": record78,
-  "surugaya": record79,
-  "system5": record80,
-  "taiyo-audit": record81,
-  "takamiya": record82,
-  "takara-belmont": record83,
-  "takenaka-business-system-2026": record84,
-  "talentx-mytalent-crm": record85,
-  "tci-us": record86,
-  "teamspirit": record87,
-  "teikoku-databank": record88,
-  "teket": record89,
-  "temairazu": record90,
-  "temona": record91,
-  "tepco-energy-partner": record92,
-  "tges": record93,
-  "thinca": record94,
-  "thirdwave-dospara-system": record95,
-  "times-mobility": record96,
-  "tin-pan-alley-member": record97,
-  "toda-corporation": record98,
-  "tohogas-tohobiznex-2026": record99,
+  "sbi-neobanking": record40,
+  "scala-communications": record41,
+  "schoo": record42,
+  "second-retailing": record43,
+  "seed": record44,
+  "sega-fave": record45,
+  "seibu-holdings-2026": record46,
+  "seibu-prince-hotels-2026": record47,
+  "seicomart": record48,
+  "seidensha": record49,
+  "seiko": record50,
+  "seisen-university-systems-2026": record51,
+  "sevennet-aidem": record52,
+  "sharefull-internal-management": record53,
+  "sharp-marketing-japan": record54,
+  "sharp": record55,
+  "shinchosha": record56,
+  "shinwart-rizaen-care-2026": record57,
+  "shippio": record58,
+  "shirohato": record59,
+  "shudo-gakuen": record60,
+  "shutoko": record61,
+  "signaltalk": record62,
+  "smartnews-points-system": record63,
+  "smbc-nikko": record64,
+  "sofmap": record65,
+  "softbank": record66,
+  "sogo": record67,
+  "solpac": record68,
+  "sompo-japan": record69,
+  "sony-life": record70,
+  "sony-network-communications": record71,
+  "sougyo": record72,
+  "soumu-stat": record73,
+  "sourcenext": record74,
+  "spiral-locas": record75,
+  "spool-glocal-kobe-waste": record76,
+  "starts-publishing": record77,
+  "studio": record78,
+  "suntory-external-cloud": record79,
+  "surugaya": record80,
+  "system5": record81,
+  "taiyo-audit": record82,
+  "takamiya": record83,
+  "takara-belmont": record84,
+  "takenaka-business-system-2026": record85,
+  "talentx-mytalent-crm": record86,
+  "tci-us": record87,
+  "teamspirit": record88,
+  "teikoku-databank": record89,
+  "teket": record90,
+  "temairazu": record91,
+  "temona": record92,
+  "tepco-energy-partner": record93,
+  "tges": record94,
+  "thinca": record95,
+  "thirdwave-dospara-system": record96,
+  "times-mobility": record97,
+  "tin-pan-alley-member": record98,
+  "toda-corporation": record99,
 } as Record<string, EntityClassification>;

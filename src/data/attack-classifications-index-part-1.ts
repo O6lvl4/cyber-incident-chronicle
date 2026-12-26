@@ -80,26 +80,26 @@ import record76 from './attack-classifications/dentsu-digital-tonariwa-2026.json
 import record77 from './attack-classifications/dentsu-soken-facere-2026.json' with { type: 'json' };
 import record78 from './attack-classifications/dhc-online-shop-2026.json' with { type: 'json' };
 import record79 from './attack-classifications/digital-agency-gss-2026.json' with { type: 'json' };
-import record80 from './attack-classifications/digital-arts-cloud-2026.json' with { type: 'json' };
-import record81 from './attack-classifications/dinos-flower-network-2026.json' with { type: 'json' };
-import record82 from './attack-classifications/dip-baitoru-2026.json' with { type: 'json' };
-import record83 from './attack-classifications/dirigio-picks-mobile-order-2026.json' with { type: 'json' };
-import record84 from './attack-classifications/docomo-online-mydocomo-2026.json' with { type: 'json' };
-import record85 from './attack-classifications/docomo-plala-hikari-2023.json' with { type: 'json' };
-import record86 from './attack-classifications/doutor-employee-system-2026.json' with { type: 'json' };
-import record87 from './attack-classifications/enecom-2026.json' with { type: 'json' };
-import record88 from './attack-classifications/ensapia-hange-2026.json' with { type: 'json' };
-import record89 from './attack-classifications/epark-peakmanager-2026.json' with { type: 'json' };
-import record90 from './attack-classifications/eplus-sumaticket-refund-2026.json' with { type: 'json' };
-import record91 from './attack-classifications/estore-2026-08-01.json' with { type: 'json' };
-import record92 from './attack-classifications/etc-meisai-2023.json' with { type: 'json' };
-import record93 from './attack-classifications/evergreen-marketing-mail-2026.json' with { type: 'json' };
-import record94 from './attack-classifications/f-code-hachidori-2026.json' with { type: 'json' };
-import record95 from './attack-classifications/familymart-network-print-2026.json' with { type: 'json' };
-import record96 from './attack-classifications/fancl-attenir-ec-2026.json' with { type: 'json' };
-import record97 from './attack-classifications/fancl-online-december-2026.json' with { type: 'json' };
-import record98 from './attack-classifications/fdma-anpi-system-2026.json' with { type: 'json' };
-import record99 from './attack-classifications/felissimo-mail-legacy-systems-2026.json' with { type: 'json' };
+import record80 from './attack-classifications/digital-agency-mynaportal-2026.json' with { type: 'json' };
+import record81 from './attack-classifications/digital-arts-cloud-2026.json' with { type: 'json' };
+import record82 from './attack-classifications/dinos-flower-network-2026.json' with { type: 'json' };
+import record83 from './attack-classifications/dip-baitoru-2026.json' with { type: 'json' };
+import record84 from './attack-classifications/dirigio-picks-mobile-order-2026.json' with { type: 'json' };
+import record85 from './attack-classifications/docomo-online-mydocomo-2026.json' with { type: 'json' };
+import record86 from './attack-classifications/docomo-plala-hikari-2023.json' with { type: 'json' };
+import record87 from './attack-classifications/doutor-employee-system-2026.json' with { type: 'json' };
+import record88 from './attack-classifications/enecom-2026.json' with { type: 'json' };
+import record89 from './attack-classifications/ensapia-hange-2026.json' with { type: 'json' };
+import record90 from './attack-classifications/epark-peakmanager-2026.json' with { type: 'json' };
+import record91 from './attack-classifications/eplus-sumaticket-refund-2026.json' with { type: 'json' };
+import record92 from './attack-classifications/estore-2026-08-01.json' with { type: 'json' };
+import record93 from './attack-classifications/etc-meisai-2023.json' with { type: 'json' };
+import record94 from './attack-classifications/evergreen-marketing-mail-2026.json' with { type: 'json' };
+import record95 from './attack-classifications/f-code-hachidori-2026.json' with { type: 'json' };
+import record96 from './attack-classifications/familymart-network-print-2026.json' with { type: 'json' };
+import record97 from './attack-classifications/fancl-attenir-ec-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/fancl-online-december-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/fdma-anpi-system-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_1 = {
   "2rinkan-2026": record0,
@@ -182,24 +182,24 @@ export const ATTACKS_PART_1 = {
   "dentsu-soken-facere-2026": record77,
   "dhc-online-shop-2026": record78,
   "digital-agency-gss-2026": record79,
-  "digital-arts-cloud-2026": record80,
-  "dinos-flower-network-2026": record81,
-  "dip-baitoru-2026": record82,
-  "dirigio-picks-mobile-order-2026": record83,
-  "docomo-online-mydocomo-2026": record84,
-  "docomo-plala-hikari-2023": record85,
-  "doutor-employee-system-2026": record86,
-  "enecom-2026": record87,
-  "ensapia-hange-2026": record88,
-  "epark-peakmanager-2026": record89,
-  "eplus-sumaticket-refund-2026": record90,
-  "estore-2026-08-01": record91,
-  "etc-meisai-2023": record92,
-  "evergreen-marketing-mail-2026": record93,
-  "f-code-hachidori-2026": record94,
-  "familymart-network-print-2026": record95,
-  "fancl-attenir-ec-2026": record96,
-  "fancl-online-december-2026": record97,
-  "fdma-anpi-system-2026": record98,
-  "felissimo-mail-legacy-systems-2026": record99,
+  "digital-agency-mynaportal-2026": record80,
+  "digital-arts-cloud-2026": record81,
+  "dinos-flower-network-2026": record82,
+  "dip-baitoru-2026": record83,
+  "dirigio-picks-mobile-order-2026": record84,
+  "docomo-online-mydocomo-2026": record85,
+  "docomo-plala-hikari-2023": record86,
+  "doutor-employee-system-2026": record87,
+  "enecom-2026": record88,
+  "ensapia-hange-2026": record89,
+  "epark-peakmanager-2026": record90,
+  "eplus-sumaticket-refund-2026": record91,
+  "estore-2026-08-01": record92,
+  "etc-meisai-2023": record93,
+  "evergreen-marketing-mail-2026": record94,
+  "f-code-hachidori-2026": record95,
+  "familymart-network-print-2026": record96,
+  "fancl-attenir-ec-2026": record97,
+  "fancl-online-december-2026": record98,
+  "fdma-anpi-system-2026": record99,
 } as Record<string, AttackClassification>;

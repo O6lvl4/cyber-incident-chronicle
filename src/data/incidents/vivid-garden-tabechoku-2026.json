@@ -1,0 +1,102 @@
+{
+  "id": "vivid-garden-tabechoku-2026",
+  "company": "株式会社ビビッドガーデン",
+  "geography": "日本",
+  "title": "食べチョクの顧客・生産者情報の漏えい",
+  "announcementDate": "2026-11-30",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-27",
+  "occurredDate": "2026-11-27",
+  "detectedDate": "2026-11-27",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "ソフトウェアの脆弱性の悪用",
+    "status": "confirmed"
+  },
+  "summary": "11月27日に攻撃を受け、生産者と一部購入者の情報の取得を記録で確認。12月6日に新環境で通常購入とふるさと納税を再開。12月25日にカゴメ・イオンコンパスが利用先の部分範囲を報告。",
+  "affectedData": [
+    "生産者と一部購入者の情報の取得を確認。氏名・メールアドレス・bcrypt変換済みのパスワード等を含む。お届け先、注文、投稿、寄附等には実取得未確認の可能性範囲も含む。"
+  ],
+  "counts": [
+    {
+      "value": 200,
+      "unit": "名",
+      "status": "possible",
+      "label": "カゴメとイオンコンパスのキャンペーン当選者の部分範囲",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "提供元の対象人数は精査中。カード情報、問い合わせ履歴、一部生産者の口座情報等は書き出された情報に含まれていないと更新。200名の実取得は確認されておらず、提供元総数と合算しない。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.vivid-garden.co.jp/news/20261130-security-incident",
+      "title": "ビビッドガーデン：個人情報漏えい（12月6日更新）",
+      "publishedDate": "2026-11-30"
+    },
+    {
+      "url": "https://vivid-garden.co.jp/news/20261206-service-resume",
+      "title": "食べチョクサービス再開",
+      "publishedDate": "2026-12-06"
+    },
+    {
+      "url": "https://www.kagome.co.jp/s3-contents/notification/20261225033143.pdf",
+      "title": "カゴメ・イオンコンパス：キャンペーン情報漏えいの可能性",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-27",
+      "label": "攻撃・停止",
+      "kind": "occurrence",
+      "summary": "攻撃に対応してサービス停止。",
+      "sourceUrl": "https://www.vivid-garden.co.jp/news/20261130-security-incident"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "公式公表",
+      "kind": "disclosure",
+      "summary": "一部情報の取得を確認。",
+      "sourceUrl": "https://www.vivid-garden.co.jp/news/20261130-security-incident"
+    },
+    {
+      "date": "2026-12-06",
+      "label": "通常購入の再開",
+      "kind": "update",
+      "summary": "新環境で再開。定期便等は別途案内。",
+      "sourceUrl": "https://vivid-garden.co.jp/news/20261206-service-resume"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "委託元の部分範囲",
+      "kind": "update",
+      "summary": "200名の氏名・住所・電話番号に漏えいの可能性、実取得は未確認。",
+      "sourceUrl": "https://www.kagome.co.jp/s3-contents/notification/20261225033143.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-11-27",
+      "note": "攻撃の開始日を明示。",
+      "sourceUrl": "https://www.vivid-garden.co.jp/news/20261130-security-incident",
+      "reviewedDate": "2026-12-27",
+      "startDate": "2026-11-27"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "漏えいの初確認日を特定できない。",
+      "sourceUrl": "https://www.vivid-garden.co.jp/news/20261130-security-incident",
+      "reviewedDate": "2026-12-27"
+    }
+  }
+}
