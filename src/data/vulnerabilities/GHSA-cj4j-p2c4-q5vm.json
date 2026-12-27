@@ -1,0 +1,97 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-cj4j-p2c4-q5vm",
+  "aliases": [
+    "RUSTSEC-2026-0723"
+  ],
+  "title": "iceoryx2-bb-container：Vector::truncateのアンワインド時の二重解放",
+  "summary": "Vector::truncateを呼び出す際、要素のDrop実装がパニックするとアンワインドで二重解放が生じ得る。開発元は0.11.0で修正した。",
+  "publishedAt": "2026-12-23T12:00:00Z",
+  "modifiedAt": "2026-12-27T12:45:07.027847977Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-27T21:45:40.215196Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0723",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "iceoryx2-bb-container",
+      "ranges": [
+        {
+          "affected": ">= 0.8.0, <= 0.10.1",
+          "fixed": "0.11.0",
+          "sourceUrl": "https://api.github.com/repos/eclipse-iceoryx/iceoryx2/security-advisories/GHSA-cj4j-p2c4-q5vm"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.11.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/iceoryx2-bb-container"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://api.github.com/repos/eclipse-iceoryx/iceoryx2/security-advisories/GHSA-cj4j-p2c4-q5vm",
+    "cvss": [
+      {
+        "version": "4.0",
+        "score": 5.1,
+        "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+        "sourceUrl": "https://api.github.com/repos/eclipse-iceoryx/iceoryx2/security-advisories/GHSA-cj4j-p2c4-q5vm"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "checkedAt": null,
+    "sourceUrl": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec：RUSTSEC-2026-0723（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0723",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "modifiedAt": "2026-12-27T12:45:07.027847977Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "RustSec公式アドバイザリ：RUSTSEC-2026-0723",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0723.html",
+      "publishedDate": "2026-12-23"
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元の公開セキュリティアドバイザリAPI：GHSA-cj4j-p2c4-q5vm",
+      "url": "https://api.github.com/repos/eclipse-iceoryx/iceoryx2/security-advisories/GHSA-cj4j-p2c4-q5vm",
+      "publishedDate": "2026-12-23",
+      "publishedAt": "2026-12-23T15:59:56Z",
+      "modifiedAt": "2026-12-23T15:59:56Z",
+      "withdrawnAt": null
+    }
+  ],
+  "caveats": [
+    "固定GitHub Reviewedスナップショット外の個別確認記録。OSV全エクスポートと個別APIの完全一致を確認し、RustSec公式掲載・開発元の公開セキュリティアドバイザリAPIを確認した。",
+    "タイムラインの公表日時・更新日時はOSVが記録した値であり、開発元告知の日付とは区別する。",
+    "GitHubグローバルアドバイザリAPIは404だが、開発元リポジトリの公開APIは200でpublished、収録の識別子はRustSecの明示別名と一致する。グローバルAPIに存在しない理由は未確定。",
+    "OSVのrawRangesは原データを保持し、表示対象版と修正版は開発元の構造化項目。修正版は現在の最新安全版を意味しない。",
+    "CISA本体取得403のためKEVは未確認。実悪用の一次報告を確認しておらず、脆弱性の公表だけで被害を推定しない。",
+    "RustSecの全エクスポートは0.0.0-0から0.11.0未満までを示すが、開発元APIの影響範囲は0.8.0以上0.10.1以下。下限・範囲の差を保持する。",
+    "開発元はCVE予約中と記載するが、識別子は未公表のため推定しない。RustSecではunsoundとして公表。"
+  ]
+}

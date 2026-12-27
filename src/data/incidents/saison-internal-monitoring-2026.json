@@ -1,0 +1,150 @@
+{
+  "id": "saison-internal-monitoring-2026",
+  "company": "株式会社クレディセゾン",
+  "geography": "日本",
+  "title": "内部向け監視システムへの不正アクセス、個人情報漏えいの可能性",
+  "announcementDate": "2026-12-27",
+  "updatedDate": "2026-12-27",
+  "statusAsOfDate": "2026-12-27",
+  "lastVerifiedDate": "2026-12-28",
+  "occurredDate": "2026-11-28",
+  "occurredDateLabel": "初期アクセス推定日",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "組み込みIDの無効化不備を利用した初期アクセスと推定",
+    "status": "possible"
+  },
+  "summary": "12月24日、内部向け監視システムに不正アクセスを確認。監視ログ等が取得されたことを確認し、含まれる顧客情報は漏えいの可能性。対象システムを停止、関連認証用トークンの一部を無効化した。",
+  "affectedData": [
+    "セゾンカード・UCカードの一部顧客のメールアドレス、NetアンサーID、暗号化済み住所・氏名・生年月日等、顧客識別番号、サービスやシステムのトークン等。",
+    "社員2名のメールアドレスにも漏えい可能性。"
+  ],
+  "counts": [
+    {
+      "value": 1,
+      "unit": "名",
+      "status": "possible",
+      "label": "メールアドレス・NetアンサーID",
+      "approximate": false
+    },
+    {
+      "value": 172,
+      "unit": "名",
+      "status": "possible",
+      "label": "暗号化メールアドレス",
+      "approximate": false
+    },
+    {
+      "value": 147,
+      "unit": "名",
+      "status": "possible",
+      "label": "暗号化住所",
+      "approximate": false
+    },
+    {
+      "value": 4,
+      "unit": "名",
+      "status": "possible",
+      "label": "暗号化氏名",
+      "approximate": false
+    },
+    {
+      "value": 4,
+      "unit": "名",
+      "status": "possible",
+      "label": "暗号化生年月日",
+      "approximate": false
+    },
+    {
+      "value": 1562,
+      "unit": "名",
+      "status": "possible",
+      "label": "顧客識別番号",
+      "approximate": false
+    },
+    {
+      "value": 2,
+      "unit": "名",
+      "status": "possible",
+      "label": "社員メールアドレス",
+      "approximate": false
+    },
+    {
+      "value": 5919,
+      "unit": "件",
+      "status": "possible",
+      "label": "サービス・システムに関するトークン等",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "項目別人数・件数はログからの可能性の集計であり、重複がある。漏えい確定人数や総数に換算しない。カード番号・有効期限・暗証番号・セキュリティコードは公表時点で漏えい未確認。",
+    "Netアンサー、SAISON ID、公式LINE用の認証トークンは無効化済み。他のトークン等を一律に有効な認証情報とみなさない。",
+    "11月28日の初期アクセスは推定。クラウド認証情報等の取得試行は確認範囲で失敗。10月公表の不動産投資委託先事案とは別。"
+  ],
+  "sources": [
+    {
+      "title": "クレディセゾン：不正アクセスのお知らせ",
+      "url": "https://www.saisoncard.co.jp/customer-support/information/20261227/",
+      "publishedDate": "2026-12-27"
+    },
+    {
+      "title": "クレディセゾン：公表PDF",
+      "url": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf",
+      "publishedDate": "2026-12-27"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-28",
+      "label": "初期アクセス推定",
+      "kind": "occurrence",
+      "summary": "組み込みIDを利用したと推定。",
+      "sourceUrl": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "ログ取得の不審な操作",
+      "kind": "update",
+      "summary": "12月17〜21日の操作を確認。",
+      "sourceUrl": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "不正アクセス確認・対象停止",
+      "kind": "update",
+      "summary": "外部アクセスを遮断した。",
+      "sourceUrl": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf"
+    },
+    {
+      "date": "2026-12-27",
+      "label": "可能性の範囲を公表",
+      "kind": "disclosure",
+      "summary": "項目別の人数・件数と対処を公表。",
+      "sourceUrl": "https://www.saisoncard.co.jp/customer-support/information/20261227/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "approximate",
+      "label": "2026-11-28（推定）",
+      "startDate": "2026-11-28",
+      "note": "組み込みID利用の初期アクセス推定日。確認済みの発生日とは区別。",
+      "sourceUrl": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf",
+      "reviewedDate": "2026-12-28"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "ログ取得は確認したが個人情報の漏えいは可能性の段階。初確認日は未公表。",
+      "sourceUrl": "https://corporate.saisoncard.co.jp/wr_html/news_data/irhhcv00000008dg-att/20261227_Release.pdf",
+      "reviewedDate": "2026-12-28"
+    }
+  },
+  "detectedDate": "2026-12-24"
+}

@@ -2,12 +2,12 @@
   "id": "alpha-campaign-system-2026",
   "company": "株式会社アルファ",
   "geography": "日本",
-  "title": "キャンペーンシステムへの不正アクセスで電子ギフトコード流出",
-  "summary": "12月16日に不正アクセスを検知。対象キャンペーンの未使用電子ギフトコードが窃取され、一部で不正利用を確認。個人情報は漏えいのおそれ。",
+  "title": "キャンペーンシステムへの不正アクセスで個人情報・電子ギフト情報流出",
+  "summary": "12月16日に不正アクセス検知。24日の第2報で応募者の情報読み出しとデータ流出を確認し、電子ギフトの不正使用と設定情報の漏えいを追補。25日までの委託元公表の部分範囲も統合した。",
   "announcementDate": "2026-12-21",
-  "updatedDate": "2026-12-21",
-  "statusAsOfDate": "2026-12-21",
-  "lastVerifiedDate": "2026-12-23",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-28",
   "occurredDate": "2026-12-16",
   "occurredDateLabel": "2026-12-16",
   "impactTypes": [
@@ -21,14 +21,77 @@
     "status": "confirmed"
   },
   "affectedData": [
-    "電子ギフトの対象未使用コード。LINE連携情報や応募者LINE ID等は漏えいのおそれ。"
+    "応募者・当選者フォーム入力情報（氏名・連絡先・システム連携用の内部識別子等）。レシート画像の一部。",
+    "電子ギフトのバリューコード・API連携等の設定情報。",
+    "その他DB上の個人情報、LINEメッセージ配信用認証情報等は調査中。"
   ],
-  "counts": [],
+  "counts": [
+    {
+      "value": 23548,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "247キャンペーン：フォームログの読み出し対象（重複除外）",
+      "approximate": false
+    },
+    {
+      "value": 25597,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "同フォームログの延べ対象",
+      "approximate": false
+    },
+    {
+      "value": 10000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "別の特定1キャンペーン応募データ（フォームログと一部重複）",
+      "approximate": false
+    },
+    {
+      "value": 568,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "永谷園のWEBキャンペーン応募者：24日現在の部分範囲",
+      "approximate": false
+    },
+    {
+      "value": 49,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "日本ペットフード：WEB応募者の部分範囲",
+      "approximate": false
+    }
+  ],
   "sources": [
     {
       "publishedDate": "2026-12-21",
       "title": "アルファ：不正アクセスと流出の第1報",
       "url": "https://www.popalpha.co.jp/news/post-5324/"
+    },
+    {
+      "title": "アルファ：不正アクセス第2報",
+      "url": "https://www.popalpha.co.jp/news/post-5335/",
+      "publishedDate": "2026-12-24"
+    },
+    {
+      "title": "白鶴酒造：キャンペーンの部分範囲",
+      "url": "https://www.hakutsuru.co.jp/corporate/news/detail/20261224120555.html",
+      "publishedDate": "2026-12-24"
+    },
+    {
+      "title": "永谷園：キャンペーンの部分範囲",
+      "url": "https://www.nagatanien.co.jp/a.php?id=2140",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "title": "日本ペットフード：キャンペーンの部分範囲",
+      "url": "https://www.npf.co.jp/news/detail/36",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "title": "サッポロビール：キャンペーンの部分範囲",
+      "url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
+      "publishedDate": "2026-12-25"
     }
   ],
   "timeline": [
@@ -52,10 +115,46 @@
       "kind": "disclosure",
       "summary": "コードの流出確認と、個人情報の可能性を区別。",
       "sourceUrl": "https://www.popalpha.co.jp/news/post-5324/"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "第2報",
+      "kind": "update",
+      "summary": "個人情報の読み出し判断・流出確認、電子ギフト範囲の訂正、設定情報の漏えいを公表。",
+      "sourceUrl": "https://www.popalpha.co.jp/news/post-5335/"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "白鶴酒造の公表",
+      "kind": "update",
+      "summary": "該当キャンペーンの対象データ1万件を公表。",
+      "sourceUrl": "https://www.hakutsuru.co.jp/corporate/news/detail/20261224120555.html"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "永谷園の公表",
+      "kind": "update",
+      "summary": "568名分を確認。",
+      "sourceUrl": "https://www.nagatanien.co.jp/a.php?id=2140"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "日本ペットフードの公表",
+      "kind": "update",
+      "summary": "WEB応募者49名を対象に通知予定。",
+      "sourceUrl": "https://www.npf.co.jp/news/detail/36"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "サッポロビールの公表",
+      "kind": "update",
+      "summary": "対象キャンペーン応募者の情報流出を公表。",
+      "sourceUrl": "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
     }
   ],
   "caveats": [
-    "個人情報の流出は確認済みではない。決済情報は保有していない。"
+    "第2報で個人情報の一部は取得確認・読み出し判断となったが、他のデータは引き続き調査中。23,548名と延べ25,597名は同じ範囲。1万件の別範囲にも一部重複するものがある。委託元の数値・白鶴酒造1万件と提供元の範囲を加算しない。",
+    "LINE連携識別子は利用者が設定する検索用ID・アカウント名ではない。決済情報は保持していない。"
   ],
   "eventDates": {
     "attack": {
