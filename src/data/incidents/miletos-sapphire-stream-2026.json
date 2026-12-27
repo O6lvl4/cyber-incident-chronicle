@@ -1,0 +1,213 @@
+{
+  "id": "miletos-sapphire-stream-2026",
+  "company": "Miletos株式会社",
+  "geography": "日本",
+  "title": "経理向けSAPPHIRE・STREAMの不正アクセスで顧客情報取得",
+  "announcementDate": "2026-12-14",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-28",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "システムへの不正アクセス。弥生は委託先環境の脆弱性悪用と認証情報取得を公表",
+    "status": "confirmed"
+  },
+  "summary": "12月13日に異常を検知してSAPPHIRE・STREAMを停止。16日の続報で顧客・取引先等の情報が取得されたと確認。複数利用企業の部分範囲は12月25日までの公表を統合した。",
+  "affectedData": [
+    "Miletos保有の顧客・取引先情報、個人情報を含む。",
+    "サワイグループの子会社3社：取引先名称・連絡先・請求支払・振込先口座情報等の可能性。患者情報は含まれない。",
+    "東京ガス・東京ガスネットワーク：氏名等、住所、電話番号、取引内容。一般ガス・電気料金および銀行口座は対象外。",
+    "明治安田生命：営業拠点職員と接点のあった顧客情報、別に一部マスキング済み経費送金先口座情報。",
+    "前田建設工業：経理処理に入力した取引先の企業名・氏名等。",
+    "弥生：経費Next等の登録情報および連携用アクセストークン。"
+  ],
+  "counts": [
+    {
+      "value": 45000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "東京ガス・東京ガスネットワークの確認済み部分範囲",
+      "approximate": true
+    },
+    {
+      "value": 2700,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "明治安田生命：氏名・会社名・役職",
+      "approximate": true
+    },
+    {
+      "value": 800,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "明治安田生命：氏名・会社名・住所",
+      "approximate": true
+    },
+    {
+      "value": 1700,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "明治安田生命：別の経費送金先の一部マスキング済み口座情報",
+      "approximate": true
+    },
+    {
+      "value": 26923,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "前田建設工業：経理処理に入力した取引先情報",
+      "approximate": false
+    },
+    {
+      "value": 1960,
+      "unit": "名",
+      "status": "possible",
+      "label": "弥生経費Next：閲覧・取得の確認または可能性のある利用者範囲",
+      "approximate": false
+    },
+    {
+      "value": 1184,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "弥生経費Nextの内数：他サービス連携により関連情報漏えい",
+      "approximate": false
+    },
+    {
+      "value": 909,
+      "unit": "名",
+      "status": "possible",
+      "label": "弥生会計Next：該当者のサービス別部分範囲",
+      "approximate": false
+    },
+    {
+      "value": 13,
+      "unit": "名",
+      "status": "possible",
+      "label": "スマート取引取込：該当者のサービス別部分範囲",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "各利用企業の数値は提供元全体の規模ではない。重複や区分、件と人数が異なるため横断合算しない。明治安田生命の顧客口座・カード・保険契約情報は対象外。弥生の集計は可能性を含み、サービス別の数値は重複があり合算しない。",
+    "弥生の独立した対象サービス以外で情報取得が確認されたとはしない。東京ガス12月25日公表のMITシステム研究所の事案は別の外部サービス。",
+    "Miletosの正確な侵入・情報取得確認日は未公表。12月13日の異常検知日を侵入開始日にしない。"
+  ],
+  "sources": [
+    {
+      "title": "Miletos：サービス停止第一報",
+      "url": "https://miletos.tech/news/0087",
+      "publishedDate": "2026-12-14"
+    },
+    {
+      "title": "Miletos：情報取得確認第二報",
+      "url": "https://miletos.tech/news/0088",
+      "publishedDate": "2026-12-16"
+    },
+    {
+      "title": "サワイグループ：子会社3社の部分範囲",
+      "url": "https://www.sawaigroup.holdings/release/detail/pr_151120",
+      "publishedDate": "2026-12-16"
+    },
+    {
+      "title": "東京ガス・東京ガスネットワーク：顧客情報流出",
+      "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
+      "publishedDate": "2026-12-23"
+    },
+    {
+      "title": "明治安田生命：委託先不正アクセスの漏えい範囲",
+      "url": "https://www.meijiyasuda.co.jp/profile/news/release/2026/pdf/20261225_02.pdf",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "title": "前田建設工業：第3報",
+      "url": "https://www.maeda.co.jp/news/2026/12/25/5847.html",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "title": "弥生：第二報（12月25日更新）",
+      "url": "https://www.yayoi-kk.co.jp/news/detail.20261218-2/",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "label": "異常検知・サービス停止",
+      "kind": "occurrence",
+      "summary": "Miletosが異常を検知後にサービス停止。",
+      "sourceUrl": "https://miletos.tech/news/0088"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "第一報",
+      "kind": "disclosure",
+      "summary": "SAPPHIRE・STREAMの不正アクセスと停止を公表。",
+      "sourceUrl": "https://miletos.tech/news/0087"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "第二報",
+      "kind": "update",
+      "summary": "社内システム等から保有する一部情報が取得されたことを確認。",
+      "sourceUrl": "https://miletos.tech/news/0088"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "サワイグループの公表",
+      "kind": "update",
+      "summary": "子会社3社が登録した情報の部分範囲を確認。",
+      "sourceUrl": "https://www.sawaigroup.holdings/release/detail/pr_151120"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "東京ガス両社の公表",
+      "kind": "update",
+      "summary": "約4.5万件の流出を確認。",
+      "sourceUrl": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "明治安田生命の公表",
+      "kind": "update",
+      "summary": "顧客情報2区分と経費送金先情報の部分範囲を公表。",
+      "sourceUrl": "https://www.meijiyasuda.co.jp/profile/news/release/2026/pdf/20261225_02.pdf"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "前田建設工業の第3報",
+      "kind": "update",
+      "summary": "26,923件の取引先情報。",
+      "sourceUrl": "https://www.maeda.co.jp/news/2026/12/25/5847.html"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "弥生の第2報",
+      "kind": "update",
+      "summary": "対象製品・連携による影響、再開見通しを公表。",
+      "sourceUrl": "https://www.yayoi-kk.co.jp/news/detail.20261218-2/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "弥生の委託先環境および弥生サービスに関する記載は12月11〜13日。提供元全範囲の開始・終了日は特定できない。",
+      "sourceUrl": "https://www.yayoi-kk.co.jp/news/detail.20261218-2/",
+      "reviewedDate": "2026-12-28"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "第二報で確認を公表したが提供元自身の初確認日は明記されていない。",
+      "sourceUrl": "https://miletos.tech/news/0088",
+      "reviewedDate": "2026-12-28"
+    }
+  },
+  "detectedDate": "2026-12-13"
+}

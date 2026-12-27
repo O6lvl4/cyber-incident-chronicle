@@ -1,0 +1,121 @@
+{
+  "id": "mit-system-research-cloud-2026",
+  "company": "株式会社エム・アイ・ティシステム研究所",
+  "geography": "日本",
+  "title": "コンタクトセンター向けクラウドサービスのランサムウェア攻撃",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-28",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "impactTypes": [
+    "leak",
+    "outage",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "ランサムウェア攻撃による不正アクセス",
+    "status": "confirmed"
+  },
+  "summary": "提供元はクラウド用サーバーの一部がランサムウェア攻撃を受けたと公表。東京ガスファシリティサービスは約65.5万件の個人情報に流出の可能性、東京ガスネットワークは業務委託部分の約4千件に可能性と公表。",
+  "affectedData": [
+    "提供元は個別顧客用Webサーバーの接続情報等の流出可能性を調査。",
+    "東京ガスファシリティサービス：委託元からの顧客情報（氏名、住所、電話、顧客番号）、従業員情報、メール送受信履歴中の情報。",
+    "東京ガスネットワーク：利用インフラ事業者等の従業員情報、問い合わせ・メール履歴の一部。"
+  ],
+  "counts": [
+    {
+      "value": 655000,
+      "unit": "件",
+      "status": "possible",
+      "label": "東京ガスファシリティサービス：可能性の公表合計（調査中のメール等は含まない）",
+      "approximate": true
+    },
+    {
+      "value": 650000,
+      "unit": "件",
+      "status": "possible",
+      "label": "同合計の内数：委託元の顧客情報",
+      "approximate": true
+    },
+    {
+      "value": 5000,
+      "unit": "件",
+      "status": "possible",
+      "label": "同合計の内数：委託元等の従業員情報",
+      "approximate": true
+    },
+    {
+      "value": 4000,
+      "unit": "件",
+      "status": "possible",
+      "label": "東京ガスネットワーク委託業務の部分範囲：従業員情報",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "各委託関係の件数を加算しない。約5.3万件の問い合わせ・メール履歴は個人情報を含み得る記録の母数であって個人情報流出件数ではない。詳細は調査中。",
+    "TGFSの家庭用都市ガス・電気等契約情報、両社記載の銀行口座・カード情報は対象外。東京ガスネットワークのガス供給・保安業務は影響なしとの公表。",
+    "12月12日の障害・13日の報告を攻撃開始日としない。提供元告知は12月表記のみで日付不明のため、日付のある利用企業公表を起点とする。Miletosの別事案と混同しない。"
+  ],
+  "sources": [
+    {
+      "title": "東京ガスファシリティサービス：外部サービスの流出可能性",
+      "url": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "title": "東京ガスネットワーク：委託先外部サービスの流出可能性",
+      "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "label": "利用企業がサービス障害を認識",
+      "kind": "occurrence",
+      "summary": "TGFSが提供元へ問い合わせ。",
+      "sourceUrl": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf"
+    },
+    {
+      "date": "2026-12-13",
+      "label": "提供元から説明",
+      "kind": "update",
+      "summary": "TGFSがランサムウェア攻撃の可能性を報告された。",
+      "sourceUrl": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "東京ガスネットワークへ報告",
+      "kind": "update",
+      "summary": "委託業務関連の流出可能性の報告。",
+      "sourceUrl": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "利用企業が範囲を公表",
+      "kind": "disclosure",
+      "summary": "利用企業別に個人情報の可能性を公表。",
+      "sourceUrl": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "サービス障害・報告日は攻撃開始日ではない。",
+      "sourceUrl": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+      "reviewedDate": "2026-12-28"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "個人情報流出は可能性の段階で初確認日未公表。",
+      "sourceUrl": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+      "reviewedDate": "2026-12-28"
+    }
+  }
+}
