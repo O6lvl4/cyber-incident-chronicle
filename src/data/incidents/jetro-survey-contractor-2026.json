@@ -1,0 +1,92 @@
+{
+  "id": "jetro-survey-contractor-2026",
+  "company": "日本貿易振興機構（ジェトロ）",
+  "geography": "日本",
+  "title": "海外進出日系企業実態調査の委託先サーバーから情報漏えい",
+  "announcementDate": "2026-12-28",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2026-12-29",
+  "occurredDate": "2026-12-20",
+  "occurredDateLabel": "12月20〜21日",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "第三者による不正アクセス。具体的侵入手法は不明。",
+    "status": "unknown"
+  },
+  "summary": "12月20〜21日の委託先への不正アクセスで担当者の個人情報29,122人分と調査回答6,358社分の流出を確認。21日に委託先がサーバーを停止、対象者へ通知。",
+  "affectedData": [
+    "担当者の氏名、役職、連絡先、調査サイトのログインパスワード、企業基本情報および選択・自由記述回答。"
+  ],
+  "counts": [
+    {
+      "value": 29122,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "確認した個人情報の対象者",
+      "approximate": false
+    },
+    {
+      "value": 6358,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "アンケート回答内容の流出範囲",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "個人と会社の単位を合算しない。全対象者について全項目が流出したとは限らない。2026年10月のジェトロウェブサイト事案と混同しない。二次被害未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html",
+      "title": "ジェトロ：委託先不正アクセス公表",
+      "publishedDate": "2026-12-28"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-20",
+      "label": "不正アクセス期間",
+      "kind": "occurrence",
+      "summary": "20〜21日、調査委託先のサーバーに不正アクセス。",
+      "sourceUrl": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "サーバー停止",
+      "kind": "occurrence",
+      "summary": "委託先が拡大防止のため停止。",
+      "sourceUrl": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "漏えい公表",
+      "kind": "disclosure",
+      "summary": "個人情報と企業回答の漏えいを公表。",
+      "sourceUrl": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026年12月20〜21日",
+      "note": "委託先への不正アクセスの公表期間。",
+      "sourceUrl": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html",
+      "reviewedDate": "2026-12-29",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-21"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "公表資料では初確認日を特定できない。",
+      "sourceUrl": "https://www.jetro.go.jp/news/announcement/2026/91f00e0185a5b19a.html",
+      "reviewedDate": "2026-12-29"
+    }
+  }
+}

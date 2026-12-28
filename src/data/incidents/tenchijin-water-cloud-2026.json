@@ -1,0 +1,130 @@
+{
+  "id": "tenchijin-water-cloud-2026",
+  "company": "株式会社天地人",
+  "geography": "日本",
+  "title": "クラウドストレージのデータ閲覧可能状態、委託自治体の個人情報漏えいのおそれ",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2026-12-29",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "外部委託先サーバーへの侵入と認証情報取得。委託先の初期侵入手法は不明",
+    "status": "confirmed"
+  },
+  "summary": "外部委託先サーバーに起因する不正アクセスを12月9日に検知。9〜11日にクラウドのデータが閲覧可能となった。提供元は25日に第一報、28日に福島市と飯能市が部分範囲を公表。",
+  "affectedData": [
+    "宇宙水道局の管路・漏水履歴・解析結果、利用者メールおよび一部発行初期パスワード。",
+    "福島市分は水道使用者の氏名・住所、修繕事業者・担当職員の氏名。飯能市分は漏水修理等の住所、一部の姓・連絡先。"
+  ],
+  "counts": [
+    {
+      "value": 129055,
+      "unit": "件",
+      "status": "possible",
+      "label": "福島市：最大延べ総件数",
+      "approximate": false
+    },
+    {
+      "value": 128758,
+      "unit": "件",
+      "status": "possible",
+      "label": "福島市総件数の内数：水道使用者最大延べ",
+      "approximate": false
+    },
+    {
+      "value": 216,
+      "unit": "件",
+      "status": "possible",
+      "label": "福島市総件数の内数：修繕事業者",
+      "approximate": false
+    },
+    {
+      "value": 81,
+      "unit": "件",
+      "status": "possible",
+      "label": "福島市総件数の内数：職員",
+      "approximate": false
+    },
+    {
+      "value": 5673,
+      "unit": "件",
+      "status": "possible",
+      "label": "飯能市：漏水修理等の対象記録",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "閲覧可能な状態と第三者取得確認を区別。提供元は取得・二次被害未確認。自治体別の部分範囲を総数や確定人数へ変換・加算しない。福島市の口座振替情報は含まれない。"
+  ],
+  "sources": [
+    {
+      "url": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+      "title": "天地人：第一報（添付公式PDFを含む）",
+      "publishedDate": "2026-12-25"
+    },
+    {
+      "url": "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html",
+      "title": "福島市上下水道局：漏えい可能性",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "url": "https://www.city.hanno.lg.jp/kurashi_seikatsukankyo/josuido/oshirase/14821.html",
+      "title": "飯能市：漏えい可能性",
+      "publishedDate": "2026-12-28"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-09",
+      "label": "異常アクセス検知",
+      "kind": "occurrence",
+      "summary": "クラウド内データは9〜11日に閲覧可能状態となった。",
+      "sourceUrl": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "関連認証情報無効化",
+      "kind": "update",
+      "summary": "10〜11日に不正アクセスを確認し認証情報を無効化。",
+      "sourceUrl": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "提供元第一報",
+      "kind": "disclosure",
+      "summary": "取得有無を調査中。",
+      "sourceUrl": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "自治体の部分範囲公表",
+      "kind": "update",
+      "summary": "福島市・飯能市が対象記録と調査継続を公表。",
+      "sourceUrl": "https://www.city.fukushima.fukushima.jp/suido/jogesuidojigyo/koho/21142.html"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "公表資料では初確認日を特定できない。",
+      "sourceUrl": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+      "reviewedDate": "2026-12-29"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "公表資料では初確認日を特定できない。",
+      "sourceUrl": "https://tenchijin.co.jp/ja/notice/94887107-71fc-4307-86e9-0055518c96aa/",
+      "reviewedDate": "2026-12-29"
+    }
+  },
+  "detectedDate": "2026-12-09"
+}

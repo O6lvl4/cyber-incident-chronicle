@@ -1,0 +1,83 @@
+{
+  "id": "commerce-design-aws-2026",
+  "company": "コマースデザイン株式会社",
+  "geography": "日本",
+  "title": "AWS環境への不正操作、顧客情報・過去名刺情報に漏えい可能性",
+  "announcementDate": "2026-12-21",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2026-12-29",
+  "occurredDate": null,
+  "occurredDateLabel": "未公表・不明",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "認証情報を使用した不正操作",
+    "status": "confirmed"
+  },
+  "summary": "11月29日のAWS通知を受け、30日に第三者が認証情報を使用したと確認。12月21日の公表から28日更新で2018年以前の名刺情報も対象可能性に追加。顧客情報の持出しは未確認。",
+  "affectedData": [
+    "コンサルティングやECツールの現・旧利用者情報、2018年12月以前に交換した名刺情報。"
+  ],
+  "counts": [],
+  "caveats": [
+    "記録上最古は9月17日の操作。侵入・流出の発生日を示さない。認証情報の取得経路・保管先への侵入未確認、他リージョン未確認。2019年以降の名刺は対象外。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.commerce-design.net/news/2026/1201-4/",
+      "title": "コマースデザイン：不正アクセス（12月28日更新）",
+      "publishedDate": "2026-12-21"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-29",
+      "label": "AWSからの通知",
+      "kind": "occurrence",
+      "summary": "不審な動作の通知受領。",
+      "sourceUrl": "https://www.commerce-design.net/news/2026/1201-4/"
+    },
+    {
+      "date": "2026-11-30",
+      "label": "不正操作確認",
+      "kind": "update",
+      "summary": "認証情報の無効化と交換。",
+      "sourceUrl": "https://www.commerce-design.net/news/2026/1201-4/"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "第一報",
+      "kind": "disclosure",
+      "summary": "対象可能性のある顧客に個別通知開始。",
+      "sourceUrl": "https://www.commerce-design.net/news/2026/1201-4/"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "名刺範囲を追補",
+      "kind": "update",
+      "summary": "2018年以前の名刺交換者への個別通知開始。",
+      "sourceUrl": "https://www.commerce-design.net/news/2026/1201-4/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "公表資料では初確認日を特定できない。",
+      "sourceUrl": "https://www.commerce-design.net/news/2026/1201-4/",
+      "reviewedDate": "2026-12-29"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "公表資料では初確認日を特定できない。",
+      "sourceUrl": "https://www.commerce-design.net/news/2026/1201-4/",
+      "reviewedDate": "2026-12-29"
+    }
+  },
+  "detectedDate": "2026-11-29"
+}

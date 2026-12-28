@@ -2,14 +2,14 @@
   "id": "prestige-pcs-roadservice-2026",
   "company": "株式会社プレステージ・インターナショナル／株式会社プレステージ・コアソリューション",
   "geography": "日本",
-  "title": "ロードサービス等の受託業務情報、重複を含む最大約550万件が流出",
+  "title": "受託業務システム個人情報流出、算定基準見直しで約1,062万2千人分確定",
   "announcementDate": "2026-11-02",
   "announcementDateLabel": "収録した公式公表日",
-  "occurredDate": null,
-  "occurredDateLabel": "攻撃開始日未公表",
-  "updatedDate": "2026-12-22",
-  "statusAsOfDate": "2026-12-22",
-  "lastVerifiedDate": "2026-12-24",
+  "occurredDate": "2026-10-29",
+  "occurredDateLabel": "10月29〜30日の確認期間",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2026-12-29",
   "impactTypes": [
     "unauthorizedAccess",
     "leak",
@@ -17,20 +17,28 @@
   ],
   "disclosureStatus": "confirmed",
   "attackMethod": {
-    "label": "第三者による不正アクセス。具体的な侵入手法は調査中・未公表",
-    "status": "unknown"
+    "label": "公開サーバーのプログラム不備を悪用",
+    "status": "confirmed"
   },
-  "summary": "10月29日に業務システムへの侵入を検知し認証情報を無効化したが、侵入継続を確認して30日に停止。PCS受託業務の個人情報持出しを確認し、原因・範囲を調査中。",
+  "summary": "フォレンジック調査と算定基準の再精査が完了し、12月28日、個人情報の漏えい対象約1,062万2千人分と確定。10月29〜30日に持ち出されたもので、遮断後の新たな侵入・持出しは確認なし。業務システムを段階的に再開。",
   "affectedData": [
     "氏名・住所・電話番号・メールアドレス",
-    "車両情報（登録番号・車台番号等）、事故・故障受付情報、金融機関口座情報の一部"
+    "車両情報（登録番号・車台番号等）、事故・故障受付情報、金融機関口座情報の一部",
+    "従業員（退職者含む）・協力会社／取引先担当者の情報およびカード番号3件も対象。"
   ],
   "counts": [
+    {
+      "value": 10622000,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "第3報で確定した個人特定可能人数（従業員・委託関係者を含む）",
+      "approximate": true
+    },
     {
       "value": 5500000,
       "unit": "件",
       "status": "confirmed",
-      "label": "PCSが受託するロードサービス等の顧客情報。重複を含む最大値で人数は精査中",
+      "label": "旧第1報の最大約550万件（契約者氏名の行数、重複・実在しない値を含む。第3報の対象者数へ置換）",
       "approximate": true
     },
     {
@@ -46,12 +54,19 @@
       "status": "confirmed",
       "label": "チューリッヒ保険の部分範囲（重複あり）",
       "approximate": true
+    },
+    {
+      "value": 3,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "クレジットカード番号（第2報から変更なし）",
+      "approximate": false
     }
   ],
   "caveats": [
-    "上限・重複を含む件数を確定した実人数に置き換えない。協力会社情報も一部含まれる可能性があり精査中。",
-    "カード情報の漏えいと二次被害は公表時点で未確認。システム停止中も代替運用でロードサービス等の業務を継続。",
-    "検知日は10月29日だが、初期侵入日や個人情報流出を初めて確認した日は未公表。",
+    "第3報で算定基準を見直し。旧最大約550万件は氏名行数、新値は個人特定可能人数。流出データ範囲の拡大や遮断後の新侵入による増加ではなく、旧値・委託元部分範囲と加算しない。",
+    "カード番号3件流出確認。12月28日現在、二次被害未確認。PN2は段階的に稼働を再開。",
+    "10月29〜30日の持出しを確定。29日より前の侵入は確認なし。被害初確認日は未公表。",
     "三井住友海上の部分範囲にカード・口座情報は含まれない。この除外をPCS全体へ拡張しない。11月4日の報告受領をPCS全体の漏えい初確認日としない。",
     "KDDIの公表はau自転車サポート分の可能性で、PCS全体の確定範囲・件数を示さない。",
     "チューリッヒ保険の部分範囲はPCS全体に加算しない。同社分のカード情報漏えいと二次被害は未確認。"
@@ -76,6 +91,11 @@
       "url": "https://www.zurich.co.jp/aboutus/news/news/2026/1222/",
       "publishedDate": "2026-12-22",
       "title": "チューリッヒ保険：委託先不正アクセス第二報"
+    },
+    {
+      "url": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0",
+      "title": "プレステージ：第3報・確定調査結果",
+      "publishedDate": "2026-12-28"
     }
   ],
   "timeline": [
@@ -120,15 +140,24 @@
       "kind": "update",
       "summary": "約24万1千件の漏えいを確認（重複あり）。個別連絡を予定。",
       "sourceUrl": "https://www.zurich.co.jp/aboutus/news/news/2026/1222/"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "第3報：対象者数確定",
+      "kind": "update",
+      "summary": "旧最大約550万件から、重複等を除外し個人特定可能なデータを追加集計した約1,062万2千人へ。カード番号3件は変更なし。",
+      "sourceUrl": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0"
     }
   ],
   "eventDates": {
     "attack": {
-      "precision": "unknown",
-      "label": "未公表",
-      "note": "公表日・検知日から侵入開始日や被害初確認日を推定しない。",
-      "sourceUrl": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261102_01.pdf",
-      "reviewedDate": "2026-11-03"
+      "precision": "period",
+      "label": "2026年10月29〜30日",
+      "note": "公開サーバー侵入と持出しの確認期間。",
+      "sourceUrl": "https://www.prestigein.com/Portals/0/pdf/NEWS/news_20261228_01.pdf?TabModule1284=0",
+      "reviewedDate": "2026-12-29",
+      "startDate": "2026-10-29",
+      "endDate": "2026-10-30"
     },
     "damageConfirmed": {
       "precision": "unknown",

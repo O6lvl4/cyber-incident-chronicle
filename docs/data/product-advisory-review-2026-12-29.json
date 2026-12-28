@@ -1,0 +1,105 @@
+{
+  "overlapStart": "2026-12-19",
+  "previousCount": 154,
+  "count": 157,
+  "added": [
+    "CVE-2026-158844",
+    "TERA-TERM-2026-12-07",
+    "CVE-2026-149118"
+  ],
+  "updated": [],
+  "checkedAt": "2026-12-28T21:52:46.779423Z",
+  "sources": {
+    "JPCERT/CC": {
+      "status": "checked",
+      "latest": "2026-12-24",
+      "items": 43,
+      "url": "https://www.jpcert.or.jp/at/2026.html",
+      "followup": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "scope": "前日と同じ43件、重複期間内の新規候補・差分なし。Movable Type本文再取得。"
+    },
+    "IPA": {
+      "status": "checked",
+      "latest": "2026-12-22",
+      "items": 44,
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/index.html",
+      "scope": "前日と同じ44件。"
+    },
+    "JVN": {
+      "status": "checked-changed",
+      "url": "https://jvn.jp/rss/jvn.rdf",
+      "items": 20,
+      "newest": "2026-12-28T12:15:00+09:00",
+      "sha256": "99a80ba56ee16dca1390e55951c472f6c44224e1c1b9cd69d79d3b5955b681b0",
+      "candidates": [
+        "JVNVU91629745",
+        "JVN95360045"
+      ]
+    },
+    "CISA KEV": {
+      "directStatus": "failed",
+      "directHttp": 403,
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "mirrorStatus": "verified-unchanged",
+      "mirrorUrl": "https://github.com/cisagov/kev-data/blob/4b69424a9945fd2f8bd736e0f88b947a3bb2e2b2/known_exploited_vulnerabilities.json",
+      "mirrorBlob": "99e8752aa439fd63194b337641fd2dfa27876404",
+      "version": "2026.12.23",
+      "count": 1867,
+      "added": [],
+      "sha256": "a3f9e35384b410faf0a31248ec922163be10495022af76ba2086c2890a20ca4b",
+      "candidateIds": [
+        "CVE-2026-156441",
+        "CVE-2026-156442"
+      ],
+      "drift": [],
+      "corroboration": "公式ミラー最新コミットはworkflow更新、固定ファイルGit blob・SHA256前回同一。CISA本体の成功点は保持。"
+    },
+    "oss-security": {
+      "status": "checked-index-and-selected-notices",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/",
+      "latest": "2026-12-28",
+      "itemsDec28": 23,
+      "note": "12/27 Vim、12/28 Linux perf、OpenSSH、Karaf 5件、Exim、ActiveMQ 17件、Answer 16件、Xen、末尾告知の本文を取得。開発元CriticalとしてActiveMQ 1件追加。"
+    },
+    "CNA": {
+      "status": "checked-individually",
+      "note": "JPCERT CNA 9件とApache CNA 1件を公開CVE JSONで確認。raw取得503の3件はCVE AWG APIで回復。"
+    }
+  },
+  "followupEvidence": {
+    "CVE-2026-158844": {
+      "maintainer": "https://growi.co.jp/news/54/",
+      "alert": "https://jvn.jp/vu/JVNVU91629745/",
+      "cna": "https://cveawg.mitre.org/api/cve/CVE-2026-158844",
+      "decision": "12月28日開発元とJVN公表、v1.0.0〜v8.0.11、8.0.12修正。悪用疑い報告ありだが事実未確認。"
+    },
+    "TERA-TERM-2026-12-07": {
+      "maintainer": "https://teratermproject.github.io/SA/SA_2026-12-07.html",
+      "alert": "https://jvn.jp/jp/JVN95360045/",
+      "decision": "開発元12月7日、JVN初回12月8日、12月28日更新で8 CVE追加公表。JVN/CNAの個別影響版・修正版・CVSSを保持。 製品・同梱プラグインに関するJVN（JPCERT/CC・IPA調整の脆弱性注意喚起）をalert根拠とする。既存のSleipnir/KEYENCEと同じJVN収録方針であり、Criticalとはしない。"
+    },
+    "CVE-2026-149118": {
+      "maintainer": "https://activemq.apache.org/security-advisories.data/CVE-2026-149118-announcement.txt",
+      "cna": "https://cveawg.mitre.org/api/cve/CVE-2026-149118",
+      "datedForward": "https://www.openwall.com/lists/oss-security/2026/12/28/20",
+      "decision": "開発元Critical、12月26日公表文日付、CNA12月27日、5.19.13/6.4.1修正。到達可能な有効WS/WSSが条件、標準設定無効。実悪用未確認。 製品として配布されるActiveMQ Brokerの開発元告知。Mavenライブラリについては独立したライブラリ収録基準を維持し、企業事案にはしない。"
+    }
+  },
+  "holds": [
+    "Quantum CatDV CVE-2026-156441/156442：公式ミラーの候補2件として再検出。開発元告知本文の10.8.0顧客での実悪用、10.8.1修正版（12月4日）とCNA12月21日公表を再確認するも、開発元告知の公開日自体は12月の月のみ。修正版リリース日やCVE公表日で代用せず保留。 https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability",
+    "ASTEMPO SMART plus CVE-2026-149253：JVN本文再取得、内容は前回確認どおり。開発元の厳密な公表日・明示修正版未確認につき保留。 https://jvn.jp/jp/JVN57662308/index.html",
+    "JPKI利用者ソフト CVE-2026-157056：JVN本文再取得、内容は前回確認どおり。開発元公表日、修正版の正確な版番号は今回も新証拠なし。https://jvn.jp/jp/JVN42431444/",
+    "VotingWorks VxSuite：前回の研究者公表と保留を維持。今回は新根拠未確認。https://www.openwall.com/lists/oss-security/2026/12/25/2",
+    "PruvaSoft Apinizer API GW CVE-2026-160191：TR-CERT CNA公表12月26日、CVSS v3.1 9.8 Critical。政府告知ページは本文を取得できず、開発元公表日・修正版提供状況未確認。https://www.cve.org/CVERecord?id=CVE-2026-160191 https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1820",
+    "D-Link DCS-6501LH CVE-2026-160176、Linksys E5600 CVE-2026-160180、GoYourLife GOLiFE CARE X CVE-2026-160242：12月27日CVE公表、VulDBの評価と第三者報告への参照あり。開発元告知を確認できず、攻撃コード公表者の一次資料の適格性も未確認。実悪用・修正版は推定せず候補保留。https://www.cve.org/CVERecord?id=CVE-2026-160176 https://www.cve.org/CVERecord?id=CVE-2026-160180 https://www.cve.org/CVERecord?id=CVE-2026-160242",
+    "CatDV、ASTEMPO、JPKI、PruvaSoftの公開ページを再取得。厳密な開発元公開日/修正版の不足は解消せず。その他既存保留は今回新根拠なし（全件再取得ではない）。"
+  ],
+  "excluded": [
+    "Vim 12月27日告知はHIGH/MEDIUMのみ。https://www.openwall.com/lists/oss-security/2026/12/27/2",
+    "Apache Karaf 5件はmoderate/important、Apache Answer 16件はlow/moderate、EximはMedium。確認範囲内では他収録根拠なし。https://www.openwall.com/lists/oss-security/2026/12/28/14 〜 /19、/21",
+    "Apache ActiveMQ残り16件の開発元評価はimportant/moderate/low、独立収録理由確認なし。https://www.openwall.com/lists/oss-security/2026/12/28/20",
+    "OpenSSH 10.7、Linux perf、Xen XSA-553、末尾のCVE-2026-155834/155835は公表本文確認範囲で明示Critical/実悪用/KEV/公的注意喚起の追加根拠なし。https://www.openwall.com/lists/oss-security/2026/12/28/2 、/5、/22、/23",
+    "その他Perl・Apache Airflow providers・librelp・Calcite等はパッケージ側候補、製品へ自動追加しない。"
+  ],
+  "scope": "前回成功点に重なる12/19以降のJPCERT/IPA/KEVとJVN新着・更新、oss-security 12/27–28の選定告知、前回保留を確認。全開発元Critical・攻撃コードの全件網羅はしていない。"
+}
