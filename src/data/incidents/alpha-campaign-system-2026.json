@@ -3,11 +3,11 @@
   "company": "株式会社アルファ",
   "geography": "日本",
   "title": "キャンペーンシステムへの不正アクセスで個人情報・電子ギフト情報流出",
-  "summary": "12月16日に不正アクセス検知。24日の第2報で応募者の情報読み出しとデータ流出を確認し、電子ギフトの不正使用と設定情報の漏えいを追補。25日までの委託元公表の部分範囲も統合した。",
+  "summary": "12月27日に外部調査報告を受領、28日第3報で249キャンペーンの個人情報流出対象計30,340名と名寄せ判断。電子ギフトコードは31,759件流出、一部不正使用確認。追加精査があり最終報は1月予定。",
   "announcementDate": "2026-12-21",
-  "updatedDate": "2026-12-25",
-  "statusAsOfDate": "2026-12-25",
-  "lastVerifiedDate": "2026-12-28",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2026-12-29",
   "occurredDate": "2026-12-16",
   "occurredDateLabel": "2026-12-16",
   "impactTypes": [
@@ -23,28 +23,35 @@
   "affectedData": [
     "応募者・当選者フォーム入力情報（氏名・連絡先・システム連携用の内部識別子等）。レシート画像の一部。",
     "電子ギフトのバリューコード・API連携等の設定情報。",
-    "その他DB上の個人情報、LINEメッセージ配信用認証情報等は調査中。"
+    "LINE連携等の識別・認証情報およびその他システムの認証情報も流出確認・判断。詳細調査中。"
   ],
   "counts": [
+    {
+      "value": 30340,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "第3報の名寄せ判断：249キャンペーン。追加精査で変動可能",
+      "approximate": false
+    },
     {
       "value": 23548,
       "unit": "名",
       "status": "confirmed",
-      "label": "247キャンペーン：フォームログの読み出し対象（重複除外）",
+      "label": "第2報の旧個別範囲：247キャンペーン：フォームログの読み出し対象（重複除外）（第3報人数に加算しない）",
       "approximate": false
     },
     {
       "value": 25597,
       "unit": "名",
       "status": "confirmed",
-      "label": "同フォームログの延べ対象",
+      "label": "第2報の旧個別範囲：同フォームログの延べ対象（第3報人数に加算しない）",
       "approximate": false
     },
     {
       "value": 10000,
       "unit": "件",
       "status": "confirmed",
-      "label": "別の特定1キャンペーン応募データ（フォームログと一部重複）",
+      "label": "第2報の旧個別範囲：別の特定1キャンペーン応募データ（フォームログと一部重複）（第3報人数に加算しない）",
       "approximate": false
     },
     {
@@ -59,6 +66,13 @@
       "unit": "名",
       "status": "confirmed",
       "label": "日本ペットフード：WEB応募者の部分範囲",
+      "approximate": false
+    },
+    {
+      "value": 31759,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "第3報：流出した電子ギフトコード総数",
       "approximate": false
     }
   ],
@@ -92,6 +106,11 @@
       "title": "サッポロビール：キャンペーンの部分範囲",
       "url": "https://www.sapporobreweries.com/notice/detail/20261225000030.html",
       "publishedDate": "2026-12-25"
+    },
+    {
+      "url": "https://www.popalpha.co.jp/news/post-5366/",
+      "title": "アルファ：不正アクセス第3報",
+      "publishedDate": "2026-12-28"
     }
   ],
   "timeline": [
@@ -150,10 +169,17 @@
       "kind": "update",
       "summary": "対象キャンペーン応募者の情報流出を公表。",
       "sourceUrl": "https://www.sapporobreweries.com/notice/detail/20261225000030.html"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "第3報：名寄せと追加精査",
+      "kind": "update",
+      "summary": "対象計30,340名、電子ギフトコード31,759件、認証情報漏えいを確認。停止維持と再構築方針。",
+      "sourceUrl": "https://www.popalpha.co.jp/news/post-5366/"
     }
   ],
   "caveats": [
-    "第2報で個人情報の一部は取得確認・読み出し判断となったが、他のデータは引き続き調査中。23,548名と延べ25,597名は同じ範囲。1万件の別範囲にも一部重複するものがある。委託元の数値・白鶴酒造1万件と提供元の範囲を加算しない。",
+    "第2報の旧データ別範囲、委託元数値は、第3報の名寄せ後30,340名に加算しない。一部ログ未確認、対象数は追加精査で変動可能。コード件数は人数とは別。",
     "LINE連携識別子は利用者が設定する検索用ID・アカウント名ではない。決済情報は保持していない。"
   ],
   "eventDates": {

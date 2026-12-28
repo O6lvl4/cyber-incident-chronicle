@@ -1,0 +1,81 @@
+{
+  "id": "multisoup-server-2026",
+  "company": "マルティスープ株式会社",
+  "geography": "日本",
+  "title": "公開サーバーおよび開発環境への侵入で取引先情報漏えい",
+  "announcementDate": "2026-12-28",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2026-12-29",
+  "occurredDate": "2026-12-11",
+  "occurredDateLabel": "12月11日",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "公開サーバーの脆弱性悪用による不正侵入",
+    "status": "confirmed"
+  },
+  "summary": "12月11日に公開サーバーの脆弱性を悪用した侵入を確認。一部本番環境・開発環境からデータ流出。大林組は21日報告を受け、過去の開発提供データに個人情報が含まれると28日に公表。",
+  "affectedData": [
+    "取引先から預かった情報。大林組分は2013年頃・2021年頃に提供された発注者の氏名、施工場所住所、職員・退職者等の氏名。"
+  ],
+  "counts": [],
+  "caveats": [
+    "範囲・件数調査中。iField環境は提供元によると対象外。大林組の12月16日公表の別業務システム2件との関連は未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.multisoup.co.jp/news/20261228/",
+      "title": "マルティスープ：不正アクセス公表",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "url": "https://www.obayashi.co.jp/news/detail/news20261228_3.html",
+      "title": "大林組：開発委託先事案の部分範囲",
+      "publishedDate": "2026-12-28"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-11",
+      "label": "侵入発生",
+      "kind": "occurrence",
+      "summary": "提供元の公開サーバーと複数の環境で侵入・漏えいを確認。",
+      "sourceUrl": "https://www.multisoup.co.jp/news/20261228/"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "委託元への連絡",
+      "kind": "update",
+      "summary": "大林組が情報流出の連絡を受領。",
+      "sourceUrl": "https://www.obayashi.co.jp/news/detail/news20261228_3.html"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "両社公表",
+      "kind": "disclosure",
+      "summary": "提供元と大林組が調査中の影響範囲および拡大防止措置を公表。",
+      "sourceUrl": "https://www.multisoup.co.jp/news/20261228/"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-11",
+      "note": "公式公表が侵入発生日を明記。",
+      "sourceUrl": "https://www.multisoup.co.jp/news/20261228/",
+      "reviewedDate": "2026-12-29",
+      "startDate": "2026-12-11"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "公表資料では初確認日を特定できない。",
+      "sourceUrl": "https://www.multisoup.co.jp/news/20261228/",
+      "reviewedDate": "2026-12-29"
+    }
+  }
+}

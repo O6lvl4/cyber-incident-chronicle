@@ -5,11 +5,11 @@
     "RUSTSEC-2026-0724"
   ],
   "title": "zbus：未認識のD-Busヘッダーフィールドによる接続処理の停止",
-  "summary": "zbusは未知のヘッダーフィールドを含むメッセージを受け取ると接続の読み取りを停止し、サービスの呼び出しやクライアントのストリームが失敗する可能性がある。影響は当該フィールドを通すD-Bus実装に依存する。6.9.0で修正。",
+  "summary": "zbusは未知のヘッダーフィールドを含むメッセージを受け取ると接続の読み取りを停止し、サービスの呼び出しやクライアントのストリームが失敗する可能性がある。影響は当該フィールドを通すD-Bus実装に依存する。5.19.1および6.9.0で修正。",
   "publishedAt": "2026-12-26T12:00:00Z",
-  "modifiedAt": "2026-12-27T12:45:06.635373961Z",
+  "modifiedAt": "2026-12-28T10:45:02.982509409Z",
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-12-27T21:45:40.215196Z",
+  "lastVerifiedAt": "2026-12-28T21:51:30.111802Z",
   "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0724",
   "affected": [
     {
@@ -17,8 +17,13 @@
       "packageName": "zbus",
       "ranges": [
         {
-          "affected": "< 6.9.0",
+          "affected": ">= 6.0.0, < 6.9.0",
           "fixed": "6.9.0",
+          "sourceUrl": "https://api.github.com/repos/z-galaxy/zbus/security-advisories/GHSA-pw6x-mf6v-82h4"
+        },
+        {
+          "affected": "< 5.19.1",
+          "fixed": "5.19.1",
           "sourceUrl": "https://api.github.com/repos/z-galaxy/zbus/security-advisories/GHSA-pw6x-mf6v-82h4"
         }
       ],
@@ -28,6 +33,12 @@
           "events": [
             {
               "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "5.19.1"
+            },
+            {
+              "introduced": "6.0.0-0"
             },
             {
               "fixed": "6.9.0"
@@ -66,7 +77,7 @@
       "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0724",
       "publishedDate": "2026-12-26",
       "publishedAt": "2026-12-26T12:00:00Z",
-      "modifiedAt": "2026-12-27T12:45:06.635373961Z",
+      "modifiedAt": "2026-12-28T10:45:02.982509409Z",
       "withdrawnAt": null
     },
     {
@@ -81,7 +92,7 @@
       "url": "https://api.github.com/repos/z-galaxy/zbus/security-advisories/GHSA-pw6x-mf6v-82h4",
       "publishedDate": "2026-12-26",
       "publishedAt": "2026-12-26T03:51:58Z",
-      "modifiedAt": "2026-12-26T14:40:55Z",
+      "modifiedAt": "2026-12-28T01:16:14Z",
       "withdrawnAt": null
     }
   ],
@@ -91,6 +102,6 @@
     "GitHubグローバルアドバイザリAPIは404だが、開発元リポジトリの公開APIは200でpublished、収録の識別子はRustSecの明示別名と一致する。グローバルAPIに存在しない理由は未確定。",
     "OSVのrawRangesは原データを保持し、表示対象版と修正版は開発元の構造化項目。修正版は現在の最新安全版を意味しない。",
     "CISA本体取得403のためKEVは未確認。実悪用の一次報告を確認しておらず、脆弱性の公表だけで被害を推定しない。",
-    "開発元本文は6.9.0で対処し、旧メジャー版に修正なしと記載。RustSecのrawRangesの0.0.0-0と開発元の<6.9.0表記を保持する。"
+    "2026-12-28の訂正で旧メジャー系の修正版5.19.1が追加された。RustSecのrawRanges（6.0.0-0開始）と開発元の構造化範囲表記（6.0.0開始）は区別して保持する。"
   ]
 }
