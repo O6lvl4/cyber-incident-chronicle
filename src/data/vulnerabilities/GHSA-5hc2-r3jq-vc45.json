@@ -1,0 +1,90 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-5hc2-r3jq-vc45",
+  "aliases": [
+    "CVE-2026-66752",
+    "RUSTSEC-2026-0730"
+  ],
+  "title": "tiny_http：HTTP転送形式の検証不足",
+  "summary": "HTTP転送形式の処理不備によりリクエストスマグリングのおそれ。0.12.2で修正。",
+  "publishedAt": "2026-07-26T12:00:00Z",
+  "modifiedAt": "2026-12-29T11:45:02.473654967Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-29T21:31:45Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0730",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "tiny_http",
+      "ranges": [
+        {
+          "affected": "< 0.12.2",
+          "fixed": "0.12.2",
+          "sourceUrl": "https://github.com/tiny-http/tiny-http/issues/287"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.12.2"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/tiny_http"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0730.html",
+    "cvss": [
+      {
+        "version": "4.0",
+        "score": 6.3,
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:L/SA:L",
+        "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0730.html"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "sourceUrl": null,
+    "checkedAt": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0730",
+      "title": "RUSTSEC-2026-0730 OSV record",
+      "publishedDate": "2026-07-26",
+      "publishedAt": "2026-07-26T12:00:00Z",
+      "modifiedAt": "2026-12-29T11:45:02.473654967Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0730.html",
+      "title": "RUSTSEC-2026-0730 RustSec公式情報",
+      "publishedDate": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元告知・修正確認",
+      "url": "https://github.com/tiny-http/tiny-http/issues/287",
+      "publishedDate": "2026-07-29"
+    }
+  ],
+  "caveats": [
+    "RUSTSEC-2026-0730: RustSec報告日/OSV公表タイムスタンプ 2026-07-26T12:00:00Z、RustSec発行日 December 29, 2026 を区別。",
+    "RustSec公式本文およびOSVエクスポートの同一ID・別名・修正版・評価を照合。実悪用は未確認。",
+    "開発元リポジトリの12月28日メンバー回答で0.12.2修正、0.12.1を含む以前の版が影響を受けることを確認。"
+  ]
+}

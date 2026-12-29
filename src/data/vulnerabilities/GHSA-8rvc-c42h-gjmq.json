@@ -1,0 +1,137 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-8rvc-c42h-gjmq",
+  "aliases": [
+    "RUSTSEC-2026-0738",
+    "RUSTSEC-2026-0739"
+  ],
+  "title": "cggmp24 / cggmp21：Ring-Pedersenパラメータの証明検証不足",
+  "summary": "Ring-Pedersenパラメータのゼロ知識証明検証の不備。cggmp24は0.7.0、cggmp21は0.6.4で修正。同じGHSAに対応する両パッケージを集約。",
+  "publishedAt": "2026-12-03T12:00:00Z",
+  "modifiedAt": "2026-12-29T17:12:51.135827848Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-29T21:31:45Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0738",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "cggmp24",
+      "ranges": [
+        {
+          "affected": "<= 0.7.0-alpha.4",
+          "fixed": "0.7.0",
+          "sourceUrl": "https://github.com/LFDT-Lockness/cggmp21/security/advisories/GHSA-8rvc-c42h-gjmq"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.7.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/cggmp24"
+    },
+    {
+      "ecosystem": "rust",
+      "packageName": "cggmp21",
+      "ranges": [
+        {
+          "affected": "<= 0.6.3",
+          "fixed": "0.6.4",
+          "sourceUrl": "https://github.com/LFDT-Lockness/cggmp21/security/advisories/GHSA-8rvc-c42h-gjmq"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.6.4"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/cggmp21"
+    }
+  ],
+  "severity": {
+    "label": "critical",
+    "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0738.html",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 9.6,
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+        "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0738.html"
+      },
+      {
+        "version": "3.1",
+        "score": 9.6,
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+        "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0739.html"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "sourceUrl": null,
+    "checkedAt": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0738",
+      "title": "RUSTSEC-2026-0738 OSV record",
+      "publishedDate": "2026-12-03",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "modifiedAt": "2026-12-29T17:12:51.135827848Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0738.html",
+      "title": "RUSTSEC-2026-0738 RustSec公式情報",
+      "publishedDate": null
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0739",
+      "title": "RUSTSEC-2026-0739 OSV record",
+      "publishedDate": "2026-12-03",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "modifiedAt": "2026-12-29T17:12:51.135827848Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0739.html",
+      "title": "RUSTSEC-2026-0739 RustSec公式情報",
+      "publishedDate": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元告知・修正確認",
+      "url": "https://github.com/LFDT-Lockness/cggmp21/security/advisories/GHSA-8rvc-c42h-gjmq",
+      "publishedDate": "2026-12-03"
+    }
+  ],
+  "caveats": [
+    "RUSTSEC-2026-0738: RustSec報告日/OSV公表タイムスタンプ 2026-12-03T12:00:00Z、RustSec発行日 December 29, 2026 を区別。",
+    "RUSTSEC-2026-0739: RustSec報告日/OSV公表タイムスタンプ 2026-12-03T12:00:00Z、RustSec発行日 December 29, 2026 を区別。",
+    "RustSec公式本文およびOSVエクスポートの同一ID・別名・修正版・評価を照合。実悪用は未確認。",
+    "開発元の影響上限は0.7.0-alpha.4。OSVの固定イベントとは区別。",
+    "開発元の影響上限は0.6.3。OSVの固定イベントとは区別。"
+  ]
+}

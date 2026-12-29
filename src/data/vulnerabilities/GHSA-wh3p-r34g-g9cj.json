@@ -1,0 +1,88 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-wh3p-r34g-g9cj",
+  "aliases": [
+    "RUSTSEC-2026-0728"
+  ],
+  "title": "zlink：Varlinkサービスの停止・応答遅延",
+  "summary": "特定のVarlinkクライアント操作でサービス停止や他クライアントへの応答遅延が生じうる。0.11.1で修正。個別の機能の影響版はRustSec本文を参照。",
+  "publishedAt": "2026-12-27T12:00:00Z",
+  "modifiedAt": "2026-12-29T10:15:02.418191867Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-29T21:31:45Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0728",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "zlink",
+      "ranges": [
+        {
+          "affected": "< 0.11.1",
+          "fixed": "0.11.1",
+          "sourceUrl": "https://github.com/z-galaxy/zlink/security/advisories/GHSA-wh3p-r34g-g9cj"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.11.1"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/zlink"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0728.html",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.5,
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0728.html"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "sourceUrl": null,
+    "checkedAt": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0728",
+      "title": "RUSTSEC-2026-0728 OSV record",
+      "publishedDate": "2026-12-27",
+      "publishedAt": "2026-12-27T12:00:00Z",
+      "modifiedAt": "2026-12-29T10:15:02.418191867Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0728.html",
+      "title": "RUSTSEC-2026-0728 RustSec公式情報",
+      "publishedDate": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元告知・修正確認",
+      "url": "https://github.com/z-galaxy/zlink/security/advisories/GHSA-wh3p-r34g-g9cj",
+      "publishedDate": "2026-12-27"
+    }
+  ],
+  "caveats": [
+    "RUSTSEC-2026-0728: RustSec報告日/OSV公表タイムスタンプ 2026-12-27T12:00:00Z、RustSec発行日 December 28, 2026 を区別。",
+    "RustSec公式本文およびOSVエクスポートの同一ID・別名・修正版・評価を照合。実悪用は未確認。"
+  ]
+}
