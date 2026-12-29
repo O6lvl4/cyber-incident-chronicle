@@ -1,0 +1,107 @@
+{
+  "id": "treasurefactory-ec-2026",
+  "company": "株式会社トレジャー・ファクトリー",
+  "geography": "日本",
+  "title": "通販2サイトの決済画面改ざんと情報漏えいのおそれ",
+  "announcementDate": "2026-12-29",
+  "updatedDate": "2026-12-29",
+  "statusAsOfDate": "2026-12-29",
+  "lastVerifiedDate": "2026-12-30",
+  "occurredDate": "2026-12-07",
+  "occurredDateLabel": "2026-12-07",
+  "detectedDate": "2026-12-25",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "Webサーバー機能の脆弱性悪用と決済画面の改ざん",
+    "status": "confirmed"
+  },
+  "summary": "12月25日の点検で異常を発見。7日に侵入、顧客1名の情報の読取りを確認。7〜16日に計3回決済画面が改ざんされたが、入力情報の外部送信は判別できていない。28日からカード決済停止。",
+  "affectedData": [
+    "氏名・住所・メール・電話番号、カード決済入力時のカード情報など。"
+  ],
+  "counts": [
+    {
+      "value": 1261,
+      "unit": "件",
+      "status": "possible",
+      "label": "カード決済の対象件数",
+      "approximate": false
+    },
+    {
+      "value": 690,
+      "unit": "件",
+      "status": "possible",
+      "label": "その他決済の対象件数",
+      "approximate": false
+    },
+    {
+      "value": 1,
+      "unit": "人",
+      "status": "confirmed",
+      "label": "データベースから読み取られた顧客",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "1,261・690は決済件数で、外部流出確定でも人数でもない。顧客1名は別掲。10月の案件管理システムとは対象・原因が異なると公表。TREFAC FASHIONはPC版のみ対象。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "title": "株式会社トレジャー・ファクトリー：公式発表",
+      "publishedDate": "2026-12-29"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-07",
+      "label": "侵入と改ざん開始",
+      "summary": "不正侵入と顧客情報読取り、決済画面改ざん。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "点検で検知",
+      "summary": "不審ファイルを発見。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "カード決済停止",
+      "summary": "通販サイトの営業は継続。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "第一報",
+      "summary": "決済対象件数と確認された読取り1名を公表。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "kind": "disclosure"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-07",
+      "note": "公表資料に明記。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "reviewedDate": "2026-12-30",
+      "startDate": "2026-12-07"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "note": "最初の被害確認日は明示されていない。",
+      "sourceUrl": "https://www.release.tdnet.info/inbs/140120261229504936.pdf",
+      "reviewedDate": "2026-12-30"
+    }
+  }
+}

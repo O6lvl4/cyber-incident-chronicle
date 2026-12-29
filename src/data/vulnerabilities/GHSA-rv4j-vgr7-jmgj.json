@@ -1,0 +1,89 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-rv4j-vgr7-jmgj",
+  "aliases": [
+    "RUSTSEC-2026-0734"
+  ],
+  "title": "rar：アーカイブ展開時のパストラバーサル",
+  "summary": "アーカイブ展開時に意図しないパスへ書き込む可能性。0.6.0で修正。",
+  "publishedAt": "2026-12-28T12:00:00Z",
+  "modifiedAt": "2026-12-29T17:00:03.043036901Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-29T21:31:45Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0734",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "rar",
+      "ranges": [
+        {
+          "affected": "<= 0.4.0",
+          "fixed": "0.6.0",
+          "sourceUrl": "https://github.com/Roba1993/RAR/security/advisories/GHSA-rv4j-vgr7-jmgj"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.6.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/rar"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0734.html",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.5,
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+        "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0734.html"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "sourceUrl": null,
+    "checkedAt": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0734",
+      "title": "RUSTSEC-2026-0734 OSV record",
+      "publishedDate": "2026-12-28",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "modifiedAt": "2026-12-29T17:00:03.043036901Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0734.html",
+      "title": "RUSTSEC-2026-0734 RustSec公式情報",
+      "publishedDate": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元告知・修正確認",
+      "url": "https://github.com/Roba1993/RAR/security/advisories/GHSA-rv4j-vgr7-jmgj",
+      "publishedDate": "2026-12-28"
+    }
+  ],
+  "caveats": [
+    "RUSTSEC-2026-0734: RustSec報告日/OSV公表タイムスタンプ 2026-12-28T12:00:00Z、RustSec発行日 December 29, 2026 を区別。",
+    "RustSec公式本文およびOSVエクスポートの同一ID・別名・修正版・評価を照合。実悪用は未確認。",
+    "開発元は0.4.0以前、OSVの保存範囲は0.6.0未満。修正版は一致。"
+  ]
+}

@@ -98,8 +98,8 @@ import record94 from './attack-classifications/estore-2026-08-01.json' with { ty
 import record95 from './attack-classifications/etc-meisai-2023.json' with { type: 'json' };
 import record96 from './attack-classifications/evergreen-marketing-mail-2026.json' with { type: 'json' };
 import record97 from './attack-classifications/f-code-hachidori-2026.json' with { type: 'json' };
-import record98 from './attack-classifications/familymart-network-print-2026.json' with { type: 'json' };
-import record99 from './attack-classifications/fancl-attenir-ec-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/faber-company-helpcenter-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/familymart-network-print-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_1 = {
   "2rinkan-2026": record0,
@@ -200,6 +200,6 @@ export const ATTACKS_PART_1 = {
   "etc-meisai-2023": record95,
   "evergreen-marketing-mail-2026": record96,
   "f-code-hachidori-2026": record97,
-  "familymart-network-print-2026": record98,
-  "fancl-attenir-ec-2026": record99,
+  "faber-company-helpcenter-2026": record98,
+  "familymart-network-print-2026": record99,
 } as Record<string, AttackClassification>;

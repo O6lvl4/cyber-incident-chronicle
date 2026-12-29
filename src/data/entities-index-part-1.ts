@@ -99,7 +99,7 @@ import record95 from './entities/eplus.json' with { type: 'json' };
 import record96 from './entities/estore.json' with { type: 'json' };
 import record97 from './entities/evergreen-marketing.json' with { type: 'json' };
 import record98 from './entities/f-code-hachidori.json' with { type: 'json' };
-import record99 from './entities/familymart.json' with { type: 'json' };
+import record99 from './entities/faber-company.json' with { type: 'json' };
 
 export const ENTITIES_PART_1 = {
   "2rinkan-yellowhat": record0,
@@ -201,5 +201,5 @@ export const ENTITIES_PART_1 = {
   "estore": record96,
   "evergreen-marketing": record97,
   "f-code-hachidori": record98,
-  "familymart": record99,
+  "faber-company": record99,
 } as Record<string, EntityClassification>;

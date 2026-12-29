@@ -1,0 +1,113 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-h42g-x9f9-rgvr",
+  "aliases": [
+    "CVE-2026-161211"
+  ],
+  "title": "Nu Validator：Webチェッカーのコード実行脆弱性",
+  "summary": "Webサービスとして動作するチェッカーに影響。使用するSaxonの版によりコード実行・ファイル読取りの成立条件が異なる。CLI単体の通常利用とは区別。26.12.22で修正。",
+  "publishedAt": "2026-12-28T20:30:37Z",
+  "dateSourceUrl": "https://raw.githubusercontent.com/github/advisory-database/7332b435fa3af14cc7037eddd52d5da603a3e9a6/advisories/github-reviewed/2026/12/GHSA-h42g-x9f9-rgvr/GHSA-h42g-x9f9-rgvr.json",
+  "modifiedAt": "2026-12-28T21:24:21Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-29T21:29:27Z",
+  "affected": [
+    {
+      "ecosystem": "maven",
+      "packageName": "nu.validator:validator",
+      "ranges": [
+        {
+          "affected": "< 26.12.22",
+          "fixed": "26.12.22",
+          "sourceUrl": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+        }
+      ]
+    },
+    {
+      "ecosystem": "npm",
+      "packageName": "vnu-jar",
+      "ranges": [
+        {
+          "affected": "< 26.12.22",
+          "fixed": "26.12.22",
+          "sourceUrl": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr"
+        }
+      ]
+    }
+  ],
+  "severity": {
+    "label": "critical",
+    "sourceUrl": "https://cveawg.mitre.org/api/cve/CVE-2026-161211",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 9.8,
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "sourceUrl": "https://cveawg.mitre.org/api/cve/CVE-2026-161211"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "reported",
+    "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+  },
+  "kev": {
+    "status": "listed",
+    "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checkedAt": "2026-12-29T21:29:27Z"
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "title": "GitHub Advisory Database (pinned OSV JSON)",
+      "url": "https://raw.githubusercontent.com/github/advisory-database/7332b435fa3af14cc7037eddd52d5da603a3e9a6/advisories/github-reviewed/2026/12/GHSA-h42g-x9f9-rgvr/GHSA-h42g-x9f9-rgvr.json",
+      "publishedDate": "2026-12-28",
+      "publishedAt": "2026-12-28T20:30:37Z",
+      "modifiedAt": "2026-12-28T21:24:21Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "Validator has remote code execution in the checker service through request-supplied schemas",
+      "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+      "publishedDate": "2026-12-28"
+    },
+    {
+      "type": "maintainer",
+      "url": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+      "title": "開発元告知",
+      "publishedDate": "2026-12-22"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-161211",
+      "title": "CNA CVE-2026-161211",
+      "publishedDate": "2026-12-28",
+      "publishedAt": "2026-12-28T21:11:30.633Z",
+      "modifiedAt": "2026-12-29T20:58:23.857Z"
+    },
+    {
+      "type": "kev",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "title": "CISA KEV（公式ミラーで確認）",
+      "publishedDate": "2026-12-29"
+    },
+    {
+      "type": "kev",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/53cccf0b2e10fd50e8fb9b2551f4d5f889368dab/known_exploited_vulnerabilities.json",
+      "title": "CISA KEV 公式GitHubミラー固定版",
+      "publishedDate": "2026-12-29"
+    },
+    {
+      "type": "release",
+      "title": "Maven Central 26.12.22 POM",
+      "url": "https://repo.maven.apache.org/maven2/nu/validator/validator/26.12.22/validator-26.12.22.pom",
+      "publishedDate": null
+    }
+  ],
+  "caveats": [
+    "開発元とCNAのMaven/npm範囲は26.12.22未満。固定GHSAのMaven記録は26.12.12以下かつ修正版なしと異なるため、開発元範囲を優先しDB原文も保持する。",
+    "開発元公表12月22日、Reviewed公表12月28日、KEV追加12月29日を区別。CISA本体JSON403、固定公式ミラーの掲載で確認。",
+    "開発元初報のMaven Central未公開の記述に対し、12月30日確認時点では26.12.22 POMの実物とJARのHEAD HTTP200を確認。JAR本体の動作検証は未実施。"
+  ]
+}

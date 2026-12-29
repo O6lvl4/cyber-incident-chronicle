@@ -1,0 +1,89 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-4rfx-jcfc-7v4p",
+  "aliases": [
+    "RUSTSEC-2026-0735"
+  ],
+  "title": "cggmp24：事前署名処理の証明検証不足",
+  "summary": "事前署名生成でゼロ知識証明の検証が不十分となり、鍵の安全性に影響する可能性。0.7.0で修正。",
+  "publishedAt": "2026-12-03T12:00:00Z",
+  "modifiedAt": "2026-12-29T17:00:03.044463199Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-29T21:31:45Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0735",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "cggmp24",
+      "ranges": [
+        {
+          "affected": "<= 0.7.0-alpha.4",
+          "fixed": "0.7.0",
+          "sourceUrl": "https://github.com/LFDT-Lockness/cggmp21/security/advisories/GHSA-4rfx-jcfc-7v4p"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.7.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/cggmp24"
+    }
+  ],
+  "severity": {
+    "label": "critical",
+    "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0735.html",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 9.6,
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+        "sourceUrl": "https://rustsec.org/advisories/RUSTSEC-2026-0735.html"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "sourceUrl": null,
+    "checkedAt": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0735",
+      "title": "RUSTSEC-2026-0735 OSV record",
+      "publishedDate": "2026-12-03",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "modifiedAt": "2026-12-29T17:00:03.044463199Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0735.html",
+      "title": "RUSTSEC-2026-0735 RustSec公式情報",
+      "publishedDate": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元告知・修正確認",
+      "url": "https://github.com/LFDT-Lockness/cggmp21/security/advisories/GHSA-4rfx-jcfc-7v4p",
+      "publishedDate": "2026-12-03"
+    }
+  ],
+  "caveats": [
+    "RUSTSEC-2026-0735: RustSec報告日/OSV公表タイムスタンプ 2026-12-03T12:00:00Z、RustSec発行日 December 29, 2026 を区別。",
+    "RustSec公式本文およびOSVエクスポートの同一ID・別名・修正版・評価を照合。実悪用は未確認。",
+    "開発元の影響上限は0.7.0-alpha.4。OSVの固定イベントとは区別。"
+  ]
+}
