@@ -1,0 +1,101 @@
+{
+  "id": "idemitsu-inquiry-system-2026",
+  "company": "出光興産株式会社",
+  "geography": "日本",
+  "title": "問い合わせ管理システムへの不正アクセス",
+  "announcementDate": "2026-12-30",
+  "updatedDate": "2026-12-30",
+  "statusAsOfDate": "2026-12-30",
+  "lastVerifiedDate": "2026-12-31",
+  "occurredDate": "2026-12-19",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "侵入手法の詳細未公表",
+    "status": "unknown"
+  },
+  "summary": "12月19日に不正アクセスがあり問い合わせデータが削除されたことを21日に確認。22日に停止し復旧を試みたが一部データ滅失。個人情報最大4,190件に漏えいの可能性。",
+  "affectedData": [
+    "氏名、属性、連絡先、会社・役職、経歴、アプリID、問い合わせ履歴等"
+  ],
+  "counts": [
+    {
+      "value": 4190,
+      "unit": "件",
+      "status": "possible",
+      "label": "漏えい可能性の最大件数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "データ滅失は確認済みだがオンライン外部流出の有無は調査中。カード情報漏えいなし。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "publishedDate": "2026-12-30",
+      "title": "公式発表"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "label": "不正アクセス",
+      "summary": "後日調査で確認。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-20",
+      "label": "異常把握",
+      "summary": "一部データにアクセス不可。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "被害確認",
+      "summary": "データ削除が判明。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "停止・復旧作業",
+      "summary": "一部復旧不可と判明。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "公表",
+      "summary": "12月19日に不正アクセスがあり問い合わせデータが削除されたことを21日に確認。22日に停止し復旧を試みたが一部データ滅失。個人情報最大4,190件に漏えいの可能性。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "kind": "disclosure"
+    }
+  ],
+  "occurredDateLabel": "2026-12-19",
+  "detectedDate": "2026-12-20",
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-19",
+      "startDate": "2026-12-19",
+      "note": "公式資料に明記された発生日。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "reviewedDate": "2026-12-31"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-21",
+      "startDate": "2026-12-21",
+      "note": "公式資料に明記された被害確認日。",
+      "sourceUrl": "https://www.idemitsu.com/jp/information/2026/261230.pdf",
+      "reviewedDate": "2026-12-31"
+    }
+  }
+}

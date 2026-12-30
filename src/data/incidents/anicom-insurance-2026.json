@@ -1,0 +1,102 @@
+{
+  "id": "anicom-insurance-2026",
+  "company": "アニコム損害保険株式会社",
+  "geography": "日本",
+  "title": "マイページ・契約有効性確認システムへの不正アクセス",
+  "announcementDate": "2026-12-29",
+  "updatedDate": "2026-12-29",
+  "statusAsOfDate": "2026-12-29",
+  "lastVerifiedDate": "2026-12-31",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "侵入手法の詳細未公表",
+    "status": "unknown"
+  },
+  "summary": "12月5日以降に不正ログイン。25日にマイページ、28日に医療機関向けシステムの不正アクセスを確認。一部顧客情報流出と医療機関アカウント不正使用を確認。",
+  "affectedData": [
+    "マイページ：契約・連絡先情報、口座番号下3桁・カード番号下4桁等。医療機関向け：レセプト情報等。"
+  ],
+  "counts": [
+    {
+      "value": 45,
+      "unit": "アカウント",
+      "status": "confirmed",
+      "label": "マイページ不正ログイン確認",
+      "approximate": false
+    },
+    {
+      "value": 9,
+      "unit": "アカウント",
+      "status": "possible",
+      "label": "マイページ不正ログイン可能性",
+      "approximate": false
+    },
+    {
+      "value": 54,
+      "unit": "アカウント",
+      "status": "possible",
+      "label": "マイページ確認と可能性の合計",
+      "approximate": false
+    },
+    {
+      "value": 510,
+      "unit": "人",
+      "status": "possible",
+      "label": "医療機関向けシステムの対象顧客",
+      "approximate": false
+    },
+    {
+      "value": 16,
+      "unit": "施設",
+      "status": "possible",
+      "label": "関係したと考えられる医療機関",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "顧客ごとの項目範囲は調査中。12/30〜1/4の一部Webサービス停止は対策予定として公表。12/27障害とは区別。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/",
+      "publishedDate": "2026-12-29",
+      "title": "公式発表"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "label": "不正ログイン開始",
+      "summary": "12月5日以降の不正ログインを確認。終了日不明。",
+      "sourceUrl": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "マイページ検知",
+      "summary": "調査開始。",
+      "sourceUrl": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "医療機関向けシステム",
+      "summary": "不正アクセスを確認。",
+      "sourceUrl": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "公表",
+      "summary": "12月5日以降に不正ログイン。25日にマイページ、28日に医療機関向けシステムの不正アクセスを確認。一部顧客情報流出と医療機関アカウント不正使用を確認。",
+      "sourceUrl": "https://www.anicom-sompo.co.jp/news-release/2026/20261228/",
+      "kind": "disclosure"
+    }
+  ],
+  "detectedDate": "2026-12-25"
+}

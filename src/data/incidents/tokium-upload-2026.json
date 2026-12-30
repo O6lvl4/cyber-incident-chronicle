@@ -1,0 +1,117 @@
+{
+  "id": "tokium-upload-2026",
+  "company": "株式会社TOKIUM",
+  "geography": "日本",
+  "title": "請求書アップロードサイトの情報流出",
+  "announcementDate": "2026-12-30",
+  "updatedDate": "2026-12-30",
+  "statusAsOfDate": "2026-12-30",
+  "lastVerifiedDate": "2026-12-31",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "アクセス制御の不備",
+    "status": "confirmed"
+  },
+  "summary": "12月20日に取引先等の一覧情報が取得され、同日中に修正・再開。後日の調査で9月16日にも同じ不備による取得が判明。",
+  "affectedData": [
+    "受領企業・送付企業の名称（個人事業主の氏名を含む場合あり）、TOKIUM発行の送付用アドレス等の一覧情報"
+  ],
+  "counts": [
+    {
+      "value": 5703,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "12月20日受領企業一覧の登録行",
+      "approximate": false
+    },
+    {
+      "value": 11,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "12月20日送付企業情報が流出した受領企業",
+      "approximate": false
+    },
+    {
+      "value": 19930,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "12月20日送付企業一覧の行",
+      "approximate": false
+    },
+    {
+      "value": 5311,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "9月16日受領企業一覧の登録行",
+      "approximate": false
+    },
+    {
+      "value": 420,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "9月16日送付企業情報が流出した受領企業（推定）",
+      "approximate": true
+    },
+    {
+      "value": 470000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "9月16日送付企業一覧の推定行数",
+      "approximate": true
+    },
+    {
+      "value": 310000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "9月16日送付企業一覧の内数：名称なし（推定）",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "登録行数には重複あり。12月の11社は9月の約420社の内数。両日の行数を合算しない。請求書本体、送付企業自身の連絡先、ログイン情報は対象外。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.tokium.jp/news/91-ei6pzav/",
+      "publishedDate": "2026-12-30",
+      "title": "公式発表"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-09-16",
+      "label": "過去の取得",
+      "summary": "12月の事案調査から判明。",
+      "sourceUrl": "https://corp.tokium.jp/news/91-ei6pzav/",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-20",
+      "label": "検知・修正・復旧",
+      "summary": "一時停止後当日復旧。",
+      "sourceUrl": "https://corp.tokium.jp/news/91-ei6pzav/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "過去分の範囲確認",
+      "summary": "過去の取得も不正アクセスと判断。",
+      "sourceUrl": "https://corp.tokium.jp/news/91-ei6pzav/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "公表",
+      "summary": "12月20日に取引先等の一覧情報が取得され、同日中に修正・再開。後日の調査で9月16日にも同じ不備による取得が判明。",
+      "sourceUrl": "https://corp.tokium.jp/news/91-ei6pzav/",
+      "kind": "disclosure"
+    }
+  ],
+  "detectedDate": "2026-12-20"
+}

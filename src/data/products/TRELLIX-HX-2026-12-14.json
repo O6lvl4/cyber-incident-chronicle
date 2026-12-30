@@ -1,0 +1,148 @@
+{
+  "kind": "product",
+  "id": "TRELLIX-HX-2026-12-14",
+  "aliases": [
+    "CVE-2026-13403",
+    "CVE-2026-107105",
+    "CVE-2026-107101"
+  ],
+  "vendor": "Trellix",
+  "product": "Trellix HX / HX-DMZ",
+  "productKey": "trellix-hx",
+  "title": "Trellix HXアプライアンスの複数の脆弱性",
+  "summary": "開発元は少数顧客の報告を受け12月5日に悪用を確認し、修正・検知対策を配布。12月30日に関連3 CVEがCISA KEV掲載。",
+  "publishedDate": "2026-12-14",
+  "publishedAt": null,
+  "dateSourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a",
+  "dateNote": "3 CVEを列挙した公開告知の日付。12月7日修正・8日SNS通知と区別。",
+  "listedDate": "2026-12-14",
+  "listedNote": "3 CVEを列挙した開発元公表、Critical評価および悪用報告が契機。",
+  "modifiedAt": "2026-12-17T00:35:00Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-30T21:53:56Z",
+  "affected": [
+    {
+      "name": "HX Primary 10.0.5",
+      "affected": "未対策10.0.5",
+      "fixed": "Security Content 999.108/999.208以上、またはHF22・24・25",
+      "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a"
+    },
+    {
+      "name": "HX Primary 10.0.4/10.0.2/10.0.1/5.3.3",
+      "affected": "未対策の記載版",
+      "fixed": "Security Content 999.108/999.208以上",
+      "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a"
+    },
+    {
+      "name": "HX Primary 5.3.2/5.3.1/5.3.0",
+      "affected": "未対策の記載版",
+      "fixed": "Security Content 999.109/999.209以上",
+      "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a"
+    },
+    {
+      "name": "HX-DMZ 10.0.5/10.0.4",
+      "affected": "未対策の記載版",
+      "fixed": "Security Content 999.110/999.210以上、HX-DMZ HF1必須",
+      "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a"
+    }
+  ],
+  "severity": {
+    "label": "critical",
+    "sourceUrl": "https://cveawg.mitre.org/api/cve/CVE-2026-13403",
+    "cvss": [
+      {
+        "version": "4.0",
+        "score": 10,
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+        "sourceUrl": "https://cveawg.mitre.org/api/cve/CVE-2026-13403"
+      },
+      {
+        "version": "4.0",
+        "score": 9.2,
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+        "sourceUrl": "https://cveawg.mitre.org/api/cve/CVE-2026-107105"
+      },
+      {
+        "version": "4.0",
+        "score": 9.2,
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+        "sourceUrl": "https://cveawg.mitre.org/api/cve/CVE-2026-107101"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "reported",
+    "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a"
+  },
+  "kev": {
+    "status": "listed",
+    "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checkedAt": "2026-12-30T21:53:56Z",
+    "addedDate": "2026-12-30"
+  },
+  "poc": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "alerts": [],
+  "alertChecks": [],
+  "inclusion": [
+    "critical",
+    "exploited",
+    "kev"
+  ],
+  "mitigations": [
+    {
+      "text": "機種・版に対応する修正を適用し、ネットワーク公開を制限、開発元の侵害確認ガイダンスに従う。",
+      "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a"
+    }
+  ],
+  "sources": [
+    {
+      "type": "maintainer",
+      "title": "Trellix HX公式セキュリティ告知（12月16日更新）",
+      "url": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/?nocache=1219a",
+      "publishedDate": "2026-12-14"
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "CVE-2026-13403 CNA公表",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-13403",
+      "publishedDate": "2026-12-14",
+      "publishedAt": "2026-12-14T19:30:02.692Z",
+      "modifiedAt": "2026-12-30T20:58:24.503Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "CVE-2026-107105 CNA公表",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107105",
+      "publishedDate": "2026-12-14",
+      "publishedAt": "2026-12-14T19:31:07.098Z",
+      "modifiedAt": "2026-12-30T20:58:23.836Z"
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "CVE-2026-107101 CNA公表",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-107101",
+      "publishedDate": "2026-12-14",
+      "publishedAt": "2026-12-14T19:34:50.574Z",
+      "modifiedAt": "2026-12-30T20:58:24.831Z"
+    },
+    {
+      "type": "kev",
+      "title": "CISA KEV（公式GitHubミラー照合）",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-30"
+    },
+    {
+      "type": "kev",
+      "title": "CISA公式固定コミット",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/ec783829953e42a6a2f710ead72f66badf925094/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-30"
+    }
+  ],
+  "caveats": [
+    "CNAの影響は10.0.5以前。個別固定版ではなく開発元の版別コンテンツ・ホットフィックス表を表示。",
+    "開発元は攻撃確認を報告。CISA公式ミラーで全3 CVEの12月30日掲載を確認。本体403。特定企業の被害は示さない。"
+  ]
+}

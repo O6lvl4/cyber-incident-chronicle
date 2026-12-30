@@ -20,7 +20,7 @@
   "product": "VMware ESX / vCenter / Workstation / Fusion / Remote Console等",
   "productKey": "vmware",
   "title": "VMware製品のセキュリティ更新（VMSA-2026-0012）",
-  "summary": "Broadcomは複数製品にまたがる13件の修正を公開。Criticalは3件で、最大CVSS 3.1は9.3。12月18日の告知改訂でvCenter 9.0.2.0400が追記された。",
+  "summary": "Broadcomは複数製品にまたがる13件の修正を公開。Criticalは3件で、最大CVSS 3.1は9.3。12月18日の告知改訂でvCenter 9.0.2.0400が追記された。 12月30日にvCenterのCVE-2026-149566がCISA KEVへ掲載。",
   "publishedDate": "2026-12-17",
   "publishedAt": null,
   "dateSourceUrl": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
@@ -29,7 +29,7 @@
   "listedNote": "開発元のCritical評価により収録。",
   "modifiedAt": null,
   "withdrawnAt": null,
-  "lastVerifiedAt": "2026-12-19T21:44:30Z",
+  "lastVerifiedAt": "2026-12-30T21:53:56Z",
   "affected": [
     {
       "name": "ESX 9.1",
@@ -133,10 +133,10 @@
     "sourceUrl": null
   },
   "kev": {
-    "status": "unknown",
-    "sourceUrl": null,
-    "checkedAt": null,
-    "addedDate": null
+    "status": "listed",
+    "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checkedAt": "2026-12-30T21:53:56Z",
+    "addedDate": "2026-12-30"
   },
   "poc": {
     "status": "unknown",
@@ -145,7 +145,8 @@
   "alerts": [],
   "alertChecks": [],
   "inclusion": [
-    "critical"
+    "critical",
+    "kev"
   ],
   "mitigations": [
     {
@@ -183,10 +184,30 @@
       "publishedDate": "2026-12-17",
       "publishedAt": "2026-12-17T16:54:47.899Z",
       "modifiedAt": "2026-12-18T04:55:39.210Z"
+    },
+    {
+      "type": "kev",
+      "title": "CISA KEV（公式GitHubミラー照合）",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-30"
+    },
+    {
+      "type": "kev",
+      "title": "CISA公式固定コミット",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/ec783829953e42a6a2f710ead72f66badf925094/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-30"
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "CVE-2026-149566 CNA公表",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-149566",
+      "publishedDate": "2026-12-17",
+      "publishedAt": "2026-12-17T16:55:06.198Z",
+      "modifiedAt": "2026-12-30T20:58:24.142Z"
     }
   ],
   "caveats": [
     "9.3はCritical 3件の評価。vCenter 9.0の改訂範囲はCVE-2026-149565、149566、149567。製品別の対応CVEは開発元対応表を参照。",
-    "CISAの12月18日版KEVに対象IDは見当たらず、実悪用は確認できていない。"
+    "12月18日版KEVに見当たらなかったが、12月30日版でCVE-2026-149566のみ掲載を確認。13件全体への実悪用認定ではない。CISA本体403、公式固定ミラーを確認。"
   ]
 }
