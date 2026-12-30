@@ -3,11 +3,11 @@
   "company": "株式会社TalentX",
   "geography": "日本",
   "title": "MyTalent CRMへの不正アクセスで応募者等の情報流出",
-  "summary": "12月20日に不正アクセスを確認しサービスを停止。21日に再開、22日に応募者等の情報流出を確認したと公表。件数は調査中。 日立関連の個人情報4,711名分の漏えいを確認したと日立が公表。",
+  "summary": "12月20日に不正アクセスを確認しサービスを停止。21日に再開、22日に応募者等の情報流出を確認したと公表。件数は調査中。 日立関連の個人情報4,711名分の漏えいを確認したと日立が公表。 ソニーグループは対象最大88,202名（削除依頼済み61,180名を含む）を公表。個別の漏えい有無・情報項目は確認中。 三井住友海上の候補者情報漏えいを確認。最大21,159件（登録中12,434件・削除済み8,725件）を公表。",
   "announcementDate": "2026-12-21",
   "updatedDate": "2026-12-29",
   "statusAsOfDate": "2026-12-29",
-  "lastVerifiedDate": "2026-12-30",
+  "lastVerifiedDate": "2026-12-31",
   "occurredDate": null,
   "occurredDateLabel": "未確認",
   "impactTypes": [
@@ -30,6 +30,41 @@
       "status": "confirmed",
       "label": "日立関連の個人情報の漏えい対象者",
       "approximate": false
+    },
+    {
+      "value": 88202,
+      "unit": "名",
+      "status": "possible",
+      "label": "ソニーグループの最大対象者",
+      "approximate": false
+    },
+    {
+      "value": 61180,
+      "unit": "名",
+      "status": "possible",
+      "label": "ソニー対象者の内数：削除依頼済み",
+      "approximate": false
+    },
+    {
+      "value": 21159,
+      "unit": "件",
+      "status": "possible",
+      "label": "三井住友海上の最大漏えい件数",
+      "approximate": false
+    },
+    {
+      "value": 12434,
+      "unit": "件",
+      "status": "possible",
+      "label": "三井住友海上の内数：登録中",
+      "approximate": false
+    },
+    {
+      "value": 8725,
+      "unit": "件",
+      "status": "possible",
+      "label": "三井住友海上の内数：削除済",
+      "approximate": false
     }
   ],
   "sources": [
@@ -47,6 +82,16 @@
       "url": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/",
       "title": "日立：利用企業の影響範囲",
       "publishedDate": "2026-12-29"
+    },
+    {
+      "url": "https://www.sony.com/ja/SonyInfo/News/ServiceArea/261229/",
+      "publishedDate": "2026-12-29",
+      "title": "ソニーグループ：利用企業範囲"
+    },
+    {
+      "url": "https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf",
+      "publishedDate": "2026-12-29",
+      "title": "三井住友海上：利用企業範囲"
     }
   ],
   "timeline": [
@@ -77,10 +122,26 @@
       "summary": "日立関連の個人情報4,711名分の漏えいを確認したと日立が公表。",
       "sourceUrl": "https://www.hitachi.com/ja-jp/information/articles/2026/1229/",
       "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "ソニーグループ：利用企業範囲",
+      "summary": "ソニーグループは対象最大88,202名（削除依頼済み61,180名を含む）を公表。個別の漏えい有無・情報項目は確認中。",
+      "sourceUrl": "https://www.sony.com/ja/SonyInfo/News/ServiceArea/261229/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "三井住友海上：利用企業範囲",
+      "summary": "三井住友海上の候補者情報漏えいを確認。最大21,159件（登録中12,434件・削除済み8,725件）を公表。",
+      "sourceUrl": "https://www.ms-ins.com/news/fy2026/pdf/1229_1.pdf",
+      "kind": "update"
     }
   ],
   "caveats": [
     "公表時点で不正利用・二次被害は未確認。",
-    "日立の部分範囲であって提供元全体の総数ではない。"
+    "日立の部分範囲であって提供元全体の総数ではない。",
+    "ソニー分は提供元全体への加算不可。",
+    "三井住友海上の範囲は最大値。提供元全体や他社人数に加算しない。"
   ]
 }

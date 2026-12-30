@@ -1,0 +1,110 @@
+{
+  "id": "nix-japan-cloud-2026",
+  "company": "NiX JAPAN株式会社",
+  "geography": "日本",
+  "title": "自治体等向けクラウドの利用者情報流出",
+  "announcementDate": "2026-12-25",
+  "updatedDate": "2026-12-29",
+  "statusAsOfDate": "2026-12-29",
+  "lastVerifiedDate": "2026-12-31",
+  "occurredDate": "2026-12-22",
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "侵入手法の詳細未公表",
+    "status": "unknown"
+  },
+  "summary": "12月22日に侵入を検知しテスト環境を停止、24日に利用者ログイン情報1,973アカウントの漏えいを確認。27日までにパスワード変更等を実施し29日に対策状況を追加公表。",
+  "affectedData": [
+    "ユーザー名、氏名、メールアドレス、所属・役職、ハッシュ化パスワード等"
+  ],
+  "counts": [
+    {
+      "value": 1973,
+      "unit": "アカウント",
+      "status": "confirmed",
+      "label": "テスト用・重複含む利用者アカウント",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "一般住民の個人情報の持ち出し・悪用は未確認。アカウント数は実人数ではない。1月上旬の対策取りまとめは予定。"
+  ],
+  "sources": [
+    {
+      "url": "https://nix-japan.co.jp/news/20261225",
+      "publishedDate": "2026-12-25",
+      "title": "公式発表"
+    },
+    {
+      "url": "https://nix-japan.co.jp/news/20261227",
+      "publishedDate": "2026-12-27",
+      "title": "続報"
+    },
+    {
+      "url": "https://nix-japan.co.jp/news/20261229",
+      "publishedDate": "2026-12-29",
+      "title": "続報"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "label": "侵入検知・環境停止",
+      "summary": "テスト環境を停止。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261225",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "漏えい確認",
+      "summary": "自治体等へ報告開始。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261225",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "公表",
+      "summary": "12月22日に侵入を検知しテスト環境を停止、24日に利用者ログイン情報1,973アカウントの漏えいを確認。27日までにパスワード変更等を実施し29日に対策状況を追加公表。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261225",
+      "kind": "disclosure"
+    },
+    {
+      "date": "2026-12-27",
+      "label": "対応進捗",
+      "summary": "認証情報の無効化、利用者のパスワード変更等を実施。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261227",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "続報",
+      "summary": "件数変更なし。環境間の権限分離、通知等を進める。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261229",
+      "kind": "update"
+    }
+  ],
+  "occurredDateLabel": "2026-12-22",
+  "detectedDate": "2026-12-22",
+  "eventDates": {
+    "attack": {
+      "precision": "day",
+      "label": "2026-12-22",
+      "startDate": "2026-12-22",
+      "note": "公式資料に明記された発生日。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261225",
+      "reviewedDate": "2026-12-31"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-24",
+      "startDate": "2026-12-24",
+      "note": "公式資料に明記された被害確認日。",
+      "sourceUrl": "https://nix-japan.co.jp/news/20261225",
+      "reviewedDate": "2026-12-31"
+    }
+  }
+}

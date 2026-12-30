@@ -1,0 +1,172 @@
+{
+  "id": "mindfree-geppy-2026",
+  "company": "マインドフリー株式会社",
+  "geography": "日本",
+  "title": "GEPPY問い合わせ関連サービスの情報流出",
+  "announcementDate": "2026-12-18",
+  "updatedDate": "2026-12-25",
+  "statusAsOfDate": "2026-12-25",
+  "lastVerifiedDate": "2026-12-31",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "認証機能等の脆弱性悪用",
+    "status": "confirmed"
+  },
+  "summary": "12月13～14日の不正アクセスによるデータ取得を確認し12月24日に23社・166,831件・105,190名の対象範囲を公表。16日にも別の脆弱性による再度の不正アクセスを確認したが顧客入力内容は含まれず、フォーム作成機能を閉鎖。",
+  "affectedData": [
+    "フォームの個人情報、回答、応募情報、画像、ギフトコード等"
+  ],
+  "counts": [
+    {
+      "value": 23,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "導入企業",
+      "approximate": false
+    },
+    {
+      "value": 67,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "取得対象フォーム",
+      "approximate": false
+    },
+    {
+      "value": 166831,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "取得データ",
+      "approximate": false
+    },
+    {
+      "value": 105190,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "対象顧客（企業単位名寄せ）",
+      "approximate": false
+    },
+    {
+      "value": 36499,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "内数：基本個人情報を含むフォームの顧客",
+      "approximate": false
+    },
+    {
+      "value": 45199,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "内数：基本個人情報を含むフォームのデータ",
+      "approximate": false
+    },
+    {
+      "value": 244,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "添付画像の取得",
+      "approximate": false
+    },
+    {
+      "value": 53220,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "取得データ内ギフトコード等",
+      "approximate": false
+    },
+    {
+      "value": 7303,
+      "unit": "名",
+      "status": "confirmed",
+      "label": "宝酒造の利用企業部分範囲",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "複数導入企業に入力した同一人物は別計上、特定できないデータ20件もある。決済情報非保有。16日の事象は同じ第三者と公式が記載、入力内容取得なし。",
+    "宝酒造の部分範囲は提供元全体に加算しない。氏名・住所・連絡先・決済情報等は宝酒造分の対象外。"
+  ],
+  "sources": [
+    {
+      "url": "https://mindfree.jp/news/98089/",
+      "title": "マインドフリー：第1報",
+      "publishedDate": "2026-12-18"
+    },
+    {
+      "url": "https://mindfree.jp/news/98120/",
+      "publishedDate": "2026-12-24",
+      "title": "公式発表"
+    },
+    {
+      "url": "https://www.takarashuzo.co.jp/emergency/1188801_2012.html",
+      "title": "宝酒造：利用企業の影響範囲",
+      "publishedDate": "2026-12-25"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-13",
+      "label": "不正アクセス",
+      "summary": "14日にかけてデータ取得。",
+      "sourceUrl": "https://mindfree.jp/news/98120/",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-14",
+      "label": "不正アクセス確認・修正",
+      "summary": "認証関連の対策を実施。",
+      "sourceUrl": "https://mindfree.jp/news/98120/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-16",
+      "label": "再度の不正アクセス",
+      "summary": "別の脆弱性を修正。",
+      "sourceUrl": "https://mindfree.jp/news/98120/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "データ取得確認",
+      "summary": "個人情報保護委員会へ速報。",
+      "sourceUrl": "https://mindfree.jp/news/98120/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "初報",
+      "summary": "漏えい可能性を公表。GEPPYの他機能の影響は未確認。",
+      "sourceUrl": "https://mindfree.jp/news/98089/",
+      "kind": "disclosure"
+    },
+    {
+      "date": "2026-12-24",
+      "label": "第2報",
+      "summary": "12月13～14日の不正アクセスによるデータ取得を確認し12月24日に23社・166,831件・105,190名の対象範囲を公表。16日にも別の脆弱性による再度の不正アクセスを確認したが顧客入力内容は含まれず、フォーム作成機能を閉鎖。",
+      "sourceUrl": "https://mindfree.jp/news/98120/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-25",
+      "label": "宝酒造：利用企業の影響範囲",
+      "summary": "公式LINEキャンペーンに登録しアンケート回答した7,303名を対象に公表。表示名、アカウントに対する識別番号、回答内容。",
+      "sourceUrl": "https://www.takarashuzo.co.jp/emergency/1188801_2012.html",
+      "kind": "update"
+    }
+  ],
+  "detectedDate": "2026-12-14",
+  "eventDates": {
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-17",
+      "startDate": "2026-12-17",
+      "note": "公式資料に明記された被害確認日。",
+      "sourceUrl": "https://mindfree.jp/news/98120/",
+      "reviewedDate": "2026-12-31"
+    }
+  }
+}
