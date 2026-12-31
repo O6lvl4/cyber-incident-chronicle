@@ -1,0 +1,75 @@
+{
+  "id": "kimoto-web-statements-2026",
+  "company": "株式会社きもと",
+  "geography": "日本",
+  "title": "請求書発行サービス管理画面への不正ログイン",
+  "announcementDate": "2026-12-30",
+  "updatedDate": "2026-12-30",
+  "statusAsOfDate": "2026-12-30",
+  "lastVerifiedDate": "2027-01-01",
+  "occurredDate": null,
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "侵入手法の詳細未公表",
+    "status": "unknown"
+  },
+  "summary": "12月26日に不正ログインと一部改ざんを確認、28日利用停止。顧客最大1,836社の情報流出可能性、4社で帳票等のダウンロードを確認。",
+  "affectedData": [
+    "会社名、メールアドレス、郵便番号・住所、ログインID、一部帳票"
+  ],
+  "counts": [
+    {
+      "value": 1836,
+      "unit": "社",
+      "status": "possible",
+      "label": "対象最大",
+      "approximate": false
+    },
+    {
+      "value": 4,
+      "unit": "社",
+      "status": "confirmed",
+      "label": "帳票等のダウンロード確認",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "4社は対象最大範囲と合算しない。現時点で金銭的二次被害未確認。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.kimoto.co.jp/news/news_20261230",
+      "publishedDate": "2026-12-30",
+      "title": "公式発表"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-26",
+      "label": "検知",
+      "summary": "不正アクセスと改ざん確認。",
+      "sourceUrl": "https://www.kimoto.co.jp/news/news_20261230",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "利用停止",
+      "summary": "サービス停止。",
+      "sourceUrl": "https://www.kimoto.co.jp/news/news_20261230",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "公表",
+      "summary": "範囲と一部取得を公表。",
+      "sourceUrl": "https://www.kimoto.co.jp/news/news_20261230",
+      "kind": "disclosure"
+    }
+  ],
+  "detectedDate": "2026-12-26"
+}

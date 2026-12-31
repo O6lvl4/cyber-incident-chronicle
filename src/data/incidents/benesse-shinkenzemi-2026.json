@@ -1,0 +1,88 @@
+{
+  "id": "benesse-shinkenzemi-2026",
+  "company": "株式会社ベネッセコーポレーション",
+  "geography": "日本",
+  "title": "進研ゼミ中学講座への不正アクセス",
+  "announcementDate": "2026-12-24",
+  "updatedDate": "2026-12-28",
+  "statusAsOfDate": "2026-12-28",
+  "lastVerifiedDate": "2027-01-01",
+  "occurredDate": null,
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "プログラムの脆弱性",
+    "status": "confirmed"
+  },
+  "summary": "12月24日事案を確認して関連サービスを停止。28日追記の第二報で22,863件の会員番号へのアクセスとその他項目の参照可能性を公表。",
+  "affectedData": [
+    "会員番号、氏名・保護者氏名等は参照可能性、パスワード変更"
+  ],
+  "counts": [
+    {
+      "value": 22863,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "対象会員番号",
+      "approximate": false
+    },
+    {
+      "value": 22690,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "会員番号のみへのアクセス",
+      "approximate": false
+    },
+    {
+      "value": 114,
+      "unit": "件",
+      "status": "possible",
+      "label": "他項目参照可能性",
+      "approximate": false
+    },
+    {
+      "value": 61,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "パスワード不正変更",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "内訳には重複あり、加算しない。他サービスの停止は予防的で侵入検知を意味しない。",
+    "会員番号への外部アクセス確認と、他項目の参照可能性・情報の外部持ち出しを区別。"
+  ],
+  "sources": [
+    {
+      "url": "https://company.benesse.co.jp/notice/post.html",
+      "publishedDate": "2026-12-24",
+      "title": "停止の第一報"
+    },
+    {
+      "url": "https://company.benesse.co.jp/notice/007.html",
+      "publishedDate": "2026-12-28",
+      "title": "第二報追記（12月28日）"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "label": "初報",
+      "summary": "デジタルサービス安全確認のため停止。",
+      "sourceUrl": "https://company.benesse.co.jp/notice/post.html",
+      "kind": "disclosure"
+    },
+    {
+      "date": "2026-12-28",
+      "label": "第二報追記",
+      "summary": "範囲・重複・参照可能性を明記。",
+      "sourceUrl": "https://company.benesse.co.jp/notice/007.html",
+      "kind": "update"
+    }
+  ],
+  "detectedDate": "2026-12-24"
+}
