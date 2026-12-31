@@ -1,0 +1,84 @@
+{
+  "id": "riraku-account-system-2026",
+  "company": "株式会社りらく",
+  "geography": "日本",
+  "title": "会員システムへの不正アクセス・電話番号書き換え",
+  "announcementDate": "2026-12-29",
+  "updatedDate": "2026-12-29",
+  "statusAsOfDate": "2026-12-29",
+  "lastVerifiedDate": "2027-01-01",
+  "occurredDate": null,
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "認証処理の不備",
+    "status": "confirmed"
+  },
+  "summary": "12月14～15日に不正アクセス発生。メールアドレスの最大閲覧可能件数15,432件、電話番号改ざんを確認し1,507会員のデータを補正。",
+  "affectedData": [
+    "メールアドレス、注文・ポイント履歴のアクセス、登録電話番号の改ざん"
+  ],
+  "counts": [
+    {
+      "value": 15432,
+      "unit": "件",
+      "status": "possible",
+      "label": "メールアドレス閲覧可能最大",
+      "approximate": false
+    },
+    {
+      "value": 1507,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "電話番号データ補正の会員数",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "実際のメール閲覧・外部流出は未確認。12月21日公表のNHNテコラスメール配信事案とは別事案と明示。"
+  ],
+  "sources": [
+    {
+      "url": "https://relxle.com/usr/news/detail/8296",
+      "publishedDate": "2026-12-29",
+      "title": "公式発表"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-16",
+      "label": "社内速報",
+      "summary": "不正アクセス発生を共有。",
+      "sourceUrl": "https://relxle.com/usr/news/detail/8296",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "データ補正",
+      "summary": "1,507会員の登録電話番号を補正。",
+      "sourceUrl": "https://relxle.com/usr/news/detail/8296",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "公表",
+      "summary": "漏えい可能性と改ざん確認。",
+      "sourceUrl": "https://relxle.com/usr/news/detail/8296",
+      "kind": "disclosure"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-14～2026-12-15",
+      "startDate": "2026-12-14",
+      "note": "公式本文の不正アクセス発生期間。",
+      "sourceUrl": "https://relxle.com/usr/news/detail/8296",
+      "reviewedDate": "2027-01-01",
+      "endDate": "2026-12-15"
+    }
+  }
+}

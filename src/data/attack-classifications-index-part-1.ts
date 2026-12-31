@@ -9,97 +9,97 @@ import record5 from './attack-classifications/active-shop-sqli-2026.json' with {
 import record6 from './attack-classifications/adastria-2023.json' with { type: 'json' };
 import record7 from './attack-classifications/aena-ec-app-2026.json' with { type: 'json' };
 import record8 from './attack-classifications/aeon-group-websites-2026.json' with { type: 'json' };
-import record9 from './attack-classifications/aflac-2026.json' with { type: 'json' };
-import record10 from './attack-classifications/aidma-mamaworks-2026.json' with { type: 'json' };
-import record11 from './attack-classifications/ainokaze-toyama-2026.json' with { type: 'json' };
-import record12 from './attack-classifications/aioi-online-services-2026.json' with { type: 'json' };
-import record13 from './attack-classifications/aiphone-australia-2026.json' with { type: 'json' };
-import record14 from './attack-classifications/aizawa-am-2024.json' with { type: 'json' };
-import record15 from './attack-classifications/akuru-data-analytics-2026.json' with { type: 'json' };
-import record16 from './attack-classifications/alpha-campaign-system-2026.json' with { type: 'json' };
-import record17 from './attack-classifications/ana-amadeus-reservations-2026.json' with { type: 'json' };
-import record18 from './attack-classifications/ana-trading-egift-2026-10.json' with { type: 'json' };
-import record19 from './attack-classifications/andst-business-server-2026.json' with { type: 'json' };
-import record20 from './attack-classifications/anicom-insurance-2026.json' with { type: 'json' };
-import record21 from './attack-classifications/anrakutei-server-2026.json' with { type: 'json' };
-import record22 from './attack-classifications/applabo-mail-server-2026.json' with { type: 'json' };
-import record23 from './attack-classifications/applynow-2026.json' with { type: 'json' };
-import record24 from './attack-classifications/arara-paydon-mail-2026.json' with { type: 'json' };
-import record25 from './attack-classifications/arcadia-speecan-raiden-2026.json' with { type: 'json' };
-import record26 from './attack-classifications/asahi-2025.json' with { type: 'json' };
-import record27 from './attack-classifications/asahi-kasei-pharma-digital-2026.json' with { type: 'json' };
-import record28 from './attack-classifications/askul-2025.json' with { type: 'json' };
-import record29 from './attack-classifications/astemo-cloud-2026.json' with { type: 'json' };
-import record30 from './attack-classifications/asteria-contract-system-2026.json' with { type: 'json' };
-import record31 from './attack-classifications/asteria-platio-canvas-click-2026.json' with { type: 'json' };
-import record32 from './attack-classifications/atex-2024.json' with { type: 'json' };
-import record33 from './attack-classifications/atlas-confit-2026.json' with { type: 'json' };
-import record34 from './attack-classifications/autobacs-autostyle-2026.json' with { type: 'json' };
-import record35 from './attack-classifications/avant-disclosure-2023.json' with { type: 'json' };
-import record36 from './attack-classifications/bandai-logipal-logistics-2026.json' with { type: 'json' };
-import record37 from './attack-classifications/bears-core-system-2026.json' with { type: 'json' };
-import record38 from './attack-classifications/bell-insurance-web-2026.json' with { type: 'json' };
-import record39 from './attack-classifications/bestco-education-system-2026.json' with { type: 'json' };
-import record40 from './attack-classifications/biccamera-group-data-area-2026.json' with { type: 'json' };
-import record41 from './attack-classifications/bilcom-2024.json' with { type: 'json' };
-import record42 from './attack-classifications/bookoff-members-2026.json' with { type: 'json' };
-import record43 from './attack-classifications/bravesoft-eventos-2026.json' with { type: 'json' };
-import record44 from './attack-classifications/burgerking-app-2026.json' with { type: 'json' };
-import record45 from './attack-classifications/cada-medical-payments-2026.json' with { type: 'json' };
-import record46 from './attack-classifications/capcom-id-2026.json' with { type: 'json' };
-import record47 from './attack-classifications/carry-lili-2026.json' with { type: 'json' };
-import record48 from './attack-classifications/casio-2024.json' with { type: 'json' };
-import record49 from './attack-classifications/casio-classpad-2023.json' with { type: 'json' };
-import record50 from './attack-classifications/casio-yotpo-2026.json' with { type: 'json' };
-import record51 from './attack-classifications/cbcloud-pickgo-2026.json' with { type: 'json' };
-import record52 from './attack-classifications/cct-cloud-2026.json' with { type: 'json' };
-import record53 from './attack-classifications/cct-koto-online-2026.json' with { type: 'json' };
-import record54 from './attack-classifications/ceres-pointincome-2026.json' with { type: 'json' };
-import record55 from './attack-classifications/chariloto-app-2026.json' with { type: 'json' };
-import record56 from './attack-classifications/charm-2026.json' with { type: 'json' };
-import record57 from './attack-classifications/chatplus-web-2026.json' with { type: 'json' };
-import record58 from './attack-classifications/chuden-2026.json' with { type: 'json' };
-import record59 from './attack-classifications/chuden-miraiz-katene-2026.json' with { type: 'json' };
-import record60 from './attack-classifications/club-tourism-reservation-2026.json' with { type: 'json' };
-import record61 from './attack-classifications/coconala-skillmarket-2026.json' with { type: 'json' };
-import record62 from './attack-classifications/coen-operations-system-2026.json' with { type: 'json' };
-import record63 from './attack-classifications/commerce-design-aws-2026.json' with { type: 'json' };
-import record64 from './attack-classifications/commune-2026.json' with { type: 'json' };
-import record65 from './attack-classifications/consortium-osaka-web-systems-2026.json' with { type: 'json' };
-import record66 from './attack-classifications/cotta-online-shop-2026.json' with { type: 'json' };
-import record67 from './attack-classifications/cress-tech-2024.json' with { type: 'json' };
-import record68 from './attack-classifications/crooz-cloud-2026.json' with { type: 'json' };
-import record69 from './attack-classifications/ctc-subcontractor-2024.json' with { type: 'json' };
-import record70 from './attack-classifications/cyber-security-cloud-github-2026.json' with { type: 'json' };
-import record71 from './attack-classifications/cydas-cloud-storage-2026.json' with { type: 'json' };
-import record72 from './attack-classifications/d-frontier-life-mypage-2026.json' with { type: 'json' };
-import record73 from './attack-classifications/daiichi-life-hr-2026.json' with { type: 'json' };
-import record74 from './attack-classifications/daiichikosho-2026.json' with { type: 'json' };
-import record75 from './attack-classifications/daiki-suisan-app-2026.json' with { type: 'json' };
-import record76 from './attack-classifications/daiso-store-order-2026.json' with { type: 'json' };
-import record77 from './attack-classifications/daiwa-research-naito-wb4-2026.json' with { type: 'json' };
-import record78 from './attack-classifications/dennys-app-migration-2026.json' with { type: 'json' };
-import record79 from './attack-classifications/densan-barcode-payment-gateway-2026.json' with { type: 'json' };
-import record80 from './attack-classifications/densan-miyazaki-direct-debit-2026.json' with { type: 'json' };
-import record81 from './attack-classifications/dentsu-digital-tonariwa-2026.json' with { type: 'json' };
-import record82 from './attack-classifications/dentsu-soken-facere-2026.json' with { type: 'json' };
-import record83 from './attack-classifications/dhc-online-shop-2026.json' with { type: 'json' };
-import record84 from './attack-classifications/digital-agency-gss-2026.json' with { type: 'json' };
-import record85 from './attack-classifications/digital-agency-mynaportal-2026.json' with { type: 'json' };
-import record86 from './attack-classifications/digital-arts-cloud-2026.json' with { type: 'json' };
-import record87 from './attack-classifications/dinos-flower-network-2026.json' with { type: 'json' };
-import record88 from './attack-classifications/dip-baitoru-2026.json' with { type: 'json' };
-import record89 from './attack-classifications/dirigio-picks-mobile-order-2026.json' with { type: 'json' };
-import record90 from './attack-classifications/docomo-online-mydocomo-2026.json' with { type: 'json' };
-import record91 from './attack-classifications/docomo-plala-hikari-2023.json' with { type: 'json' };
-import record92 from './attack-classifications/doutor-employee-system-2026.json' with { type: 'json' };
-import record93 from './attack-classifications/enecom-2026.json' with { type: 'json' };
-import record94 from './attack-classifications/ensapia-hange-2026.json' with { type: 'json' };
-import record95 from './attack-classifications/epark-peakmanager-2026.json' with { type: 'json' };
-import record96 from './attack-classifications/eplus-sumaticket-refund-2026.json' with { type: 'json' };
-import record97 from './attack-classifications/estore-2026-08-01.json' with { type: 'json' };
-import record98 from './attack-classifications/etc-meisai-2023.json' with { type: 'json' };
-import record99 from './attack-classifications/evergreen-marketing-mail-2026.json' with { type: 'json' };
+import record9 from './attack-classifications/aeon-retail-net-super-2026.json' with { type: 'json' };
+import record10 from './attack-classifications/aflac-2026.json' with { type: 'json' };
+import record11 from './attack-classifications/aidma-mamaworks-2026.json' with { type: 'json' };
+import record12 from './attack-classifications/ainokaze-toyama-2026.json' with { type: 'json' };
+import record13 from './attack-classifications/aioi-online-services-2026.json' with { type: 'json' };
+import record14 from './attack-classifications/aiphone-australia-2026.json' with { type: 'json' };
+import record15 from './attack-classifications/aizawa-am-2024.json' with { type: 'json' };
+import record16 from './attack-classifications/akuru-data-analytics-2026.json' with { type: 'json' };
+import record17 from './attack-classifications/alpha-campaign-system-2026.json' with { type: 'json' };
+import record18 from './attack-classifications/ana-amadeus-reservations-2026.json' with { type: 'json' };
+import record19 from './attack-classifications/ana-trading-egift-2026-10.json' with { type: 'json' };
+import record20 from './attack-classifications/andst-business-server-2026.json' with { type: 'json' };
+import record21 from './attack-classifications/anicom-insurance-2026.json' with { type: 'json' };
+import record22 from './attack-classifications/anrakutei-server-2026.json' with { type: 'json' };
+import record23 from './attack-classifications/applabo-mail-server-2026.json' with { type: 'json' };
+import record24 from './attack-classifications/applynow-2026.json' with { type: 'json' };
+import record25 from './attack-classifications/arara-paydon-mail-2026.json' with { type: 'json' };
+import record26 from './attack-classifications/arcadia-speecan-raiden-2026.json' with { type: 'json' };
+import record27 from './attack-classifications/asahi-2025.json' with { type: 'json' };
+import record28 from './attack-classifications/asahi-kasei-pharma-digital-2026.json' with { type: 'json' };
+import record29 from './attack-classifications/askul-2025.json' with { type: 'json' };
+import record30 from './attack-classifications/astemo-cloud-2026.json' with { type: 'json' };
+import record31 from './attack-classifications/asteria-contract-system-2026.json' with { type: 'json' };
+import record32 from './attack-classifications/asteria-platio-canvas-click-2026.json' with { type: 'json' };
+import record33 from './attack-classifications/atex-2024.json' with { type: 'json' };
+import record34 from './attack-classifications/atlas-confit-2026.json' with { type: 'json' };
+import record35 from './attack-classifications/atomica-knotplace-2026.json' with { type: 'json' };
+import record36 from './attack-classifications/autobacs-autostyle-2026.json' with { type: 'json' };
+import record37 from './attack-classifications/avant-disclosure-2023.json' with { type: 'json' };
+import record38 from './attack-classifications/bandai-logipal-logistics-2026.json' with { type: 'json' };
+import record39 from './attack-classifications/bears-core-system-2026.json' with { type: 'json' };
+import record40 from './attack-classifications/bell-insurance-web-2026.json' with { type: 'json' };
+import record41 from './attack-classifications/benesse-shinkenzemi-2026.json' with { type: 'json' };
+import record42 from './attack-classifications/bestco-education-system-2026.json' with { type: 'json' };
+import record43 from './attack-classifications/biccamera-group-data-area-2026.json' with { type: 'json' };
+import record44 from './attack-classifications/bilcom-2024.json' with { type: 'json' };
+import record45 from './attack-classifications/bookoff-members-2026.json' with { type: 'json' };
+import record46 from './attack-classifications/bravesoft-eventos-2026.json' with { type: 'json' };
+import record47 from './attack-classifications/burgerking-app-2026.json' with { type: 'json' };
+import record48 from './attack-classifications/cada-medical-payments-2026.json' with { type: 'json' };
+import record49 from './attack-classifications/capcom-id-2026.json' with { type: 'json' };
+import record50 from './attack-classifications/carry-lili-2026.json' with { type: 'json' };
+import record51 from './attack-classifications/casio-2024.json' with { type: 'json' };
+import record52 from './attack-classifications/casio-classpad-2023.json' with { type: 'json' };
+import record53 from './attack-classifications/casio-yotpo-2026.json' with { type: 'json' };
+import record54 from './attack-classifications/cbcloud-pickgo-2026.json' with { type: 'json' };
+import record55 from './attack-classifications/cct-cloud-2026.json' with { type: 'json' };
+import record56 from './attack-classifications/cct-koto-online-2026.json' with { type: 'json' };
+import record57 from './attack-classifications/ceres-pointincome-2026.json' with { type: 'json' };
+import record58 from './attack-classifications/chariloto-app-2026.json' with { type: 'json' };
+import record59 from './attack-classifications/charm-2026.json' with { type: 'json' };
+import record60 from './attack-classifications/chatplus-web-2026.json' with { type: 'json' };
+import record61 from './attack-classifications/chuden-2026.json' with { type: 'json' };
+import record62 from './attack-classifications/chuden-miraiz-katene-2026.json' with { type: 'json' };
+import record63 from './attack-classifications/club-tourism-reservation-2026.json' with { type: 'json' };
+import record64 from './attack-classifications/coconala-skillmarket-2026.json' with { type: 'json' };
+import record65 from './attack-classifications/coen-operations-system-2026.json' with { type: 'json' };
+import record66 from './attack-classifications/commerce-design-aws-2026.json' with { type: 'json' };
+import record67 from './attack-classifications/commune-2026.json' with { type: 'json' };
+import record68 from './attack-classifications/consortium-osaka-web-systems-2026.json' with { type: 'json' };
+import record69 from './attack-classifications/cotta-online-shop-2026.json' with { type: 'json' };
+import record70 from './attack-classifications/cress-tech-2024.json' with { type: 'json' };
+import record71 from './attack-classifications/crooz-cloud-2026.json' with { type: 'json' };
+import record72 from './attack-classifications/ctc-subcontractor-2024.json' with { type: 'json' };
+import record73 from './attack-classifications/cyber-security-cloud-github-2026.json' with { type: 'json' };
+import record74 from './attack-classifications/cydas-cloud-storage-2026.json' with { type: 'json' };
+import record75 from './attack-classifications/d-frontier-life-mypage-2026.json' with { type: 'json' };
+import record76 from './attack-classifications/daiichi-life-hr-2026.json' with { type: 'json' };
+import record77 from './attack-classifications/daiichikosho-2026.json' with { type: 'json' };
+import record78 from './attack-classifications/daiki-suisan-app-2026.json' with { type: 'json' };
+import record79 from './attack-classifications/daiso-store-order-2026.json' with { type: 'json' };
+import record80 from './attack-classifications/daiwa-research-naito-wb4-2026.json' with { type: 'json' };
+import record81 from './attack-classifications/dennys-app-migration-2026.json' with { type: 'json' };
+import record82 from './attack-classifications/densan-barcode-payment-gateway-2026.json' with { type: 'json' };
+import record83 from './attack-classifications/densan-miyazaki-direct-debit-2026.json' with { type: 'json' };
+import record84 from './attack-classifications/dentsu-digital-tonariwa-2026.json' with { type: 'json' };
+import record85 from './attack-classifications/dentsu-soken-facere-2026.json' with { type: 'json' };
+import record86 from './attack-classifications/dhc-online-shop-2026.json' with { type: 'json' };
+import record87 from './attack-classifications/digital-agency-gss-2026.json' with { type: 'json' };
+import record88 from './attack-classifications/digital-agency-mynaportal-2026.json' with { type: 'json' };
+import record89 from './attack-classifications/digital-arts-cloud-2026.json' with { type: 'json' };
+import record90 from './attack-classifications/dinos-flower-network-2026.json' with { type: 'json' };
+import record91 from './attack-classifications/dip-baitoru-2026.json' with { type: 'json' };
+import record92 from './attack-classifications/dirigio-picks-mobile-order-2026.json' with { type: 'json' };
+import record93 from './attack-classifications/docomo-online-mydocomo-2026.json' with { type: 'json' };
+import record94 from './attack-classifications/docomo-plala-hikari-2023.json' with { type: 'json' };
+import record95 from './attack-classifications/doutor-employee-system-2026.json' with { type: 'json' };
+import record96 from './attack-classifications/enecom-2026.json' with { type: 'json' };
+import record97 from './attack-classifications/ensapia-hange-2026.json' with { type: 'json' };
+import record98 from './attack-classifications/epark-peakmanager-2026.json' with { type: 'json' };
+import record99 from './attack-classifications/eplus-sumaticket-refund-2026.json' with { type: 'json' };
 
 export const ATTACKS_PART_1 = {
   "2rinkan-2026": record0,
@@ -111,95 +111,95 @@ export const ATTACKS_PART_1 = {
   "adastria-2023": record6,
   "aena-ec-app-2026": record7,
   "aeon-group-websites-2026": record8,
-  "aflac-2026": record9,
-  "aidma-mamaworks-2026": record10,
-  "ainokaze-toyama-2026": record11,
-  "aioi-online-services-2026": record12,
-  "aiphone-australia-2026": record13,
-  "aizawa-am-2024": record14,
-  "akuru-data-analytics-2026": record15,
-  "alpha-campaign-system-2026": record16,
-  "ana-amadeus-reservations-2026": record17,
-  "ana-trading-egift-2026-10": record18,
-  "andst-business-server-2026": record19,
-  "anicom-insurance-2026": record20,
-  "anrakutei-server-2026": record21,
-  "applabo-mail-server-2026": record22,
-  "applynow-2026": record23,
-  "arara-paydon-mail-2026": record24,
-  "arcadia-speecan-raiden-2026": record25,
-  "asahi-2025": record26,
-  "asahi-kasei-pharma-digital-2026": record27,
-  "askul-2025": record28,
-  "astemo-cloud-2026": record29,
-  "asteria-contract-system-2026": record30,
-  "asteria-platio-canvas-click-2026": record31,
-  "atex-2024": record32,
-  "atlas-confit-2026": record33,
-  "autobacs-autostyle-2026": record34,
-  "avant-disclosure-2023": record35,
-  "bandai-logipal-logistics-2026": record36,
-  "bears-core-system-2026": record37,
-  "bell-insurance-web-2026": record38,
-  "bestco-education-system-2026": record39,
-  "biccamera-group-data-area-2026": record40,
-  "bilcom-2024": record41,
-  "bookoff-members-2026": record42,
-  "bravesoft-eventos-2026": record43,
-  "burgerking-app-2026": record44,
-  "cada-medical-payments-2026": record45,
-  "capcom-id-2026": record46,
-  "carry-lili-2026": record47,
-  "casio-2024": record48,
-  "casio-classpad-2023": record49,
-  "casio-yotpo-2026": record50,
-  "cbcloud-pickgo-2026": record51,
-  "cct-cloud-2026": record52,
-  "cct-koto-online-2026": record53,
-  "ceres-pointincome-2026": record54,
-  "chariloto-app-2026": record55,
-  "charm-2026": record56,
-  "chatplus-web-2026": record57,
-  "chuden-2026": record58,
-  "chuden-miraiz-katene-2026": record59,
-  "club-tourism-reservation-2026": record60,
-  "coconala-skillmarket-2026": record61,
-  "coen-operations-system-2026": record62,
-  "commerce-design-aws-2026": record63,
-  "commune-2026": record64,
-  "consortium-osaka-web-systems-2026": record65,
-  "cotta-online-shop-2026": record66,
-  "cress-tech-2024": record67,
-  "crooz-cloud-2026": record68,
-  "ctc-subcontractor-2024": record69,
-  "cyber-security-cloud-github-2026": record70,
-  "cydas-cloud-storage-2026": record71,
-  "d-frontier-life-mypage-2026": record72,
-  "daiichi-life-hr-2026": record73,
-  "daiichikosho-2026": record74,
-  "daiki-suisan-app-2026": record75,
-  "daiso-store-order-2026": record76,
-  "daiwa-research-naito-wb4-2026": record77,
-  "dennys-app-migration-2026": record78,
-  "densan-barcode-payment-gateway-2026": record79,
-  "densan-miyazaki-direct-debit-2026": record80,
-  "dentsu-digital-tonariwa-2026": record81,
-  "dentsu-soken-facere-2026": record82,
-  "dhc-online-shop-2026": record83,
-  "digital-agency-gss-2026": record84,
-  "digital-agency-mynaportal-2026": record85,
-  "digital-arts-cloud-2026": record86,
-  "dinos-flower-network-2026": record87,
-  "dip-baitoru-2026": record88,
-  "dirigio-picks-mobile-order-2026": record89,
-  "docomo-online-mydocomo-2026": record90,
-  "docomo-plala-hikari-2023": record91,
-  "doutor-employee-system-2026": record92,
-  "enecom-2026": record93,
-  "ensapia-hange-2026": record94,
-  "epark-peakmanager-2026": record95,
-  "eplus-sumaticket-refund-2026": record96,
-  "estore-2026-08-01": record97,
-  "etc-meisai-2023": record98,
-  "evergreen-marketing-mail-2026": record99,
+  "aeon-retail-net-super-2026": record9,
+  "aflac-2026": record10,
+  "aidma-mamaworks-2026": record11,
+  "ainokaze-toyama-2026": record12,
+  "aioi-online-services-2026": record13,
+  "aiphone-australia-2026": record14,
+  "aizawa-am-2024": record15,
+  "akuru-data-analytics-2026": record16,
+  "alpha-campaign-system-2026": record17,
+  "ana-amadeus-reservations-2026": record18,
+  "ana-trading-egift-2026-10": record19,
+  "andst-business-server-2026": record20,
+  "anicom-insurance-2026": record21,
+  "anrakutei-server-2026": record22,
+  "applabo-mail-server-2026": record23,
+  "applynow-2026": record24,
+  "arara-paydon-mail-2026": record25,
+  "arcadia-speecan-raiden-2026": record26,
+  "asahi-2025": record27,
+  "asahi-kasei-pharma-digital-2026": record28,
+  "askul-2025": record29,
+  "astemo-cloud-2026": record30,
+  "asteria-contract-system-2026": record31,
+  "asteria-platio-canvas-click-2026": record32,
+  "atex-2024": record33,
+  "atlas-confit-2026": record34,
+  "atomica-knotplace-2026": record35,
+  "autobacs-autostyle-2026": record36,
+  "avant-disclosure-2023": record37,
+  "bandai-logipal-logistics-2026": record38,
+  "bears-core-system-2026": record39,
+  "bell-insurance-web-2026": record40,
+  "benesse-shinkenzemi-2026": record41,
+  "bestco-education-system-2026": record42,
+  "biccamera-group-data-area-2026": record43,
+  "bilcom-2024": record44,
+  "bookoff-members-2026": record45,
+  "bravesoft-eventos-2026": record46,
+  "burgerking-app-2026": record47,
+  "cada-medical-payments-2026": record48,
+  "capcom-id-2026": record49,
+  "carry-lili-2026": record50,
+  "casio-2024": record51,
+  "casio-classpad-2023": record52,
+  "casio-yotpo-2026": record53,
+  "cbcloud-pickgo-2026": record54,
+  "cct-cloud-2026": record55,
+  "cct-koto-online-2026": record56,
+  "ceres-pointincome-2026": record57,
+  "chariloto-app-2026": record58,
+  "charm-2026": record59,
+  "chatplus-web-2026": record60,
+  "chuden-2026": record61,
+  "chuden-miraiz-katene-2026": record62,
+  "club-tourism-reservation-2026": record63,
+  "coconala-skillmarket-2026": record64,
+  "coen-operations-system-2026": record65,
+  "commerce-design-aws-2026": record66,
+  "commune-2026": record67,
+  "consortium-osaka-web-systems-2026": record68,
+  "cotta-online-shop-2026": record69,
+  "cress-tech-2024": record70,
+  "crooz-cloud-2026": record71,
+  "ctc-subcontractor-2024": record72,
+  "cyber-security-cloud-github-2026": record73,
+  "cydas-cloud-storage-2026": record74,
+  "d-frontier-life-mypage-2026": record75,
+  "daiichi-life-hr-2026": record76,
+  "daiichikosho-2026": record77,
+  "daiki-suisan-app-2026": record78,
+  "daiso-store-order-2026": record79,
+  "daiwa-research-naito-wb4-2026": record80,
+  "dennys-app-migration-2026": record81,
+  "densan-barcode-payment-gateway-2026": record82,
+  "densan-miyazaki-direct-debit-2026": record83,
+  "dentsu-digital-tonariwa-2026": record84,
+  "dentsu-soken-facere-2026": record85,
+  "dhc-online-shop-2026": record86,
+  "digital-agency-gss-2026": record87,
+  "digital-agency-mynaportal-2026": record88,
+  "digital-arts-cloud-2026": record89,
+  "dinos-flower-network-2026": record90,
+  "dip-baitoru-2026": record91,
+  "dirigio-picks-mobile-order-2026": record92,
+  "docomo-online-mydocomo-2026": record93,
+  "docomo-plala-hikari-2023": record94,
+  "doutor-employee-system-2026": record95,
+  "enecom-2026": record96,
+  "ensapia-hange-2026": record97,
+  "epark-peakmanager-2026": record98,
+  "eplus-sumaticket-refund-2026": record99,
 } as Record<string, AttackClassification>;

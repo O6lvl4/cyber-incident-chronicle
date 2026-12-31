@@ -1,0 +1,136 @@
+{
+  "id": "olta-file-storage-2026",
+  "company": "OLTA株式会社",
+  "geography": "日本",
+  "title": "ファイル保管先への不正アクセス、27,165の顧客対象",
+  "announcementDate": "2026-12-21",
+  "updatedDate": "2026-12-30",
+  "statusAsOfDate": "2026-12-30",
+  "lastVerifiedDate": "2027-01-01",
+  "occurredDate": null,
+  "impactTypes": [
+    "leak",
+    "unauthorizedAccess",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "アクセス権限の設定不備",
+    "status": "confirmed"
+  },
+  "summary": "12月19～20日に外部取得があり21日確認。22日4,713の顧客を公表、23日に操作履歴も再調査して27,165へ訂正。30日に予防的な年末年始停止を公表。",
+  "affectedData": [
+    "本人確認書類、確定申告書の個人番号、提出書類、企業・顧客情報、メールアドレス"
+  ],
+  "counts": [
+    {
+      "value": 27165,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "対象顧客の公表合計（両サービス利用者の重複可能性）",
+      "approximate": false
+    },
+    {
+      "value": 7,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "本人確認書類区分",
+      "approximate": false
+    },
+    {
+      "value": 6,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "個人番号区分",
+      "approximate": false
+    },
+    {
+      "value": 375,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "提出書類区分",
+      "approximate": false
+    },
+    {
+      "value": 3683,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "企業・顧客情報区分",
+      "approximate": false
+    },
+    {
+      "value": 23094,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "メールアドレス区分",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "単位は顧客数を件として記録。INVOY利用者は第4区分、両サービス利用者は重複し得る。旧4,713と新値は合算しない。12月30日の停止は予防措置で新規侵害の確認ではない。"
+  ],
+  "sources": [
+    {
+      "url": "https://corp.olta.co.jp/information/2026-1221",
+      "publishedDate": "2026-12-21",
+      "title": "第一報"
+    },
+    {
+      "url": "https://corp.olta.co.jp/information/2026-1222",
+      "publishedDate": "2026-12-22",
+      "title": "第二報"
+    },
+    {
+      "url": "https://corp.olta.co.jp/information/2026-1223",
+      "publishedDate": "2026-12-23",
+      "title": "第三報"
+    },
+    {
+      "url": "https://corp.olta.co.jp/information/2026-1230a",
+      "publishedDate": "2026-12-30",
+      "title": "年末年始の一時停止"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "label": "初報",
+      "summary": "外部取得確認、経路遮断。",
+      "sourceUrl": "https://corp.olta.co.jp/information/2026-1221",
+      "kind": "disclosure"
+    },
+    {
+      "date": "2026-12-22",
+      "label": "第二報",
+      "summary": "対象4,713。",
+      "sourceUrl": "https://corp.olta.co.jp/information/2026-1222",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-23",
+      "label": "第三報",
+      "summary": "27,165へ訂正、内訳も変更。",
+      "sourceUrl": "https://corp.olta.co.jp/information/2026-1223",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "予防的停止",
+      "summary": "年末年始にサービスを一時停止する案内。",
+      "sourceUrl": "https://corp.olta.co.jp/information/2026-1230a",
+      "kind": "update"
+    }
+  ],
+  "detectedDate": "2026-12-21",
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-19～2026-12-20",
+      "startDate": "2026-12-19",
+      "note": "第三者のファイル取得時期。初期侵入の開始日は断定しない。",
+      "sourceUrl": "https://corp.olta.co.jp/information/2026-1223",
+      "reviewedDate": "2027-01-01",
+      "endDate": "2026-12-20"
+    }
+  }
+}

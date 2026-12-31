@@ -1,0 +1,185 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-2hwm-f3w3-mqh4",
+  "aliases": [
+    "RUSTSEC-2026-0743",
+    "RUSTSEC-2026-0744",
+    "RUSTSEC-2026-0745",
+    "RUSTSEC-2026-0746"
+  ],
+  "title": "RISC Zero zkVM：証明検証の制約不足",
+  "summary": "複数の回路における制約不足により、不正なレシートが検証を通る可能性がある。開発元が示すパッケージ別の修正境界を参照。",
+  "publishedAt": "2026-12-15T12:00:00Z",
+  "modifiedAt": "2026-12-31T13:56:10.218426034Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2026-12-31T21:51:06.607429Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0743",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "risc0-zkvm",
+      "ranges": [
+        {
+          "affected": "< 3.2.0",
+          "fixed": "3.2.0",
+          "sourceUrl": "https://api.github.com/repos/risc0/risc0/security-advisories/GHSA-2hwm-f3w3-mqh4"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "3.2.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/risc0-zkvm"
+    },
+    {
+      "ecosystem": "rust",
+      "packageName": "risc0-groth16",
+      "ranges": [
+        {
+          "affected": "< 3.0.7",
+          "fixed": "3.0.7",
+          "sourceUrl": "https://api.github.com/repos/risc0/risc0/security-advisories/GHSA-2hwm-f3w3-mqh4"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "3.0.7"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/risc0-groth16"
+    },
+    {
+      "ecosystem": "rust",
+      "packageName": "risc0-circuit-recursion",
+      "ranges": [
+        {
+          "affected": "< 4.2.0",
+          "fixed": "4.2.0",
+          "sourceUrl": "https://api.github.com/repos/risc0/risc0/security-advisories/GHSA-2hwm-f3w3-mqh4"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "4.2.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/risc0-circuit-recursion"
+    },
+    {
+      "ecosystem": "rust",
+      "packageName": "risc0-circuit-rv32im",
+      "ranges": [
+        {
+          "affected": "< 4.2.0",
+          "fixed": "4.2.0",
+          "sourceUrl": "https://api.github.com/repos/risc0/risc0/security-advisories/GHSA-2hwm-f3w3-mqh4"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "4.2.0"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/risc0-circuit-rv32im"
+    }
+  ],
+  "severity": {
+    "label": "critical",
+    "sourceUrl": "https://api.github.com/repos/risc0/risc0/security-advisories/GHSA-2hwm-f3w3-mqh4",
+    "cvss": []
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "checkedAt": null,
+    "sourceUrl": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2026-0743（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0743",
+      "publishedDate": "2026-12-15",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "modifiedAt": "2026-12-31T13:56:10.218426034Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2026-0744（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0744",
+      "publishedDate": "2026-12-15",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "modifiedAt": "2026-12-31T13:56:10.218426034Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2026-0745（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0745",
+      "publishedDate": "2026-12-15",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "modifiedAt": "2026-12-31T13:56:10.218426034Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2026-0746（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0746",
+      "publishedDate": "2026-12-15",
+      "publishedAt": "2026-12-15T12:00:00Z",
+      "modifiedAt": "2026-12-31T13:56:10.218426034Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元の公開セキュリティアドバイザリAPI：GHSA-2hwm-f3w3-mqh4",
+      "url": "https://api.github.com/repos/risc0/risc0/security-advisories/GHSA-2hwm-f3w3-mqh4",
+      "publishedDate": "2026-12-15",
+      "publishedAt": "2026-12-15T23:06:17Z",
+      "modifiedAt": "2026-12-30T08:30:35Z",
+      "withdrawnAt": null
+    }
+  ],
+  "caveats": [
+    "固定Reviewed外。RustSec 4件は相互別名と同一GHSAを明記。開発元の構造化項目が4パッケージと修正境界を明示するため、同一記録に統合。",
+    "OSV公表・更新日時と開発元公表日時を区別。影響範囲は開発元の構造化項目、rawRangesはOSV原文。",
+    "CVSS値は開発元未掲載。実悪用は未確認。"
+  ]
+}

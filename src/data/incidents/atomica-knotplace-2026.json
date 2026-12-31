@@ -1,0 +1,94 @@
+{
+  "id": "atomica-knotplace-2026",
+  "company": "株式会社ATOMica",
+  "geography": "日本",
+  "title": "knotPLACE不正アクセス・施設の会員情報漏えい",
+  "announcementDate": "2026-12-29",
+  "updatedDate": "2026-12-31",
+  "statusAsOfDate": "2026-12-31",
+  "lastVerifiedDate": "2027-01-01",
+  "occurredDate": null,
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "サーバー側処理の不備",
+    "status": "confirmed"
+  },
+  "summary": "12月29日サービス停止、30日より順次復旧。Blooming Campは31日、請求情報137件とプロフィール画像117件が外部取得されたと公表。",
+  "affectedData": [
+    "氏名・メール・契約・請求データ、プロフィール画像。提供元全体の範囲調査中。"
+  ],
+  "counts": [
+    {
+      "value": 137,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "Blooming Camp請求情報",
+      "approximate": false
+    },
+    {
+      "value": 117,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "Blooming Campプロフィール画像",
+      "approximate": false
+    },
+    {
+      "value": 8,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "画像内数：さくら社員",
+      "approximate": false
+    },
+    {
+      "value": 5,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "画像内数：業務委託先関係者",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "さくらインターネット自身のシステムへの侵入は確認されていない。件数は施設の部分範囲であり画像と請求情報を合算しない。12月31日現在同施設は利用停止継続。"
+  ],
+  "sources": [
+    {
+      "url": "https://notepm.jp/sharing/99380ad9-8a12-4cf9-8fc2-972be052700d",
+      "publishedDate": "2026-12-29",
+      "title": "ATOMica公式第一～第三報"
+    },
+    {
+      "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+      "publishedDate": "2026-12-31",
+      "title": "さくらインターネットの影響報告"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-29",
+      "label": "提供元初報",
+      "summary": "不正アクセス疑い、全面停止。",
+      "sourceUrl": "https://notepm.jp/sharing/99380ad9-8a12-4cf9-8fc2-972be052700d",
+      "kind": "disclosure"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "提供元第三報",
+      "summary": "順次復旧、一部施設停止継続。",
+      "sourceUrl": "https://notepm.jp/sharing/99380ad9-8a12-4cf9-8fc2-972be052700d",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "さくら利用者範囲",
+      "summary": "請求と画像の取得を確認。",
+      "sourceUrl": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+      "kind": "update"
+    }
+  ],
+  "detectedDate": "2026-12-29"
+}
