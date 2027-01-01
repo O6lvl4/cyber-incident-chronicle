@@ -1,0 +1,90 @@
+{
+  "kind": "product",
+  "id": "HSVD-2026-0087",
+  "aliases": [],
+  "vendor": "Hillstone Networks",
+  "product": "Hillstone OSG",
+  "productKey": "hillstone-osg",
+  "title": "運用セキュリティゲートウェイの監査ファイルバックアップ処理の脆弱性",
+  "summary": "監査ファイルバックアップの処理不備により、適切な設定権限を持つ利用者が意図しないコマンド実行に至るおそれ。",
+  "publishedDate": "2026-12-29",
+  "publishedAt": null,
+  "dateSourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkbljsjwjbfgnsftpmmmlzrld/",
+  "dateNote": "開発元告知の公開日。",
+  "listedDate": "2026-12-29",
+  "listedNote": "香港政府CERT A26-12-60が製品別告知を参照して注意喚起。",
+  "modifiedAt": null,
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2027-01-01T21:12:35Z",
+  "affected": [
+    {
+      "name": "Hillstone OSG（運用セキュリティゲートウェイ）",
+      "affected": "OSG2500-GC、OSG3000-GC、OSG3200-GC、OSG3200E-GC、OSG5000-GC、OSG3200-GMのR1・R2",
+      "fixed": "コマンドインジェクション修正パッケージ 261029",
+      "sourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkbljsjwjbfgnsftpmmmlzrld/"
+    }
+  ],
+  "severity": {
+    "label": "high",
+    "sourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkbljsjwjbfgnsftpmmmlzrld/",
+    "cvss": []
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "addedDate": null
+  },
+  "poc": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "alerts": [
+    {
+      "issuer": "GovCERT.HK",
+      "title": "A26-12-60: Vulnerability in Hillstone Networks Products",
+      "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2281",
+      "publishedDate": "2026-12-29"
+    }
+  ],
+  "alertChecks": [
+    {
+      "issuer": "GovCERT.HK",
+      "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2281",
+      "checkedAt": "2027-01-01T21:12:35Z",
+      "result": "found"
+    }
+  ],
+  "inclusion": [
+    "alert"
+  ],
+  "mitigations": [
+    {
+      "text": "開発元指定の修正パッケージを適用する。",
+      "sourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkbljsjwjbfgnsftpmmmlzrld/"
+    }
+  ],
+  "sources": [
+    {
+      "type": "maintainer",
+      "title": "Hillstone PSIRT HSVD-2026-0087",
+      "url": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkbljsjwjbfgnsftpmmmlzrld/",
+      "publishedDate": "2026-12-29"
+    },
+    {
+      "type": "alert",
+      "title": "GovCERT.HK A26-12-60",
+      "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2281",
+      "publishedDate": "2026-12-29"
+    }
+  ],
+  "caveats": [
+    "開発元告知と香港政府CERTの注意喚起が同日公表。開発元が指定する製品版・修正版のみを記録。",
+    "実悪用・PoC公開は確認していない。",
+    "CVE番号は開発元告知にないためKEV状態は不明。"
+  ]
+}

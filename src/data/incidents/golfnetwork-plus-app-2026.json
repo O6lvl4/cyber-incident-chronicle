@@ -1,0 +1,97 @@
+{
+  "id": "golfnetwork-plus-app-2026",
+  "company": "ゴルフネットワークプラス株式会社",
+  "geography": "日本",
+  "title": "スコア管理アプリの不正アクセスによる顧客情報漏えい",
+  "announcementDate": "2026-12-29",
+  "updatedDate": "2026-12-30",
+  "statusAsOfDate": "2026-12-30",
+  "lastVerifiedDate": "2027-01-02",
+  "occurredDate": null,
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak",
+    "outage"
+  ],
+  "disclosureStatus": "confirmed",
+  "attackMethod": {
+    "label": "詳細未公表",
+    "status": "unknown"
+  },
+  "summary": "12月28日に不正アクセスの試行を検知しサービスを停止。29日に顧客情報の取得が判明、30日の速報では延べ約2,000件の漏えいを確認した。",
+  "affectedData": [
+    "実際に漏えいした項目は調査中。"
+  ],
+  "counts": [
+    {
+      "value": 2000,
+      "unit": "件",
+      "status": "confirmed",
+      "label": "ログ解析に基づく延べ漏えい件数の速報値",
+      "approximate": true
+    }
+  ],
+  "caveats": [
+    "約2,000件は人数ではなく延べ件数。保有項目と実際に漏えいした項目を区別。サービス再開時期は未定。"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.golfnetwork.co.jp/news/detail/148",
+      "publishedDate": "2026-12-29",
+      "title": "スコア管理アプリ一時停止（30日更新）"
+    },
+    {
+      "url": "https://tv.golfnetwork.co.jp/news/detail/149",
+      "publishedDate": "2026-12-30",
+      "title": "顧客情報漏えいの公式続報"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-28",
+      "label": "試行検知・停止",
+      "summary": "安全性を考慮してサービス停止。",
+      "sourceUrl": "https://tv.golfnetwork.co.jp/news/detail/149",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "顧客情報の取得が判明",
+      "summary": "ログ解析で顧客情報取得を確認。",
+      "sourceUrl": "https://tv.golfnetwork.co.jp/news/detail/149",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-29",
+      "label": "初報",
+      "kind": "disclosure",
+      "summary": "安全性確認までサービスを停止すると告知。",
+      "sourceUrl": "https://tv.golfnetwork.co.jp/news/detail/148"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "漏えいを公表",
+      "summary": "延べ約2,000件の速報値。対象項目・人数は調査中。",
+      "sourceUrl": "https://tv.golfnetwork.co.jp/news/detail/149",
+      "kind": "update"
+    }
+  ],
+  "detectedDate": "2026-12-28",
+  "eventDates": {
+    "attack": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://tv.golfnetwork.co.jp/news/detail/149",
+      "reviewedDate": "2027-01-02",
+      "note": "12月28日は不正アクセス試行の検知。データベースへの侵入・取得時期は明記されていない。"
+    },
+    "damageConfirmed": {
+      "precision": "day",
+      "label": "2026-12-29",
+      "startDate": "2026-12-29",
+      "sourceUrl": "https://tv.golfnetwork.co.jp/news/detail/149",
+      "reviewedDate": "2027-01-02",
+      "note": "ログ解析で顧客情報取得が判明した日。"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-gf42-7pv2-hvwf",
+  "aliases": [
+    "RUSTSEC-2027-0001"
+  ],
+  "title": "Unescaped ids let untrusted input change the PayPal endpoint of a request",
+  "summary": "Unescaped ids let untrusted input change the PayPal endpoint of a request",
+  "publishedAt": "2027-01-01T12:00:00Z",
+  "modifiedAt": "2027-01-01T20:30:02.488503062Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2027-01-01T21:13:25.549392Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2027-0001",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "paypal-rs",
+      "ranges": [
+        {
+          "affected": "< 0.5.1",
+          "fixed": "0.5.1",
+          "sourceUrl": "https://api.github.com/repos/edg-l/paypal-rs/security-advisories/GHSA-gf42-7pv2-hvwf"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.5.1"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/paypal-rs"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://api.github.com/repos/edg-l/paypal-rs/security-advisories/GHSA-gf42-7pv2-hvwf",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.9,
+        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+        "sourceUrl": "https://api.github.com/repos/edg-l/paypal-rs/security-advisories/GHSA-gf42-7pv2-hvwf"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "checkedAt": null,
+    "sourceUrl": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2027-0001（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2027-0001",
+      "publishedDate": "2027-01-01",
+      "publishedAt": "2027-01-01T12:00:00Z",
+      "modifiedAt": "2027-01-01T20:30:02.488503062Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元の公開セキュリティアドバイザリAPI：GHSA-gf42-7pv2-hvwf",
+      "url": "https://api.github.com/repos/edg-l/paypal-rs/security-advisories/GHSA-gf42-7pv2-hvwf",
+      "publishedDate": "2027-01-01",
+      "publishedAt": "2027-01-01T18:45:58Z",
+      "modifiedAt": "2027-01-01T18:45:58Z",
+      "withdrawnAt": null
+    }
+  ],
+  "caveats": [
+    "固定Reviewed外の個別照合。OSV全エクスポート・個別APIと開発元の構造化範囲を照合。",
+    "OSVと開発元の公表・更新時刻を区別。影響範囲は開発元の版指定、rawRangesはOSV原文。",
+    "実悪用は未確認。"
+  ]
+}
