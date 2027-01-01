@@ -1,0 +1,113 @@
+{
+  "kind": "product",
+  "id": "HSVD-2026-0059",
+  "aliases": [
+    "CVE-2026-50229"
+  ],
+  "vendor": "Hillstone Networks",
+  "product": "Hillstone HSM",
+  "productKey": "hillstone-hsm",
+  "title": "セキュリティ管理プラットフォームのApache Tomcat由来XSS",
+  "summary": "組み込まれたApache Tomcatのクロスサイトスクリプティング脆弱性により、セッション情報の漏えい等につながるおそれ。",
+  "publishedDate": "2026-12-29",
+  "publishedAt": null,
+  "dateSourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkaqglptsdapachetomcatxssldcve-2026-50229yx/",
+  "dateNote": "開発元告知の公開日。",
+  "listedDate": "2026-12-29",
+  "listedNote": "香港政府CERT A26-12-60が製品別告知を参照して注意喚起。",
+  "modifiedAt": null,
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2027-01-01T21:12:35Z",
+  "affected": [
+    {
+      "name": "Hillstone HSM（セキュリティ管理プラットフォーム）",
+      "affected": "全既存版（開発元告知時点）",
+      "fixed": "5.7.0",
+      "sourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkaqglptsdapachetomcatxssldcve-2026-50229yx/"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkaqglptsdapachetomcatxssldcve-2026-50229yx/",
+    "cvss": []
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "notListed",
+    "sourceUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "checkedAt": "2027-01-01T21:12:35Z",
+    "addedDate": null
+  },
+  "poc": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "alerts": [
+    {
+      "issuer": "GovCERT.HK",
+      "title": "A26-12-60: Vulnerability in Hillstone Networks Products",
+      "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2281",
+      "publishedDate": "2026-12-29"
+    }
+  ],
+  "alertChecks": [
+    {
+      "issuer": "GovCERT.HK",
+      "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2281",
+      "checkedAt": "2027-01-01T21:12:35Z",
+      "result": "found"
+    }
+  ],
+  "inclusion": [
+    "alert"
+  ],
+  "mitigations": [
+    {
+      "text": "開発元指定の修正版に更新する。",
+      "sourceUrl": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkaqglptsdapachetomcatxssldcve-2026-50229yx/"
+    }
+  ],
+  "sources": [
+    {
+      "type": "maintainer",
+      "title": "Hillstone PSIRT HSVD-2026-0059",
+      "url": "https://www.hillstonenet.com.cn/security-notification/2026/12/29/sswkaqglptsdapachetomcatxssldcve-2026-50229yx/",
+      "publishedDate": "2026-12-29"
+    },
+    {
+      "type": "alert",
+      "title": "GovCERT.HK A26-12-60",
+      "url": "https://www.govcert.gov.hk/en/alerts_detail.php?id=2281",
+      "publishedDate": "2026-12-29"
+    },
+    {
+      "type": "advisoryDatabase",
+      "title": "Apache CNA CVE-2026-50229",
+      "url": "https://cveawg.mitre.org/api/cve/CVE-2026-50229",
+      "publishedDate": "2026-06-29",
+      "publishedAt": "2026-06-29T20:36:24.683Z",
+      "modifiedAt": "2026-06-30T12:50:01.539Z"
+    },
+    {
+      "type": "kev",
+      "title": "CISA KEV（公式GitHubミラー照合）",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-31"
+    },
+    {
+      "type": "kev",
+      "title": "CISA公式固定コミット",
+      "url": "https://raw.githubusercontent.com/cisagov/kev-data/8480c62a1851ed79b5f76a8ea4180f740f279553/known_exploited_vulnerabilities.json",
+      "publishedDate": "2026-12-31"
+    }
+  ],
+  "caveats": [
+    "開発元告知と香港政府CERTの注意喚起が同日公表。開発元が指定する製品版・修正版のみを記録。",
+    "実悪用・PoC公開は確認していない。",
+    "Apache Tomcat CNAの公開日と製品別告知日は異なる。上流評価はLow、Hillstone製品告知では中危。Tomcat自体の対象範囲をHSMへ転用しない。",
+    "CISA直接取得403、公式固定ミラーで当該CVE未掲載。"
+  ]
+}

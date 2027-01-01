@@ -1,0 +1,76 @@
+{
+  "id": "puente-web-services-2026",
+  "company": "株式会社プエンテ",
+  "geography": "日本",
+  "title": "複数Webサービスへの不正アクセスと情報漏えいのおそれ",
+  "announcementDate": "2026-12-31",
+  "updatedDate": "2026-12-31",
+  "statusAsOfDate": "2026-12-31",
+  "lastVerifiedDate": "2027-01-02",
+  "occurredDate": "2026-12-30",
+  "impactTypes": [
+    "unauthorizedAccess",
+    "leak"
+  ],
+  "disclosureStatus": "possible",
+  "attackMethod": {
+    "label": "権限設定の不備",
+    "status": "confirmed"
+  },
+  "summary": "12月30日、複数サービスに不正アクセスがあり、情報閲覧・データ改変等を確認。漏えいまたはそのおそれの対象263名を調査中。16サービスを点検・対策した。",
+  "affectedData": [
+    "氏名、メールアドレス、会社名、契約プラン、分析結果等"
+  ],
+  "counts": [
+    {
+      "value": 263,
+      "unit": "名",
+      "status": "possible",
+      "label": "漏えいまたはそのおそれの対象者",
+      "approximate": false
+    }
+  ],
+  "caveats": [
+    "263名全員の外部送信が確定したわけではない。16サービスのうち9サービスは点検対象で個人情報閲覧未確認。カード番号は保持しておらず、パスワード等の外部送信は未確認だが否定できない。"
+  ],
+  "sources": [
+    {
+      "url": "https://prtimes.com/main/html/rd/p/000000094.000161935.html",
+      "publishedDate": "2026-12-31",
+      "title": "プエンテ：自社発信のプレスリリース"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-30",
+      "label": "不正アクセス発生",
+      "summary": "アカウント停止、権限設定修正等を実施、個人情報保護委員会へ速報。",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000094.000161935.html",
+      "kind": "occurrence"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "公表",
+      "summary": "対象者263名、調査継続。警察へ通報。",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000094.000161935.html",
+      "kind": "disclosure"
+    }
+  ],
+  "eventDates": {
+    "attack": {
+      "precision": "period",
+      "label": "2026-12-30以降",
+      "startDate": "2026-12-30",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000094.000161935.html",
+      "reviewedDate": "2027-01-02",
+      "note": "公表資料が不正アクセス開始日を明示。終了時点は不明。"
+    },
+    "damageConfirmed": {
+      "precision": "unknown",
+      "label": "未公表・不明",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000094.000161935.html",
+      "reviewedDate": "2027-01-02",
+      "note": "閲覧や書き換えを確認したが、最初の確認日は明記されていない。263名は漏えいまたはそのおそれの対象。"
+    }
+  }
+}

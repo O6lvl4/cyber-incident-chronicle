@@ -1,0 +1,87 @@
+{
+  "kind": "vulnerability",
+  "id": "GHSA-vc22-xwx5-fq55",
+  "aliases": [
+    "RUSTSEC-2026-0755"
+  ],
+  "title": "Crafted archives can crash the program or use up all memory",
+  "summary": "Crafted archives can crash the program or use up all memory",
+  "publishedAt": "2026-12-31T12:00:00Z",
+  "modifiedAt": "2027-01-01T09:15:02.733973369Z",
+  "withdrawnAt": null,
+  "lastVerifiedAt": "2027-01-01T21:13:25.549392Z",
+  "dateSourceUrl": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0755",
+  "affected": [
+    {
+      "ecosystem": "rust",
+      "packageName": "asar",
+      "ranges": [
+        {
+          "affected": "< 0.3.1",
+          "fixed": "0.3.1",
+          "sourceUrl": "https://api.github.com/repos/Absolucy/asar-rs/security-advisories/GHSA-vc22-xwx5-fq55"
+        }
+      ],
+      "rawRanges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0.0.0-0"
+            },
+            {
+              "fixed": "0.3.1"
+            }
+          ]
+        }
+      ],
+      "packageUrl": "pkg:cargo/asar"
+    }
+  ],
+  "severity": {
+    "label": "medium",
+    "sourceUrl": "https://api.github.com/repos/Absolucy/asar-rs/security-advisories/GHSA-vc22-xwx5-fq55",
+    "cvss": [
+      {
+        "version": "3.1",
+        "score": 5.5,
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+        "sourceUrl": "https://api.github.com/repos/Absolucy/asar-rs/security-advisories/GHSA-vc22-xwx5-fq55"
+      }
+    ]
+  },
+  "exploitation": {
+    "status": "unknown",
+    "sourceUrl": null
+  },
+  "kev": {
+    "status": "unknown",
+    "checkedAt": null,
+    "sourceUrl": null
+  },
+  "sources": [
+    {
+      "type": "advisoryDatabase",
+      "title": "OSV / RustSec RUSTSEC-2026-0755（全エクスポート・個別API照合）",
+      "url": "https://api.osv.dev/v1/vulns/RUSTSEC-2026-0755",
+      "publishedDate": "2026-12-31",
+      "publishedAt": "2026-12-31T12:00:00Z",
+      "modifiedAt": "2027-01-01T09:15:02.733973369Z",
+      "withdrawnAt": null
+    },
+    {
+      "type": "maintainer",
+      "title": "開発元の公開セキュリティアドバイザリAPI：GHSA-vc22-xwx5-fq55",
+      "url": "https://api.github.com/repos/Absolucy/asar-rs/security-advisories/GHSA-vc22-xwx5-fq55",
+      "publishedDate": "2027-01-01",
+      "publishedAt": "2027-01-01T03:53:47Z",
+      "modifiedAt": "2027-01-01T03:53:47Z",
+      "withdrawnAt": null
+    }
+  ],
+  "caveats": [
+    "固定Reviewed外の個別照合。OSV全エクスポート・個別APIと開発元の構造化範囲を照合。",
+    "OSVと開発元の公表・更新時刻を区別。影響範囲は開発元の版指定、rawRangesはOSV原文。",
+    "実悪用は未確認。"
+  ]
+}

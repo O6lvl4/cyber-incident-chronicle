@@ -6,7 +6,7 @@
   "announcementDate": "2026-12-29",
   "updatedDate": "2026-12-31",
   "statusAsOfDate": "2026-12-31",
-  "lastVerifiedDate": "2027-01-01",
+  "lastVerifiedDate": "2027-01-02",
   "occurredDate": null,
   "impactTypes": [
     "unauthorizedAccess",
@@ -18,7 +18,7 @@
     "label": "サーバー側処理の不備",
     "status": "confirmed"
   },
-  "summary": "12月29日サービス停止、30日より順次復旧。Blooming Campは31日、請求情報137件とプロフィール画像117件が外部取得されたと公表。",
+  "summary": "12月29日サービス停止、30日より順次復旧。Blooming Campは31日、請求情報137件とプロフィール画像117件が外部取得されたと公表。 愛媛県・山形県の施設別の可能性範囲を追補。",
   "affectedData": [
     "氏名・メール・契約・請求データ、プロフィール画像。提供元全体の範囲調査中。"
   ],
@@ -50,10 +50,18 @@
       "status": "confirmed",
       "label": "画像内数：業務委託先関係者",
       "approximate": false
+    },
+    {
+      "value": 29,
+      "unit": "名",
+      "status": "possible",
+      "label": "E:N BASEの漏えい可能性が高い対象者（30日18時点推定）",
+      "approximate": false
     }
   ],
   "caveats": [
-    "さくらインターネット自身のシステムへの侵入は確認されていない。件数は施設の部分範囲であり画像と請求情報を合算しない。12月31日現在同施設は利用停止継続。"
+    "さくらインターネット自身のシステムへの侵入は確認されていない。件数は施設の部分範囲であり画像と請求情報を合算しない。12月31日現在同施設は利用停止継続。",
+    "愛媛県29名は施設別推定で確定人数ではない。山形県YOZANは対象人数未公表、登録項目の漏えいのおそれであり個別項目の流出確定ではない。施設間および提供元全体への加算不可。"
   ],
   "sources": [
     {
@@ -65,6 +73,16 @@
       "url": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
       "publishedDate": "2026-12-31",
       "title": "さくらインターネットの影響報告"
+    },
+    {
+      "url": "https://www.pref.ehime.jp/page/167987.html",
+      "publishedDate": "2026-12-30",
+      "title": "愛媛県：E:N BASEの部分範囲"
+    },
+    {
+      "url": "https://www.pref.yamagata.jp/documents/55945/20261231_pressrelease_yozan.pdf",
+      "publishedDate": "2026-12-31",
+      "title": "山形県：YOZANイノベーションセンターの部分範囲"
     }
   ],
   "timeline": [
@@ -83,10 +101,24 @@
       "kind": "update"
     },
     {
+      "date": "2026-12-30",
+      "label": "愛媛県の利用者範囲",
+      "summary": "E:N BASEの29名の情報が漏えいした可能性が高いと公表。",
+      "sourceUrl": "https://www.pref.ehime.jp/page/167987.html",
+      "kind": "update"
+    },
+    {
       "date": "2026-12-31",
       "label": "さくら利用者範囲",
       "summary": "請求と画像の取得を確認。",
       "sourceUrl": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/31/1968226720/",
+      "kind": "update"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "山形県の利用者範囲",
+      "summary": "YOZANの登録情報に漏えいのおそれと公表。",
+      "sourceUrl": "https://www.pref.yamagata.jp/documents/55945/20261231_pressrelease_yozan.pdf",
       "kind": "update"
     }
   ],
